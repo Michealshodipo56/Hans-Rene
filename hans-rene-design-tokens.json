@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "Hans & René Dessert Collection Landing Page",
+  "version": "1.0.0",
+  "source": {
+    "file": "C:/Users/MACHINE/Downloads/Hans & René Dessert Collection Landing Page.png",
+    "widthPx": 725,
+    "heightPx": 2170,
+    "coordinateSystem": "top-left origin, source-image pixels",
+    "accuracy": "Coordinates are measured from the screenshot. Colors are visual approximations of flattened pixels; font identity, CSS values, shadows and responsive behavior cannot be recovered exactly from a raster image.",
+    "imagePolicy": "Generate or source section imagery during website implementation; this specification defines visual placement and treatment only."
+  },
+  "colors": {
+    "background": {
+      "page": "#F5E7DC",
+      "pageWarm": "#F2DED0",
+      "hero": "#F4DDCF",
+      "footer": "#F4E5D9"
+    },
+    "surface": {
+      "navigation": "#4A2B1B",
+      "navigationDeep": "#3B2115",
+      "card": "#EBD7C8",
+      "cardLight": "#F2E2D5",
+      "bannerTan": "#A4775D",
+      "bannerCream": "#E7C4A9",
+      "about": "#8F634A",
+      "location": "#EBD8C9",
+      "wood": "#9A5D2E"
+    },
+    "text": {
+      "primary": "#24140E",
+      "headingBrown": "#4B2817",
+      "secondary": "#5B3B2B",
+      "onDark": "#FFF5EC",
+      "muted": "#765747"
+    },
+    "accent": {
+      "brown": "#9F6F50",
+      "brownDark": "#75432A",
+      "brownLight": "#C9A181",
+      "tan": "#B68C6E",
+      "star": "#EE9412",
+      "strawberry": "#D95E56",
+      "pistachio": "#87904D"
+    },
+    "border": {
+      "soft": "#D6B8A4",
+      "divider": "#B58D78",
+      "transparent": "#00000000"
+    }
+  },
+  "layout": {
+    "referenceViewportPx": 725,
+    "pageMinWidthPx": 320,
+    "desktopMaxWidthPx": null,
+    "desktopMaxWidthNote": "Not inferable from this single 725px-wide reference.",
+    "sidebarWidthPx": 0,
+    "outerGutterPx": 21,
+    "contentWidthPx": 683,
+    "navigation": {
+      "xPx": 0,
+      "yPx": 0,
+      "widthPx": 725,
+      "heightPx": 46,
+      "arrangement": "horizontal flex row",
+      "itemAlignment": "center",
+      "items": ["home icon", "Shop", "Categories", "Locations", "notification icon", "Sign In"],
+      "estimatedColumnGapPx": 49
+    },
+    "hero": {
+      "xPx": 0,
+      "yPx": 46,
+      "widthPx": 725,
+      "heightPx": 402,
+      "composition": "centered text stack with decorative food imagery cropped into left and right edges",
+      "safeTextRegion": { "xPx": 145, "yPx": 68, "widthPx": 435, "heightPx": 330 },
+      "headline": { "xPx": 150, "yPx": 105, "widthPx": 433, "heightPx": 75 },
+      "features": {
+        "columns": 3,
+        "xPx": 148,
+        "yPx": 288,
+        "widthPx": 432,
+        "columnWidthPx": 144,
+        "dividerHeightPx": 50
+      },
+      "bottomRule": { "xPx": 0, "yPx": 421, "widthPx": 725, "heightPx": 27 }
+    },
+    "intro": {
+      "xPx": 0,
+      "yPx": 448,
+      "widthPx": 725,
+      "heightPx": 461,
+      "composition": "image-led asymmetric two-column collage",
+      "leftColumn": { "xPx": 20, "widthPx": 357 },
+      "rightColumn": { "xPx": 394, "widthPx": 311 },
+      "columnGapPx": 17,
+      "angledPhone": { "xPx": 91, "yPx": 470, "widthPx": 287, "heightPx": 429, "rotationDegEstimate": 11 },
+      "categoryHeading": { "xPx": 405, "yPx": 479 },
+      "categoryChips": { "yPx": 523, "heightPx": 39, "gapPx": 8 },
+      "gelatoImage": { "xPx": 300, "yPx": 593, "widthPx": 176, "heightPx": 239 },
+      "aboutCard": { "xPx": 485, "yPx": 593, "widthPx": 240, "heightPx": 239 }
+    },
+    "promotions": {
+      "xPx": 21,
+      "yPx": 922,
+      "widthPx": 683,
+      "bannerGapPx": 13,
+      "banners": [
+        { "name": "dessert collection", "xPx": 21, "yPx": 922, "widthPx": 683, "heightPx": 206, "textSide": "left", "imageSide": "right" },
+        { "name": "signature treats", "xPx": 21, "yPx": 1142, "widthPx": 683, "heightPx": 162, "textSide": "left", "imageSide": "right" },
+        { "name": "exclusive creations", "xPx": 21, "yPx": 1317, "widthPx": 683, "heightPx": 188, "textSide": "right", "imageSide": "left" }
+      ]
+    },
+    "menuHighlights": {
+      "xPx": 57,
+      "yPx": 1525,
+      "widthPx": 611,
+      "headingHeightPx": 29,
+      "arrangement": "three-column horizontal carousel",
+      "columns": 3,
+      "cardWidthPx": 195,
+      "cardHeightPx": 171,
+      "cardGapPx": 12,
+      "cardsTopPx": 1569,
+      "arrowDiameterPx": 37
+    },
+    "testimonials": {
+      "xPx": 41,
+      "yPx": 1766,
+      "widthPx": 643,
+      "headingAlignment": "center",
+      "arrangement": "two-column grid",
+      "columns": 2,
+      "cardWidthPx": 332,
+      "cardHeightPx": 125,
+      "columnGapPx": 15,
+      "cardsTopPx": 1802
+    },
+    "location": { "xPx": 41, "yPx": 1943, "widthPx": 643, "heightPx": 96 },
+    "footer": { "xPx": 0, "yPx": 2040, "widthPx": 725, "heightPx": 130, "columns": 3, "woodStripHeightPx": 39 }
+  },
+  "shape": {
+    "radiusPx": {
+      "navigationSignIn": 20,
+      "primaryPillButton": 24,
+      "heroBadge": 22,
+      "categoryChip": 20,
+      "iconButton": 7,
+      "aboutCard": 12,
+      "promoBanner": 17,
+      "menuCard": 20,
+      "menuImageInset": 18,
+      "carouselArrow": 999,
+      "testimonialCard": 22,
+      "avatar": 999,
+      "locationCard": 20,
+      "input": null,
+      "badge": 15
+    },
+    "inputNote": "No input field appears in the reference image."
+  },
+  "typography": {
+    "families": {
+      "display": "high-contrast editorial serif, similar to Didot or Bodoni",
+      "body": "clean humanist sans-serif, similar to Arial or Inter"
+    },
+    "styles": {
+      "navigation": { "family": "body", "sizePx": 14, "weight": 500, "lineHeight": 1.1, "letterSpacingPx": 0 },
+      "heroEyebrow": { "family": "body", "sizePx": 17, "weight": 500, "lineHeight": 1.2, "letterSpacingPx": 0 },
+      "heroBrand": { "family": "display", "sizePx": 82, "weight": 400, "lineHeight": 0.96, "letterSpacingPx": -3 },
+      "heroDescriptor": { "family": "body", "sizePx": 17, "weight": 500, "lineHeight": 1.2, "letterSpacingPx": 7 },
+      "heroBadge": { "family": "body", "sizePx": 14, "weight": 500, "lineHeight": 1, "letterSpacingPx": 3 },
+      "statNumber": { "family": "body", "sizePx": 25, "weight": 700, "lineHeight": 1 },
+      "statLabel": { "family": "body", "sizePx": 13, "weight": 500, "lineHeight": 1.05 },
+      "categoryHeading": { "family": "body", "sizePx": 24, "weight": 700, "lineHeight": 1.15, "letterSpacingPx": -0.5 },
+      "categoryChip": { "family": "body", "sizePx": 15, "weight": 500, "lineHeight": 1 },
+      "aboutHeading": { "family": "body", "sizePx": 15, "weight": 600, "lineHeight": 1.1 },
+      "aboutBody": { "family": "body", "sizePx": 15, "weight": 400, "lineHeight": 1.35 },
+      "promoDisplay": { "family": "display", "sizePx": 44, "weight": 400, "lineHeight": 0.86, "letterSpacingPx": -1.3 },
+      "promoDescription": { "family": "body", "sizePx": 14, "weight": 400, "lineHeight": 1.25 },
+      "sectionHeading": { "family": "body", "sizePx": 19, "weight": 700, "lineHeight": 1.15, "letterSpacingPx": -0.3 },
+      "menuTitle": { "family": "body", "sizePx": 18, "weight": 600, "lineHeight": 1.1 },
+      "menuPrice": { "family": "body", "sizePx": 13, "weight": 400, "lineHeight": 1.1 },
+      "testimonialQuote": { "family": "body", "sizePx": 12, "weight": 400, "lineHeight": 1.3 },
+      "testimonialAuthor": { "family": "body", "sizePx": 12, "weight": 600, "lineHeight": 1.2 },
+      "locationHeading": { "family": "body", "sizePx": 20, "weight": 700, "lineHeight": 1 },
+      "footer": { "family": "body", "sizePx": 12, "weight": 600, "lineHeight": 1.15 },
+      "footerMonogram": { "family": "display", "sizePx": 34, "weight": 400, "lineHeight": 1 }
+    },
+    "confidence": "Estimated visually; raster images do not encode actual font metadata."
+  },
+  "borders": {
+    "testimonialCard": { "widthPx": 1, "style": "solid", "color": "#D6B8A4" },
+    "locationCard": { "widthPx": 1, "style": "solid", "color": "#D6B8A4" },
+    "heroStatDivider": { "widthPx": 1, "style": "solid", "color": "#B58D78" },
+    "defaultCard": { "widthPx": 0, "style": "none", "color": "#00000000" },
+    "navigationBottom": { "widthPx": 0, "style": "none", "color": "#00000000" }
+  },
+  "shadows": {
+    "phone": "0 16px 25px rgba(58, 30, 17, 0.30)",
+    "floatingFood": "0 13px 18px rgba(85, 48, 31, 0.16)",
+    "card": "none",
+    "pillButton": "none",
+    "banner": "none"
+  },
+  "assetsToGenerateDuringBuild": [
+    "hero edge-framing cake, cookies, gelato and cupcake with transparent or compositable backgrounds",
+    "angled phone social-media mockup and dessert photography",
+    "strawberry gelato bowl",
+    "strawberry layer cake collection banner",
+    "chocolate gelato signature banner",
+    "pink and chocolate cupcake exclusive banner",
+    "gelato, cake and croissant menu product images",
+    "two customer portrait avatars",
+    "subtle beige map texture",
+    "wood tabletop strip"
+  ],
+  "responsiveInterpretation": {
+    "status": "Not observable from the single reference image",
+    "referenceIsMobileWidth": false,
+    "requirement": "Preserve section order, warm palette, editorial serif and rounded controls when adapting to smaller viewports."
+  }
+}
