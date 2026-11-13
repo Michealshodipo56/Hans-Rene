@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Hans & René — design system
+   --------------------------------------------------------------------------
+   The reference artboard is 725px wide. On ≥640px the root font-size scales
+   with the viewport (capped), and ONE spacing unit === ONE reference pixel
+   (--spacing: 1/16rem). So `w-357` is "357px on the 725px artboard" and the
+   whole composition scales proportionally — pixel-faithful at any width.
+   Below 640px the root is a fixed 16px and components reflow (mobile first).
+   ========================================================================== */
+
+:root {
+  --stage-max: 1120px; /* artboard never grows beyond this on large screens */
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (min-width: 640px) {
+  html {
+    /* 725 reference px === min(viewport, stage-max). --vw is the scrollbar-free
+       1% viewport width published by <ViewportUnit/> (falls back to 1vw). */
+    font-size: calc(min(100 * var(--vw, 1vw), var(--stage-max)) / 725 * 16);
+  }
+}
+
+@theme {
+  /* the reference artboard (725px) must render as the full desktop layout */
+  --breakpoint-md: 40rem;
+
+  /* 1 spacing unit = 1 reference pixel */
+  --spacing: 0.0625rem;
+
+  /* ---- colour tokens (sampled from the reference, see design-tokens.json) */
+  --color-page: #f3e3d6;
+  --color-page-warm: #f1ded0;
+  --color-hero: #f2e1d4;
+  --color-nav: #472c1b;
+  --color-nav-deep: #3b2115;
+  --color-card: #e6d3c4;
+  --color-card-inset: #dfc9be;
+  --color-card-light: #f3e5d9;
+  --color-about: #8f634a;
+  --color-band: #7e5841;
+  --color-wood: #92603b;
+
+  --color-ink: #24140e;
+  --color-heading: #4b2817;
+  --color-body: #5b3b2b;
+  --color-muted: #765747;
+  --color-on-dark: #fff5ec;
+
+  --color-brown: #9f6f50;
+  --color-brown-dark: #75432a;
+  --color-brown-deep: #714322;
+  --color-brown-light: #c9a181;
+  --color-tan: #b68c6e;
+  --color-chip: #c8a389;
+  --color-star: #ee9412;
+  --color-strawberry: #d95e56;
+  --color-pistachio: #87904d;
+
+  --color-line: #d6b8a4;
+  --color-divider: #b58d78;
+
+  /* ---- type */
+  --font-display: var(--font-playfair), "Didot", "Bodoni 72", Georgia, serif;
+  --font-logo: var(--font-source-serif), "Source Serif 4", Georgia, serif;
+  --font-sans: var(--font-dm-sans), "Inter", system-ui, sans-serif;
+
+  /* ---- shadows */
+  --shadow-phone: 0 1rem 1.55rem rgba(58, 30, 17, 0.3);
+  --shadow-float: 0 0.8rem 1.1rem rgba(85, 48, 31, 0.16);
+  --shadow-soft: 0 0.5rem 1.4rem rgba(85, 48, 31, 0.1);
+
+  /* ---- motion */
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Functional utilities driven by the reference pixel grid -------------------*/
+@utility fs-* {
+  font-size: calc(var(--spacing) * --value(integer));
+}
+@utility rad-* {
+  border-radius: calc(var(--spacing) * --value(integer));
+}
+@utility rad-t-* {
+  border-top-left-radius: calc(var(--spacing) * --value(integer));
+  border-top-right-radius: calc(var(--spacing) * --value(integer));
+}
+@utility rad-l-* {
+  border-top-left-radius: calc(var(--spacing) * --value(integer));
+  border-bottom-left-radius: calc(var(--spacing) * --value(integer));
+}
+
+/* Base ---------------------------------------------------------------------*/
+html,
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-brown);
+  color: var(--color-on-dark);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* Hero: warm vignette + faint paper grain ---------------------------------*/
+.bg-hero {
+  background:
+    radial-gradient(120% 70% at 50% 38%, #f6e8dc 0%, rgba(246, 232, 220, 0) 62%),
+    linear-gradient(180deg, #e9d3c1 0%, #f1e0d3 22%, #f4e4d8 70%, #f2e1d3 100%);
+}
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .3  0 0 0 0 .2  0 0 0 .08 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Banner surfaces ----------------------------------------------------------*/
+.bg-banner-tan {
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 62%, rgba(94, 58, 40, 0.28) 100%),
+    linear-gradient(115deg, #9a6f59 0%, #a47b64 45%, #98705a 100%);
+}
+
+.bg-banner-cream {
+  background:
+    radial-gradient(80% 120% at 78% 40%, rgba(255, 243, 232, 0.5) 0%, rgba(255, 243, 232, 0) 60%),
+    linear-gradient(110deg, #e0bfa5 0%, #d8b79d 55%, #cba58b 100%);
+}
+
+.bg-banner-blush {
+  background:
+    radial-gradient(70% 110% at 22% 55%, rgba(255, 240, 228, 0.55) 0%, rgba(255, 240, 228, 0) 65%),
+    linear-gradient(105deg, #ecd0ba 0%, #e5c7b0 50%, #dcb9a1 100%);
+}
+
+.bg-about {
+  background:
+    radial-gradient(90% 60% at 20% 0%, rgba(255, 225, 200, 0.18) 0%, rgba(255, 225, 200, 0) 70%),
+    linear-gradient(160deg, #a37b60 0%, #8f634a 55%, #84573f 100%);
+}
+
+.bg-gelato-card {
+  background:
+    radial-gradient(70% 60% at 60% 40%, rgba(255, 238, 226, 0.6) 0%, rgba(255, 238, 226, 0) 70%),
+    linear-gradient(180deg, #e8d0bf 0%, #e3c7b3 100%);
+}
+
+.bg-wood {
+  background-image:
+    linear-gradient(180deg, rgba(32, 15, 6, 0.32) 0%, rgba(32, 15, 6, 0.02) 58%),
+    url("/images/wood-v2.webp");
+  background-size: 100% 100%, cover;
+  background-position: center top;
+}
+
+/* Soft flowing ribbons used behind the Signature Treats banner --------------*/
+.ribbon {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 170' preserveAspectRatio='none'><path d='M0 150 C120 100 220 160 340 120 C460 80 560 110 700 60 L700 170 L0 170Z' fill='%23b88f78' fill-opacity='.35'/><path d='M180 170 C260 110 380 150 470 110 C560 70 640 120 700 90' fill='none' stroke='%23fff3e6' stroke-opacity='.35' stroke-width='2'/></svg>");
+  background-size: 100% 100%;
+}
+
+/* Map texture on the location card ------------------------------------------*/
+.map-texture {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='xMidYMid slice'><g fill='none' stroke='%23ffffff' stroke-opacity='.6' stroke-width='3' stroke-linecap='round'><path d='M120 -5 L190 105'/><path d='M200 -5 L150 105'/><path d='M60 30 C140 20 220 55 330 18 L410 8'/><path d='M80 85 C160 70 240 95 330 62 L410 52'/><path d='M270 -5 L300 105'/><path d='M340 -5 L350 105'/></g><g fill='none' stroke='%23d9bfae' stroke-opacity='.35' stroke-width='1.2'><path d='M0 50 L400 38'/><path d='M230 -5 L210 105'/><path d='M0 10 L120 70'/></g></svg>");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Hide scrollbars on the horizontal carousel ---------------------------------*/
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Keep the 725×461 intro artboard intact on short laptop viewports. */
+@media (min-width: 640px) and (max-height: 700px) {
+  .intro-stage {
+    left: 50%;
+    margin-left: 0;
+    transform: translateX(-50%) scale(0.9);
+    transform-origin: center center;
+  }
+}
+
+@media (min-width: 640px) and (max-height: 610px) {
+  .intro-stage {
+    transform: translateX(-50%) scale(0.84);
+  }
+}
+
+/* Reduced motion safety net (framer-motion also honours it via MotionConfig) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
