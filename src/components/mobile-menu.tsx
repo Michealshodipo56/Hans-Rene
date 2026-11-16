@@ -10,7 +10,7 @@ import {
 import { Arrow } from "./icons";
 import { motionTokens, store } from "@/lib/design";
 const navigation = [
-  { label: "The collection", href: "#collection" },
+  { label: "The collection", href: "/#collection" },
   { label: "Our story", href: "/#our-story" },
   { label: "Find a gelateria", href: "/#locations" },
 ];

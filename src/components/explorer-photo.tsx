@@ -1,7 +1,5 @@
 "use client";
 import { useRef, useState } from "react";
-import { m, useReducedMotion } from "motion/react";
-import { motionTokens } from "@/lib/design";
 import { type ExplorerProduct, productUrl } from "@/data/explorer-catalogue";
 import styles from "./explorer.module.css";
 
@@ -11,7 +9,6 @@ export function ExplorerPhoto({ product }: { product: ExplorerProduct }) {
     "loading",
   );
   const [attempt, setAttempt] = useState(0);
-  const reduced = useReducedMotion();
   const frame = useRef<HTMLDivElement>(null);
   return (
     <div
@@ -41,17 +38,9 @@ export function ExplorerPhoto({ product }: { product: ExplorerProduct }) {
           <a href={productUrl(product)}>See {product.name} in the shop ↗</a>
         </div>
       ) : (
-        <m.picture
+        <picture
           key={attempt}
-          initial={false}
-          animate={{
-            opacity: status === "ready" ? 1 : 0,
-            y: reduced || status === "ready" ? 0 : 16,
-          }}
-          transition={{
-            duration: reduced ? 0 : motionTokens.duration.base,
-            ease: motionTokens.ease.out,
-          }}
+          className={status === "ready" ? styles.photoReady : undefined}
         >
           <source
             type="image/avif"
@@ -70,7 +59,7 @@ export function ExplorerPhoto({ product }: { product: ExplorerProduct }) {
             onLoad={() => setStatus("ready")}
             onError={() => setStatus("error")}
           />
-        </m.picture>
+        </picture>
       )}
     </div>
   );

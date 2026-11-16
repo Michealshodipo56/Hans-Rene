@@ -20,7 +20,7 @@ export function Footer() {
         <div className="footer-links">
           <div>
             <h3>The sweet life</h3>
-            <a href="#collection">Our collection</a>
+            <a href="/#collection">Our collection</a>
             <a href="/#our-story">Our story</a>
             <a href="/#celebrations">Events & celebrations</a>
             <a href={store + "product/gift-card/"}>Gift a little joy</a>

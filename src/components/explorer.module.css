@@ -82,6 +82,46 @@
 .surface {
   position: absolute;
   inset: 0;
+  transition: opacity var(--dur-base) var(--ease-out);
+}
+.editorialEntrance {
+  animation: editorial-arrive var(--dur-base) var(--ease-out);
+}
+.copyInner {
+  animation: copy-arrive var(--dur-base) var(--ease-out);
+}
+.photoReady {
+  animation: photo-arrive var(--dur-base) var(--ease-out);
+}
+@keyframes editorial-arrive {
+  from {
+    opacity: 0.7;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes copy-arrive {
+  from {
+    opacity: 0.7;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes photo-arrive {
+  from {
+    opacity: 0.7;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 .counterTop {
   display: flex;

@@ -20,14 +20,14 @@ export function Header() {
       <div className="announcement">A little joy, handcrafted in Nigeria.</div>
       <nav className="nav-shell page-gutter" aria-label="Main navigation">
         <div className="nav-left">
-          <a className="nav-link" href="#collection">
+          <a className="nav-link" href="/#collection">
             The collection
           </a>
           <a className="nav-link" href="/#our-story">
             Our story
           </a>
         </div>
-        <a href="#top" className="brand-link" aria-label="Hans and René home">
+        <a href="/#top" className="brand-link" aria-label="Hans and René home">
           <img
             src="/images/logo.webp"
             width="90"
