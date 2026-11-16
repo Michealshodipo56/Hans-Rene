@@ -10,6 +10,15 @@ import { NarrativeMotion } from "@/components/narrative-motion";
 export default function Home() {
   return (
     <>
+      <link
+        rel="preload"
+        as="image"
+        fetchPriority="high"
+        type="image/avif"
+        href="/images/shared-gelato-800.avif"
+        imageSrcSet="/images/shared-gelato-400.avif 400w, /images/shared-gelato-800.avif 800w"
+        imageSizes="(max-width: 767px) 65vw, 480px"
+      />
       <Header />
       <main id="main" tabIndex={-1}>
         <div className="opening-sequence">

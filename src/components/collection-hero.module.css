@@ -1,0 +1,150 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: var(--collection-surface);
+  --pointer-x: 0;
+  --pointer-y: 0;
+}
+.inner {
+  position: relative;
+  max-width: 1600px;
+  height: 736px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.breadcrumb a { display: inline-flex; min-height: 44px; align-items: center; }
+.breadcrumb a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.wordMask { position: absolute; top: 58px; inset-inline: var(--gutter); overflow: clip; text-align: center; z-index: 0; }
+.word {
+  display: block;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(120px, 15.8vw, 232px);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -.065em;
+  color: #44553a;
+}
+.photoDepth {
+  position: absolute;
+  z-index: 2;
+  top: 268px;
+  left: calc(50% - 180px);
+  width: 360px;
+  transform: translate3d(calc(var(--pointer-x) * 8px), calc(var(--pointer-y) * 8px), 0);
+}
+.photoScroll, .photoArrival { position: relative; }
+.photoArrival { margin: 0; }
+.photoHalo {
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  left: -35px;
+  top: -25px;
+  border-radius: 50%;
+  background: #f7f2e84d;
+  z-index: -1;
+}
+.photoButton {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #28221915;
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 0 16px 28px #28221912;
+  transition: transform var(--dur-micro) var(--ease-snap);
+}
+.photoButton img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 3px; }
+.photoButton:active, .photoButton.playful { transform: rotate(-1.5deg) scale(1.018); }
+.photoButton:focus-visible { outline-offset: 8px; }
+.photoCaption { text-align: center; margin-top: 14px; }
+.photoCaption > span { display: block; font-family: var(--font-display), Georgia, serif; font-size: 21px; }
+.inStores { font-family: var(--font-sans), sans-serif; font-size: 11px; }
+.photoCaption small { display: block; color: var(--muted); font-size: 10px; line-height: 1.5; margin-top: 5px; }
+.photoFailure { aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 20px; padding: 24px; background: var(--surface); border: 1px solid var(--line); }
+.photoFailure a { font-size: 13px; text-decoration: underline; }
+.content { position: absolute; z-index: 5; left: var(--gutter); bottom: 100px; width: min(28%, 340px); }
+.content .eyebrow { font-size: 10px; }
+.content h1 { margin-top: 12px; font-size: clamp(32px, 3.2vw, 48px); letter-spacing: -.055em; line-height: 1.04; }
+.description { margin-top: 17px; font-size: clamp(1rem, .94rem + .3vw, 1.1875rem); line-height: 1.6; max-width: 32ch; }
+.cta { margin-top: 24px; background: var(--ink); color: var(--surface); min-height: 48px; padding: 14px 18px; gap: 22px; font-size: 14px; white-space: nowrap; }
+.cta svg { width: 16px; height: 16px; transition: transform var(--dur-micro) var(--ease-out); }
+.cta:hover svg { transform: translate(2px, -2px); }
+.storeNote { position: absolute; right: var(--gutter); bottom: 100px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; z-index: 5; font-size: 12px; line-height: 1.6; }
+.storeNote > svg { color: #44553a; }
+.storeNote a { display: flex; gap: 28px; align-items: center; min-height: 44px; border-bottom: 1px solid var(--ink); }
+.storeNote a svg { width: 15px; height: 15px; }
+.particleDepth { position: absolute; inset: 0; pointer-events: none; }
+.backParticles { z-index: 1; transform: translate3d(calc(var(--pointer-x) * 4px), calc(var(--pointer-y) * 4px), 0); }
+.frontParticles { z-index: 3; transform: translate3d(calc(var(--pointer-x) * 14px), calc(var(--pointer-y) * 14px), 0); }
+.particleScroll { position: absolute; inset: 0; }
+.particle { position: absolute; display: block; transform: rotate(var(--particle-angle)); }
+.particle svg { width: 100%; height: 100%; fill: currentColor; }
+.backParticles .particle { opacity: .64; filter: blur(.35px); }
+.colour0 { color: #aa663f; }.colour1 { color: #f7c948; }.colour2 { color: #f7f2e8; }.colour3 { color: #627e50; }.colour4 { color: #cb8b80; }
+.drip { position: relative; z-index: 4; height: 75px; background: var(--collection-drip); }
+.drip svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.dripEdge { transform-origin: center top; }
+.dropOne, .dropTwo { animation: slowDrop 16s var(--ease-in-out) infinite; animation-play-state: paused; opacity: 0; }
+.dropTwo { animation-delay: 8s; }
+.hero[data-running="true"] .dropOne, .hero[data-running="true"] .dropTwo { animation-play-state: running; }
+@keyframes slowDrop { 0%, 73% { opacity: 0; transform: translateY(0) scale(.7); } 76% { opacity: .8; } 90% { opacity: 0; transform: translateY(53px) scale(.5); } 100% { opacity: 0; transform: translateY(53px) scale(.5); } }
+@keyframes wordArrival { from { transform: translateY(105%); } to { transform: translateY(0); } }
+@keyframes photoArrival { from { transform: translateY(12px) scale(1.035); } to { transform: none; } }
+@keyframes particleArrival { from { opacity: 0; transform: translateY(8px) rotate(var(--particle-angle)); } to { opacity: 1; transform: translateY(0) rotate(var(--particle-angle)); } }
+@keyframes dripArrival { from { transform: scaleY(.3); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: no-preference) {
+  .word { animation: wordArrival var(--dur-slow) var(--ease-out) both; }
+  .photoArrival { animation: photoArrival var(--dur-slow) var(--ease-out) both; }
+  .particle { animation: particleArrival var(--dur-base) var(--ease-out) calc(300ms + var(--particle-delay)) backwards; }
+  .dripEdge { animation: dripArrival 300ms var(--ease-out) 600ms backwards; }
+}
+@media (hover: hover) and (pointer: fine) { .photoButton:hover { transform: rotate(1deg) scale(1.015); } }
+@media (min-width: 1600px) { .inner { height: 780px; }.photoDepth { top: 300px; } }
+@media (min-width: 768px) and (max-width: 1100px) {
+  .inner { height: 920px; }
+  .wordMask { top: 70px; }
+  .photoDepth { top: 240px; width: 320px; left: calc(50% - 160px); }
+  .content { width: 50%; bottom: 16px; }
+  .description { max-width: 43ch; }
+  .storeNote { bottom: 18px; }
+}
+@media (max-width: 767px) {
+  .inner { height: auto; display: flex; flex-direction: column; padding-bottom: 20px; }
+  .breadcrumb { height: 48px; font-size: 10px; }
+  .wordMask { position: relative; inset: auto; margin-top: 4px; overflow: clip; }
+  .word { font-size: clamp(70px, 18vw, 128px); letter-spacing: -.065em; line-height: 1.1; }
+  .photoDepth { position: relative; top: auto; left: auto; width: min(70vw, 280px); align-self: center; margin-top: 16px; }
+  .photoHalo { width: 110%; height: auto; aspect-ratio: 1; top: -15px; left: -5%; }
+  .photoButton { padding: 6px; }
+  .photoCaption { margin-top: 12px; }
+  .photoCaption > span { font-size: 20px; }
+  .photoCaption small { font-size: 10px; }
+  .content { position: relative; inset: auto; width: 100%; margin-top: 24px; text-align: center; }
+  .content > .eyebrow { font-size: 10px; }
+  .content h1 { font-size: 38px; margin-top: 10px; }
+  .description { max-width: 38ch; margin: 15px auto 0; font-size: 16px; line-height: 1.6; }
+  .cta { margin-top: 22px; min-height: 50px; padding-inline: 22px; font-size: 13px; }
+  .storeNote { position: relative; inset: auto; margin-top: 12px; align-items: center; }
+  .storeNote > svg, .storeNote > span { display: none; }
+  .storeNote a { min-height: 44px; font-size: 12px; }
+  .desktopParticle { display: none; }
+  .particle { scale: .75; }
+  .particleScroll { height: 500px; }
+  .drip { height: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero *, .hero *::before { animation: none !important; transition: none !important; }
+  .photoButton:hover, .photoButton:active, .photoButton.playful { transform: none; }
+  .photoButton.playful { outline: 2px solid var(--ink); outline-offset: 4px; }
+  .dropOne, .dropTwo { display: none; }
+}

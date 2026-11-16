@@ -28,17 +28,6 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable}`}>
-      <head>
-        <link
-          rel="preload"
-          as="image"
-          fetchPriority="high"
-          type="image/avif"
-          href="/images/shared-gelato-800.avif"
-          imageSrcSet="/images/shared-gelato-400.avif 400w, /images/shared-gelato-800.avif 800w"
-          imageSizes="(max-width: 767px) 65vw, 480px"
-        />
-      </head>
       <body>
         <a className="skip-link" href="#main">
           Skip to content
