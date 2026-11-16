@@ -91,7 +91,7 @@ test("every collection has real products, valid prices and all responsive image 
     assert.ok(Number.isFinite(p.price) && p.price > 0, p.id);
     assert.ok(p.description.length > 0, p.id);
     assert.ok(!p.description.includes("<"), p.id);
-    for (const size of [160, 400, 800])
+    for (const size of [160, 400, 640, 800])
       for (const ext of ["avif", "webp"])
         assert.ok(
           existsSync(`public/images/${p.image}-${size}.${ext}`),

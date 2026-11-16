@@ -44,12 +44,12 @@ export function ExplorerPhoto({ product }: { product: ExplorerProduct }) {
         >
           <source
             type="image/avif"
-            srcSet={`/images/${product.image}-400.avif 400w, /images/${product.image}-800.avif 800w`}
+            srcSet={`/images/${product.image}-400.avif 400w, /images/${product.image}-640.avif 640w, /images/${product.image}-800.avif 800w`}
             sizes="(max-width: 767px) 76vw, (max-width: 1100px) 32vw, 400px"
           />
           <img
             src={`/images/${product.image}-800.webp`}
-            srcSet={`/images/${product.image}-400.webp 400w, /images/${product.image}-800.webp 800w`}
+            srcSet={`/images/${product.image}-400.webp 400w, /images/${product.image}-640.webp 640w, /images/${product.image}-800.webp 800w`}
             sizes="(max-width: 767px) 76vw, (max-width: 1100px) 32vw, 400px"
             width={800}
             height={800}
