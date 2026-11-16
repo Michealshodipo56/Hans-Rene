@@ -4,6 +4,8 @@
 
 ## Changes
 
+Story/header adjustment: reduced story padding, heading/photo scale and internal gaps while retaining every paragraph and milestone. At 1377px CSS width its height reduced from 984px to 759px (about 23%). The single-row header now uses equal left/right grid columns with the logo in the center column; browser measurement places its center within 0.1px of the document center. Production build/TypeScript pass; the inspected desktop layout has no horizontal overflow. Review captures: `artifacts/compact-story-section.jpg`, `artifacts/centered-logo-header.jpg`.
+
 Latest refinement: the header now has one navigation landmark and one row, with category links between the logo and story/location/shop actions. Below 1200px, categories move into the accessible menu rather than becoming another row. The desktop hero photo arrangement is approximately 8% smaller. Custom outline gelato, cake, cupcake and cookie icons replace decorative stars in the hero note, category ribbon, moving yellow disc and collection explorer. The official product description's reference to star apple is unchanged.
 
 Validation for this refinement: production build/TypeScript and all eight regression tests pass; a source search finds no remaining decorative star glyphs. Browser inspection confirms one header navigation, no horizontal overflow at the inspected widths, seven category destinations in the menu, Escape dismissal and focus restoration. The final desktop inspection at 1301×950 and mobile-menu inspection at 582px CSS width passed; browser zoom affected the viewport override, so requested dimensions are not represented as independently verified exact breakpoints here. No warning/error logs were captured. Screenshot: `artifacts/single-nav-dessert-icons.jpg`.
