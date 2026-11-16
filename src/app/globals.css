@@ -1,5 +1,28 @@
 @import "tailwindcss";
 
+.menu-categories {
+  margin: 20px 0 24px;
+}
+.menu-categories > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+  margin-top: 12px;
+}
+.menu-categories a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  font-size: 15px;
+  border-bottom: 1px solid var(--line);
+}
+.menu-categories svg {
+  width: 14px;
+  height: 14px;
+}
+
 :root {
   --surface: #f7f2e8;
   --ink: #282219;

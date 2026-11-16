@@ -24,14 +24,6 @@ export function Header() {
         <a href="/#locations">LAGOS & ABUJA ↗</a>
       </div>
       <nav className="nav-shell page-gutter" aria-label="Main navigation">
-        <div className="nav-left">
-          <a className="nav-link" href="/#products">
-            The sweet shop
-          </a>
-          <a className="nav-link" href="/#our-story">
-            Our story
-          </a>
-        </div>
         <a
           href="/#top"
           className="brand-link"
@@ -45,16 +37,26 @@ export function Header() {
           />
           <span className={styles.brandDescriptor}>GELATERIA & PATISSERIE</span>
         </a>
+        <div className={styles.inlineCategories}>
+          {shopCategories.map((c) => (
+            <a className="nav-link" href={store + c.href} key={c.name}>
+              {c.name}
+            </a>
+          ))}
+        </div>
         <div className="nav-right">
+          <a className="nav-link" href="/#our-story">
+            Our story
+          </a>
           <a className="nav-link location-link" href="/#locations">
-            <Pin /> Find a gelateria
+            <Pin /> Find us
           </a>
           <a
             className="shop-link"
             href={store + "shop/"}
-            aria-label="Shop the sweet life — official Hans and René store"
+            aria-label="Shop all — official Hans and René store"
           >
-            Shop the sweet life <Arrow diagonal />
+            Shop all <Arrow diagonal />
           </a>
         </div>
         <button
@@ -71,16 +73,6 @@ export function Header() {
           <span />
           <span />
         </button>
-      </nav>
-      <nav className={styles.categoryNav} aria-label="Dessert categories">
-        {shopCategories.map((c) => (
-          <a href={store + c.href} key={c.name}>
-            {c.name}
-          </a>
-        ))}
-        <span>
-          Made to make your day. <i aria-hidden="true">✳</i>
-        </span>
       </nav>
       {mounted && (
         <MobileMenu

@@ -8,7 +8,7 @@ import {
   useReducedMotion,
 } from "motion/react";
 import { Arrow } from "./icons";
-import { motionTokens, store } from "@/lib/design";
+import { motionTokens, store, shopCategories } from "@/lib/design";
 const navigation = [
   { label: "The sweet shop", href: "/#products" },
   { label: "The collection", href: "/#collection" },
@@ -86,6 +86,21 @@ export default function MobileMenu({
                       </a>
                     ))}
                   </nav>
+                  <div className="menu-categories">
+                    <p className="eyebrow">SHOP BY CRAVING</p>
+                    <div>
+                      {shopCategories.map((c) => (
+                        <a
+                          href={store + c.href}
+                          key={c.name}
+                          onClick={() => onOpenChange(false)}
+                        >
+                          {c.name}
+                          <Arrow diagonal />
+                        </a>
+                      ))}
+                    </div>
+                  </div>
                   <a className="button button-yellow" href={store + "shop/"}>
                     Visit the official shop <Arrow diagonal />
                   </a>
