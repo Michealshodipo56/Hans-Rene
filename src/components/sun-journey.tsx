@@ -7,8 +7,10 @@ export function SunJourney() {
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     let disposed = false;
+    let generation = 0;
     let cleanup: (() => void) | undefined;
     async function setup() {
+      const current = ++generation;
       cleanup?.();
       cleanup = undefined;
       if (media.matches || disposed) return;
@@ -16,7 +18,7 @@ export function SunJourney() {
         import("gsap"),
         import("gsap/ScrollTrigger"),
       ]);
-      if (disposed || media.matches) return;
+      if (disposed || media.matches || current !== generation) return;
       gsap.registerPlugin(ScrollTrigger);
       const disc = ref.current,
         start = document.getElementById("sun-start"),
@@ -68,6 +70,7 @@ export function SunJourney() {
     media.addEventListener("change", setup);
     return () => {
       disposed = true;
+      generation++;
       window.removeEventListener("scroll", start);
       media.removeEventListener("change", setup);
       cleanup?.();

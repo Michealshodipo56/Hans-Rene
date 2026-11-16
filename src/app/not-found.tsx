@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <>
       <Header />
-      <main className="error-page page-gutter" id="main">
+      <main className="error-page page-gutter" id="main" tabIndex={-1}>
         <p className="eyebrow">404 · A LITTLE DETOUR</p>
         <h1>
           This scoop

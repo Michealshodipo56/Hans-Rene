@@ -6,15 +6,17 @@ export function NarrativeMotion() {
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     let disposed = false;
+    let generation = 0;
     let cleanup: (() => void) | undefined;
     let observer: IntersectionObserver | undefined;
     const start = async () => {
+      const current = generation;
       if (disposed || media.matches) return;
       const [{ gsap }, { ScrollTrigger }] = await Promise.all([
         import("gsap"),
         import("gsap/ScrollTrigger"),
       ]);
-      if (disposed || media.matches) return;
+      if (disposed || media.matches || current !== generation) return;
       gsap.registerPlugin(ScrollTrigger);
       const context = gsap.context(() => {
         document
@@ -41,6 +43,7 @@ export function NarrativeMotion() {
       cleanup = () => context.revert();
     };
     const observe = () => {
+      generation++;
       observer?.disconnect();
       cleanup?.();
       cleanup = undefined;
@@ -62,6 +65,7 @@ export function NarrativeMotion() {
     media.addEventListener("change", observe);
     return () => {
       disposed = true;
+      generation++;
       observer?.disconnect();
       cleanup?.();
       media.removeEventListener("change", observe);
