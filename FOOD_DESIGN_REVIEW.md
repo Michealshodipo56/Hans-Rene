@@ -13,6 +13,8 @@
 
 ## Verification
 
+Short-window correction: a height-aware desktop layout now reduces header spacing, display type, photographic composition and hero padding at viewport heights ≤850px. At the reported **1301×650** size, the header plus complete hero now ends at **616px**, rather than approximately 1007px. Additional checks: 768×650 ends at 636px, 1024×768 at 636px, 1440×800 at 616px. All checked widths have no horizontal overflow; mobile remains in its separate composition. Native scrolling was verified to the footer (scrollY 6311, document height 6961, viewport height 650). Production build and TypeScript pass. Evidence: `artifacts/compact-desktop-hero.jpg` and `artifacts/compact-desktop-footer.jpg`.
+
 - Production build passes, including TypeScript. Existing explorer regression tests: **8/8 pass**.
 - Browser order check: hero → products → tasting counter. Hero text contains no price symbol; the showcase contains eight product articles.
 - All eight alternate controls and primary/alternate photograph loads were verified. The final on-demand implementation was also checked with keyboard Space; the loaded alternate displays at full opacity while the primary remains safely underneath.
