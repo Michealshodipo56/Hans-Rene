@@ -2,7 +2,8 @@
 import { useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { Arrow, Pin } from "./icons";
-import { store } from "@/lib/design";
+import { store, shopCategories } from "@/lib/design";
+import styles from "./header.module.css";
 const MobileMenu = dynamic(() => import("./mobile-menu"), {
   ssr: false,
   loading: () => (
@@ -16,12 +17,16 @@ export function Header() {
     [mounted, setMounted] = useState(false);
   const trigger = useRef<HTMLButtonElement>(null);
   return (
-    <header className="site-header" id="top">
-      <div className="announcement">A little joy, handcrafted in Nigeria.</div>
+    <header className={`site-header ${styles.header}`} id="top">
+      <div className={`announcement ${styles.announcement}`}>
+        <span>HANDCRAFTED IN NIGERIA, SINCE 2010</span>
+        <span>A little scoop of joy. A whole lot of Hans & René.</span>
+        <a href="/#locations">LAGOS & ABUJA ↗</a>
+      </div>
       <nav className="nav-shell page-gutter" aria-label="Main navigation">
         <div className="nav-left">
-          <a className="nav-link" href="/#collection">
-            The collection
+          <a className="nav-link" href="/#products">
+            The sweet shop
           </a>
           <a className="nav-link" href="/#our-story">
             Our story
@@ -34,6 +39,7 @@ export function Header() {
             height="90"
             alt="Hans & René"
           />
+          <span className={styles.brandDescriptor}>GELATERIA & PATISSERIE</span>
         </a>
         <div className="nav-right">
           <a className="nav-link location-link" href="/#locations">
@@ -42,9 +48,9 @@ export function Header() {
           <a
             className="shop-link"
             href={store + "shop/"}
-            aria-label="Visit the shop — official Hans and René store"
+            aria-label="Shop the sweet life — official Hans and René store"
           >
-            Visit the shop <Arrow diagonal />
+            Shop the sweet life <Arrow diagonal />
           </a>
         </div>
         <button
@@ -61,6 +67,16 @@ export function Header() {
           <span />
           <span />
         </button>
+      </nav>
+      <nav className={styles.categoryNav} aria-label="Dessert categories">
+        {shopCategories.map((c) => (
+          <a href={store + c.href} key={c.name}>
+            {c.name}
+          </a>
+        ))}
+        <span>
+          Made to make your day. <i aria-hidden="true">✳</i>
+        </span>
       </nav>
       {mounted && (
         <MobileMenu

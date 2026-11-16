@@ -23,7 +23,7 @@ export function SunJourney() {
       const disc = ref.current,
         start = document.getElementById("sun-start"),
         end = document.getElementById("sun-end"),
-        section = document.getElementById("collection");
+        section = document.getElementById("products");
       if (!disc || !start || !end || !section) return;
       const offset = () => {
         const a = start.getBoundingClientRect(),

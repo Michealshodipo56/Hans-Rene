@@ -34,9 +34,9 @@ export default function RootLayout({
           as="image"
           fetchPriority="high"
           type="image/avif"
-          href="/images/pistachio-800.avif"
-          imageSrcSet="/images/pistachio-400.avif 400w, /images/pistachio-640.avif 640w, /images/pistachio-800.avif 800w"
-          imageSizes="(max-width: 600px) 82vw, 400px"
+          href="/images/shared-gelato-800.avif"
+          imageSrcSet="/images/shared-gelato-400.avif 400w, /images/shared-gelato-800.avif 800w"
+          imageSizes="(max-width: 767px) 65vw, 480px"
         />
       </head>
       <body>

@@ -42,3 +42,12 @@ export const collections = [
 ] as const;
 
 export const store = "https://hansandrene.com/";
+export const shopCategories = [
+  { name: "Gelato", href: "gelato-sorbet/" },
+  { name: "Sorbet", href: "gelato-sorbet/" },
+  { name: "Cakes", href: "cakes/" },
+  { name: "Cupcakes", href: "cupcakes/" },
+  { name: "Pastries", href: "pastries/" },
+  { name: "Loaves", href: "loaves/" },
+  { name: "Treats", href: "treats/" },
+] as const;
