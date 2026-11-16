@@ -1,5 +1,22 @@
 # Asset provenance
 
+## Product-led opening revision
+
+The revised hero uses the existing authentic `shared-gelato` photograph with real Zobo, carrot-cake and brownie photographs. Product prices appear only in the showcase and explorer. Eight alternate views were retrieved from each official WooCommerce product gallery on 16 November 2026, preserving the actual product identity. All originals are 800×800; 400/640/800px AVIF/WebP derivatives were made without enlargement. Alternate showcase images load on pointer, keyboard-focus or tap intent.
+
+| Local alternate asset prefix | Official source |
+|---|---|
+| alternate-pistachio | https://hansandrene.com/wp-content/uploads/2025/06/pistachio-pan.jpg |
+| alternate-hazelnut | https://hansandrene.com/wp-content/uploads/2025/06/hazelnut-pan.jpg |
+| alternate-zobo | https://hansandrene.com/wp-content/uploads/2025/06/zobo-pan.jpg |
+| alternate-carrot-cake | https://hansandrene.com/wp-content/uploads/2025/08/carrot-slice.jpg |
+| alternate-salted-caramel-cupcake | https://hansandrene.com/wp-content/uploads/2025/08/salted-caramel-cupcakes.jpg |
+| alternate-brownie | https://hansandrene.com/wp-content/uploads/2025/08/brownie-pan.jpg |
+| alternate-banana-loaf | https://hansandrene.com/wp-content/uploads/2025/06/banana-loaf-view.jpg |
+| alternate-chocolate-chip-cookie | https://hansandrene.com/wp-content/uploads/2025/06/chocolate-chip-2.jpg |
+
+The product/gallery snapshot was refreshed from `/wp-json/wc/store/v1/products?slug=pistachio,hazelnut,zobo,carrot-cake,salted-caramel-cupcake,brownie,banana-loaf,chocolate-chip-cookie`. All eight were available with the same listed prices. The supplied brand photographs are used for this requested redesign; no broader reuse licence is claimed.
+
 Retrieved 16 November 2026 from the official Hans & René website for this requested redesign. These brand assets are not represented as freely licensed for unrelated reuse.
 
 | Local asset | Official original | Verified size | Use |

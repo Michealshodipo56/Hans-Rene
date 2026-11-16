@@ -13,9 +13,11 @@ Development preview: http://localhost:3000. For a production preview, run `npm r
 
 ## Current scope
 
+Latest design revision: the opening now leads with a four-photo dessert spread on desktop and mobile, followed by an eight-product shop showcase with real alternate-image reveals, prices and seven category links. The tasting counter follows the showcase. Hero pricing and the former sparse featured-product composition have been removed. See `FOOD_DESIGN_REVIEW.md` for the current evidence; older stage screenshots and measurements document earlier versions.
+
 - Responsive header and keyboard-accessible mobile navigation.
-- Complete hero with verified brand logo, three authentic product photographs, current price snapshot and real product links.
-- One shared yellow disc moving from the hero to the collection introduction with native scrolling.
+- Food-led hero with the verified brand logo and four authentic dessert photographs on desktop and mobile; pricing begins in the product showcase.
+- One shared yellow disc moving from the hero to the first product showcase with native scrolling.
 - Interactive five-collection tasting counter: 12 real products, Sorbet/Cupcake filters, remembered selections, keyboard tabs, previous/next, image failure/retry and accessible preview dialogs. Product and collection links lead to the official store.
 - Footer, back-to-top control, skip link and styled loading, error and not-found states.
 - Reduced-motion CSS and JavaScript handling.
