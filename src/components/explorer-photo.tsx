@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { m, useReducedMotion } from "motion/react";
 import { motionTokens } from "@/lib/design";
 import { type ExplorerProduct, productUrl } from "@/data/explorer-catalogue";
@@ -12,8 +12,15 @@ export function ExplorerPhoto({ product }: { product: ExplorerProduct }) {
   );
   const [attempt, setAttempt] = useState(0);
   const reduced = useReducedMotion();
+  const frame = useRef<HTMLDivElement>(null);
   return (
-    <div className={styles.photoFrame}>
+    <div
+      className={styles.photoFrame}
+      ref={frame}
+      tabIndex={-1}
+      role="group"
+      aria-label={`${product.name} photograph`}
+    >
       {status === "loading" && (
         <span className={styles.photoLoading} role="status">
           One sweet moment…
@@ -26,6 +33,7 @@ export function ExplorerPhoto({ product }: { product: ExplorerProduct }) {
             onClick={() => {
               setAttempt((n) => n + 1);
               setStatus("loading");
+              frame.current?.focus({ preventScroll: true });
             }}
           >
             Try again

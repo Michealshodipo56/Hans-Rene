@@ -166,6 +166,10 @@
   width: 100%;
   height: 100%;
 }
+.photoFrame:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
 .photoFrame img {
   width: 100%;
   height: 100%;
