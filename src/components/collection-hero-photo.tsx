@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { preload } from "react-dom";
 import { collectionHeroImageSizes } from "@/lib/collection-hero";
 import styles from "./collection-hero.module.css";
 
@@ -19,6 +20,13 @@ export function CollectionHeroPhoto({
   const [playful, setPlayful] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   useEffect(() => () => clearTimeout(timer.current), []);
+  preload(`/images/${name}-800.avif`, {
+    as: "image",
+    type: "image/avif",
+    fetchPriority: "high",
+    imageSrcSet: `/images/${name}-400.avif 400w, /images/${name}-640.avif 640w, /images/${name}-800.avif 800w`,
+    imageSizes: collectionHeroImageSizes,
+  });
 
   return (
     <>
@@ -52,8 +60,8 @@ export function CollectionHeroPhoto({
               sizes={collectionHeroImageSizes}
             />
             <img
-              src={`/images/${name}-hero-800.png`}
-              srcSet={`/images/${name}-hero-400.png 400w, /images/${name}-hero-800.png 800w`}
+              src={`/images/${name}-hero-640.png`}
+              srcSet={`/images/${name}-hero-400.png 400w, /images/${name}-hero-640.png 640w`}
               sizes={collectionHeroImageSizes}
               width={800}
               height={800}

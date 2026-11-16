@@ -58,7 +58,7 @@ export function CollectionHero({ config }: { config: CollectionHeroConfig }) {
               <div className={styles.photoHalo} aria-hidden="true" />
               <CollectionHeroPhoto {...config.photo} />
               <figcaption className={styles.photoCaption}>
-                <span>{config.photo.product} <span className={styles.inStores}>· In stores</span></span>
+                <span>{config.photo.product} <span className={styles.inStores}>· {config.photo.status}</span></span>
                 <small>Hero photography placeholder —<br />high-resolution cutout required</small>
               </figcaption>
             </figure>

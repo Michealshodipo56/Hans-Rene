@@ -8,7 +8,7 @@ export type CollectionHeroConfig = {
   drip: string;
   particles: readonly HeroParticleKind[];
   seed: number;
-  photo: { name: string; product: string; alt: string; sourceUrl: string };
+  photo: { name: string; product: string; alt: string; sourceUrl: string; status: string };
   tagline: string;
   description: string;
   cta: { label: string; href: string };
@@ -27,6 +27,7 @@ export const gelatoHero: CollectionHeroConfig = {
     product: "Pistachio",
     alt: "A scoop of real Hans & René Pistachio gelato on a waffle cone",
     sourceUrl: "https://hansandrene.com/product/pistachio/",
+    status: "In stores",
   },
   tagline: "Indulge in the Sweet Life",
   description:
@@ -45,13 +46,13 @@ export function makeHeroParticles(seed: number, kinds: readonly HeroParticleKind
     return state / 4294967296;
   };
   return Array.from({ length: 48 }, (_, index) => {
-    // Leave the central product/word and the two supporting copy blocks clear.
+    // Concentrate decoration beside the product, above the supporting copy.
     const side = index % 2;
     const x = side ? 72 + random() * 22 : 6 + random() * 22;
     return {
       id: index,
       x: Math.round(x * 100) / 100,
-      y: Math.round((18 + random() * 43) * 100) / 100,
+      y: Math.round((18 + random() * 28) * 100) / 100,
       rotation: Math.round(random() * 320),
       size: Math.round(8 + random() * 12),
       kind: kinds[index % kinds.length],

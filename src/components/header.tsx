@@ -2,7 +2,7 @@
 import { useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { Arrow, Pin } from "./icons";
-import { store, shopCategories } from "@/lib/design";
+import { store, shopCategories, collectionHref } from "@/lib/design";
 import styles from "./header.module.css";
 const MobileMenu = dynamic(() => import("./mobile-menu"), {
   ssr: false,
@@ -39,7 +39,7 @@ export function Header() {
         </a>
         <div className={styles.inlineCategories}>
           {shopCategories.map((c) => (
-            <a className="nav-link" href={store + c.href} key={c.name}>
+            <a className="nav-link" href={collectionHref(c.href)} key={c.name}>
               {c.name}
             </a>
           ))}

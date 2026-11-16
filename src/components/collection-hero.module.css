@@ -64,7 +64,7 @@
   transition: transform var(--dur-micro) var(--ease-snap);
 }
 .photoButton img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 3px; }
-.photoButton:active, .photoButton.playful { transform: rotate(-1.5deg) scale(1.018); }
+.photoButton:active, button.photoButton.playful { transform: rotate(-1.5deg) scale(1.018); }
 .photoButton:focus-visible { outline-offset: 8px; }
 .photoCaption { text-align: center; margin-top: 14px; }
 .photoCaption > span { display: block; font-family: var(--font-display), Georgia, serif; font-size: 21px; }
@@ -84,7 +84,7 @@
 .storeNote a { display: flex; gap: 28px; align-items: center; min-height: 44px; border-bottom: 1px solid var(--ink); }
 .storeNote a svg { width: 15px; height: 15px; }
 .particleDepth { position: absolute; inset: 0; pointer-events: none; }
-.backParticles { z-index: 1; transform: translate3d(calc(var(--pointer-x) * 4px), calc(var(--pointer-y) * 4px), 0); }
+.backParticles { z-index: 1; --particle-opacity: .64; transform: translate3d(calc(var(--pointer-x) * 4px), calc(var(--pointer-y) * 4px), 0); }
 .frontParticles { z-index: 3; transform: translate3d(calc(var(--pointer-x) * 14px), calc(var(--pointer-y) * 14px), 0); }
 .particleScroll { position: absolute; inset: 0; }
 .particle { position: absolute; display: block; transform: rotate(var(--particle-angle)); }
@@ -94,13 +94,13 @@
 .drip { position: relative; z-index: 4; height: 75px; background: var(--collection-drip); }
 .drip svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .dripEdge { transform-origin: center top; }
-.dropOne, .dropTwo { animation: slowDrop 16s var(--ease-in-out) infinite; animation-play-state: paused; opacity: 0; }
+.dropOne, .dropTwo { transform-box: fill-box; transform-origin: center top; animation: slowDrop 16s var(--ease-in-out) infinite; animation-play-state: paused; opacity: 0; }
 .dropTwo { animation-delay: 8s; }
 .hero[data-running="true"] .dropOne, .hero[data-running="true"] .dropTwo { animation-play-state: running; }
 @keyframes slowDrop { 0%, 73% { opacity: 0; transform: translateY(0) scale(.7); } 76% { opacity: .8; } 90% { opacity: 0; transform: translateY(53px) scale(.5); } 100% { opacity: 0; transform: translateY(53px) scale(.5); } }
 @keyframes wordArrival { from { transform: translateY(105%); } to { transform: translateY(0); } }
 @keyframes photoArrival { from { transform: translateY(12px) scale(1.035); } to { transform: none; } }
-@keyframes particleArrival { from { opacity: 0; transform: translateY(8px) rotate(var(--particle-angle)); } to { opacity: 1; transform: translateY(0) rotate(var(--particle-angle)); } }
+@keyframes particleArrival { from { opacity: 0; transform: translateY(8px) rotate(var(--particle-angle)); } to { opacity: var(--particle-opacity, 1); transform: translateY(0) rotate(var(--particle-angle)); } }
 @keyframes dripArrival { from { transform: scaleY(.3); } to { transform: scaleY(1); } }
 @media (prefers-reduced-motion: no-preference) {
   .word { animation: wordArrival var(--dur-slow) var(--ease-out) both; }
@@ -126,6 +126,8 @@
   .photoDepth { position: relative; top: auto; left: auto; width: min(70vw, 280px); align-self: center; margin-top: 16px; }
   .photoHalo { width: 110%; height: auto; aspect-ratio: 1; top: -15px; left: -5%; }
   .photoButton { padding: 6px; }
+  /* Keep the mobile LCP photograph stationary from its first paint. */
+  .photoArrival { animation: none; }
   .photoCaption { margin-top: 12px; }
   .photoCaption > span { font-size: 20px; }
   .photoCaption small { font-size: 10px; }
@@ -144,7 +146,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .hero *, .hero *::before { animation: none !important; transition: none !important; }
-  .photoButton:hover, .photoButton:active, .photoButton.playful { transform: none; }
+  .photoButton:hover, .photoButton:active, button.photoButton.playful { transform: none; }
   .photoButton.playful { outline: 2px solid var(--ink); outline-offset: 4px; }
   .dropOne, .dropTwo { display: none; }
 }
