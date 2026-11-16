@@ -1,13 +1,7 @@
 "use client";
 import { useReducer, useRef, useState } from "react";
 import dynamic from "next/dynamic";
-import {
-  AnimatePresence,
-  LazyMotion,
-  domAnimation,
-  m,
-  useReducedMotion,
-} from "motion/react";
+import { LazyMotion, domAnimation, m, useReducedMotion } from "motion/react";
 import { collections, motionTokens, store } from "@/lib/design";
 import {
   catalogueDate,
@@ -202,33 +196,25 @@ export function CollectionExplorer() {
               </div>
             </div>
             <div className={styles.productCopy}>
-              <AnimatePresence initial={false} mode="popLayout">
-                <m.div
-                  key={product.id}
-                  initial={{ opacity: 0.65, x: reduced ? 0 : 16 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  exit={{
-                    opacity: 0,
-                    transition: {
-                      duration: reduced ? 0 : motionTokens.duration.micro,
-                    },
-                  }}
-                  transition={transition}
-                  className={styles.copyInner}
-                >
-                  <p className="eyebrow">
-                    {product.kind.toUpperCase()} · HANS & RENÉ
-                  </p>
-                  <h3>{product.name}</h3>
-                  <p className={styles.description}>{product.description}</p>
-                  <p className={styles.price}>{productPrice(product)}</p>
-                  <p className={styles.availability}>
-                    {product.available
-                      ? "Available in the catalogue"
-                      : "Currently out of stock"}
-                  </p>
-                </m.div>
-              </AnimatePresence>
+              <m.div
+                key={product.id}
+                initial={{ opacity: 0.65, x: reduced ? 0 : 16 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={transition}
+                className={styles.copyInner}
+              >
+                <p className="eyebrow">
+                  {product.kind.toUpperCase()} · HANS & RENÉ
+                </p>
+                <h3>{product.name}</h3>
+                <p className={styles.description}>{product.description}</p>
+                <p className={styles.price}>{productPrice(product)}</p>
+                <p className={styles.availability}>
+                  {product.available
+                    ? "Available in the catalogue"
+                    : "Currently out of stock"}
+                </p>
+              </m.div>
               <div className={styles.productActions}>
                 <button
                   ref={previewTrigger}

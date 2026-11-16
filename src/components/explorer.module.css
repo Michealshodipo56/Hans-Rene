@@ -521,8 +521,11 @@
   .tabs {
     display: flex;
     overflow-x: auto;
-    scrollbar-width: thin;
+    scrollbar-width: none;
     padding-bottom: 2px;
+  }
+  .tabs::-webkit-scrollbar {
+    display: none;
   }
   .tabs button {
     flex: 0 0 auto;

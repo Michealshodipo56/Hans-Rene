@@ -44,8 +44,6 @@ Featured snapshot: Hazelnut ₦4,000, Banana Loaf ₦15,500, Brownie ₦3,500, G
 
 Story: https://hansandrene.com/our-story/. Events: https://hansandrene.com/events/. Outlet details use the official `/store-map-locator/` directory, including its phone numbers where the FAQs differ. Unlisted Monday hours are explicitly called out. Custom-cake enquiries link to the published bakery number via WhatsApp; no message is sent automatically. Prices and opening hours are dated local data, not live integrations.
 
-## Font provenance
-
 ## Stage 4 explorer snapshot
 
 The curated explorer uses 12 products refreshed from the public WooCommerce Store API on 16 November 2026 (`/wp-json/wc/store/v1/products?per_page=100`, pages 1 and 2). `src/data/explorer-catalogue.ts` preserves the official product descriptions as plain text, currency-normalized prices, cake price ranges and stock state. Category headlines are proposed campaign copy. The listed counts describe this curated selection, not the entire official catalogue. Sorbets and cupcakes are filters within Gelato and Cakes respectively.
