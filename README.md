@@ -20,7 +20,7 @@ Latest design revision: the opening now leads with a four-photo dessert spread o
 - Responsive header and keyboard-accessible mobile navigation.
 - Food-led hero with the verified brand logo and four authentic dessert photographs on desktop and mobile; pricing begins in the product showcase.
 - One shared yellow disc moving from the hero to the first product showcase with native scrolling.
-- Interactive five-collection tasting counter: 12 real products, Sorbet/Cupcake filters, remembered selections, keyboard tabs, previous/next, image failure/retry and accessible preview dialogs. Product and collection links lead to the official store.
+- Interactive five-collection tasting counter: 12 real products, Sorbet/Cupcake filters, remembered selections, keyboard tabs, previous/next, image failure/retry and accessible preview dialogs. Gelato collection navigation opens the local page; unfinished collection and product-purchase links lead to the official store.
 - Footer, back-to-top control, skip link and styled loading, error and not-found states.
 - Reduced-motion CSS and JavaScript handling.
 

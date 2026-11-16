@@ -6,7 +6,7 @@ import {
   productUrl,
   catalogueDate,
 } from "@/data/explorer-catalogue";
-import { store, shopCategories } from "@/lib/design";
+import { store, shopCategories, collectionHref } from "@/lib/design";
 import { Arrow } from "./icons";
 import { EditorialImage } from "./editorial-image";
 import styles from "./product-showcase.module.css";
@@ -151,7 +151,7 @@ export function FeaturedDesserts() {
           </div>
           <nav aria-label="Shop by dessert category">
             {shopCategories.map((c, i) => (
-              <a href={store + c.href} key={c.name}>
+              <a href={collectionHref(c.href)} key={c.name}>
                 <span>0{i + 1}</span>
                 {c.name}
                 <Arrow diagonal />

@@ -1,6 +1,6 @@
 import { Arrow, DessertIcon } from "./icons";
 import { SunJourney } from "./sun-journey";
-import { store } from "@/lib/design";
+import { store, collectionHref } from "@/lib/design";
 import styles from "./dessert-hero.module.css";
 function HeroPhoto({
   name,
@@ -87,7 +87,7 @@ export function DessertHero() {
               priority
             />
           </div>
-          <a className={styles.scoop} href={store + "gelato-sorbet/"}>
+          <a className={styles.scoop} href={collectionHref("gelato-sorbet/")}>
             <HeroPhoto
               name="zobo"
               alt="Vibrant hibiscus Zobo sorbet on a cone"

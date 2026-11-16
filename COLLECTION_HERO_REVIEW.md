@@ -6,7 +6,7 @@ Preview: [Gelato & Sorbet](http://localhost:3002/gelato-sorbet). This checkpoint
 
 ## Built
 
-The existing centred-logo header and shared footer frame a Pistachio-surface composition with a fully readable decorative **GELATO** word, separate semantic heading, central authentic product photograph, back/front SVG sprinkles and melt droplets, supporting real homepage copy, an explicitly external collection action and a working link to the landing-page store locator. No prices appear in the hero. Gelato/Sorbet header and mobile-menu links now reach the local preview; unfinished collections remain linked to the live store. Landing explorer Browse actions remain on the live catalogue until the new catalogue is ready.
+The existing centred-logo header and shared footer frame a Pistachio-surface composition with a fully readable decorative **GELATO** word, separate semantic heading, central authentic product photograph, back/front SVG sprinkles and melt droplets, supporting real homepage copy, an explicitly external collection action and a working link to the landing-page store locator. No prices appear in the hero. All Gelato/Sorbet collection entry points now reach the local preview: header, mobile menu, hero photograph, shop-by-category list and explorer Browse action. Unfinished collections and explicitly labelled live-store purchasing actions retain their official destinations.
 
 `src/lib/collection-hero.ts` holds the typed configuration and seeded particle generator. `collection-hero.tsx` renders the shared layer stack; photography/error handling and pointer/scroll orchestration are small client islands. The full 118-product snapshot is not sent to this route. The engine accepts collection names, words, surface/drip colours, particle kinds, seed, real-photo metadata, availability label, copy and CTA. Further art-direction configuration will be added as the remaining collections are reviewed.
 
@@ -49,3 +49,7 @@ Evidence: [desktop screenshot](/home/dell/projects/Hans-Rene/artifacts/gelato-he
 3. Complete performance hardening (especially mobile main-thread work and LCP), full six-page link/state/accessibility checks and physical-device checks before launch. No new backend or payment service is needed: purchases continue through the live store or its official WhatsApp number.
 
 The page is ready for this hero review, not a claim that all collection pages or the final performance pass are complete.
+
+## Landing-page link correction
+
+The hero photo, shop-by-category list and explorer Browse link now use the shared local-route resolver, matching the header and mobile menu. Production HTML was checked: all six rendered Gelato/Sorbet collection entry links use `/gelato-sorbet`, with no remaining live Gelato collection URL on the landing page. The production build passed. Actual browser clicks through each of the three corrected entry points reached `http://localhost:3002/gelato-sorbet` and the new `Gelato & Sorbet` heading. See `artifacts/gelato-link-verification.json` and `artifacts/gelato-linked-page.jpg`. Product purchase links and the new hero's explicitly labelled live-store action retain their official destinations.

@@ -1,7 +1,7 @@
 "use client";
 import { useReducer, useRef, useState } from "react";
 import dynamic from "next/dynamic";
-import { collections, store } from "@/lib/design";
+import { collections, collectionHref } from "@/lib/design";
 import {
   catalogueDate,
   collectionEditorial,
@@ -260,7 +260,7 @@ export function CollectionExplorer() {
               ))}
             </div>
           </div>
-          <a className={styles.browseLink} href={store + collection.href}>
+          <a className={styles.browseLink} href={collectionHref(collection.href)}>
             Explore all {collection.name.toLowerCase()}
             <Arrow diagonal />
           </a>
