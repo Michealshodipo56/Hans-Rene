@@ -48,12 +48,13 @@ export function DessertHero() {
           <p className="eyebrow">
             THE GELATERIA. THE BAKERY. YOUR HAPPY PLACE.
           </p>
-          <h1 id="hero-title">
-            Life’s sweeter{" "}
-            <br />
-            with{" "}
+          <h1
+            id="hero-title"
+            aria-label="Life’s sweeter with a little of everything."
+          >
+            <span>Life’s sweeter</span>
             <em>
-              a little{" "}
+              with a little
               <br />
               of everything.
             </em>

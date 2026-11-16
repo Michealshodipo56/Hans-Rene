@@ -34,7 +34,7 @@ export function FeaturedDesserts() {
             <p className="eyebrow">
               FRESH SCOOPS. FAVOURITE BAKES. LITTLE OBSESSIONS.
             </p>
-            <h2 id="featured-title">
+            <h2 id="featured-title" aria-label="Meet your sweet favourites.">
               Meet your
               <br className={styles.mobileBreak} /> <em>sweet favourites.</em>
             </h2>

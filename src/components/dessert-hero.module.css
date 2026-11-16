@@ -1,7 +1,7 @@
 .hero {
   background: #eee9dc;
   position: relative;
-  overflow: clip;
+  overflow: visible;
 }
 .inner {
   max-width: 1600px;
@@ -30,6 +30,7 @@
   letter-spacing: -0.055em;
 }
 .copy h1 em {
+  display: block;
   font-style: normal;
   color: #6c3a2d;
 }
@@ -277,9 +278,6 @@
     font-size: clamp(49px, 12vw, 76px);
     max-width: 12ch;
   }
-  .copy h1 br:last-of-type {
-    display: none;
-  }
   .description {
     font-size: 13px;
     line-height: 1.65;
@@ -384,16 +382,45 @@
   }
 }
 @media (max-width: 767px) {
-  .inner { display:grid; grid-template-columns:1fr; gap:0; }
-  .copy { display:contents; }
-  .copy>:global(.eyebrow) { order:1; }
-  .copy h1 { order:2; margin-bottom:20px; font-size:clamp(46px,11.5vw,64px); }
-  .copy h1>br { display:block; }
-  .copy h1 em br { display:none; }
-  .actions { order:3; margin-top:0; margin-bottom:24px; }
-  .visit { display:none; }
-  .tableau { order:4; min-height:365px; }
-  .description { order:5; margin:16px 0 8px; max-width:42ch; }
+  .inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .copy {
+    display: contents;
+  }
+  .copy > :global(.eyebrow) {
+    order: 1;
+  }
+  .copy h1 {
+    order: 2;
+    margin-bottom: 20px;
+    font-size: clamp(46px, 11.5vw, 64px);
+  }
+  .copy h1 > br {
+    display: block;
+  }
+  .copy h1 em br {
+    display: block;
+  }
+  .actions {
+    order: 3;
+    margin-top: 0;
+    margin-bottom: 24px;
+  }
+  .visit {
+    display: none;
+  }
+  .tableau {
+    order: 4;
+    min-height: 365px;
+  }
+  .description {
+    order: 5;
+    margin: 16px 0 8px;
+    max-width: 42ch;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .tableau > a {
