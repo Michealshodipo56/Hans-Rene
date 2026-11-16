@@ -32,7 +32,11 @@ export function Header() {
             Our story
           </a>
         </div>
-        <a href="/#top" className="brand-link" aria-label="Hans and René home">
+        <a
+          href="/#top"
+          className="brand-link"
+          aria-label="Hans and René — Gelateria & Patisserie home"
+        >
           <img
             src="/images/logo.webp"
             width="90"

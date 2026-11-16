@@ -22,6 +22,8 @@ const selection = [
 ];
 export function FeaturedDesserts() {
   const [alternate, setAlternate] = useState<Record<string, boolean>>({});
+  const [requested, setRequested] = useState<Record<string, boolean>>({});
+  const [ready, setReady] = useState<Record<string, boolean>>({});
   return (
     <section
       id="products"
@@ -56,8 +58,17 @@ export function FeaturedDesserts() {
                 key={id}
                 className={styles.product}
                 data-alternate={!!alternate[id]}
+                data-ready={!!ready[id]}
               >
-                <div className={styles.visual}>
+                <div
+                  className={styles.visual}
+                  onPointerEnter={() =>
+                    setRequested((r) => (r[id] ? r : { ...r, [id]: true }))
+                  }
+                  onFocusCapture={() =>
+                    setRequested((r) => (r[id] ? r : { ...r, [id]: true }))
+                  }
+                >
                   <a
                     href={productUrl(p)}
                     aria-label={`View ${p.name} in the official shop`}
@@ -69,12 +80,15 @@ export function FeaturedDesserts() {
                       className={styles.primaryImage}
                       sizes="(max-width: 767px) 44vw, (max-width: 1023px) 29vw, 320px"
                     />
-                    <EditorialImage
-                      name={"alternate-" + id}
-                      alt={`Another view of ${p.name}, from the official product gallery`}
-                      className={styles.alternateImage}
-                      sizes="(max-width: 767px) 44vw, (max-width: 1023px) 29vw, 320px"
-                    />
+                    {requested[id] && (
+                      <EditorialImage
+                        name={"alternate-" + id}
+                        alt={`Another view of ${p.name}, from the official product gallery`}
+                        className={styles.alternateImage}
+                        sizes="(max-width: 767px) 44vw, (max-width: 1023px) 29vw, 320px"
+                        onLoad={() => setReady((r) => ({ ...r, [id]: true }))}
+                      />
+                    )}
                   </a>
                   <span className={styles.category}>{p.kind}</span>
                   <button
@@ -82,9 +96,10 @@ export function FeaturedDesserts() {
                     className={styles.swap}
                     aria-label={`See another view of ${p.name}`}
                     aria-pressed={!!alternate[id]}
-                    onClick={() =>
-                      setAlternate((a) => ({ ...a, [id]: !a[id] }))
-                    }
+                    onClick={() => {
+                      setRequested((r) => ({ ...r, [id]: true }));
+                      setAlternate((a) => ({ ...a, [id]: !a[id] }));
+                    }}
                   >
                     <svg
                       width="18"

@@ -5,6 +5,7 @@ export function EditorialImage({
   height = 800,
   sizes = "(max-width: 767px) 44vw, 320px",
   className = "",
+  onLoad,
 }: {
   name: string;
   alt: string;
@@ -12,6 +13,7 @@ export function EditorialImage({
   height?: number;
   sizes?: string;
   className?: string;
+  onLoad?: () => void;
 }) {
   return (
     <picture className={className}>
@@ -29,6 +31,7 @@ export function EditorialImage({
         alt={alt}
         loading="lazy"
         decoding="async"
+        onLoad={onLoad}
       />
     </picture>
   );
