@@ -6,11 +6,11 @@
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding-inline: var(--gutter);
+  padding: 2px var(--gutter);
   background: var(--deep);
   font-size: 9px;
   letter-spacing: 0.09em;
-  min-height: 36px;
+  min-height: 28px;
 }
 .announcement > span:nth-child(2) {
   font-family: var(--font-display), Georgia, serif;
@@ -18,28 +18,28 @@
   letter-spacing: -0.01em;
 }
 .announcement > a {
-  min-height: 26px;
+  min-height: 24px;
   display: flex;
   align-items: center;
   font-size: 9px;
 }
 .header :global(.nav-shell) {
-  height: 120px;
+  height: 80px;
   grid-template-columns: 1fr 170px 1fr;
   border-bottom: 0;
   position: relative;
 }
 .header :global(.brand-link) {
   width: 170px;
-  height: 112px;
+  height: 78px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 .header :global(.brand-link) img {
-  width: 88px;
-  height: 88px;
+  width: 64px;
+  height: 64px;
 }
 .brandDescriptor {
   font-size: 8px;
@@ -61,12 +61,12 @@
   gap: 32px;
   padding: 0 var(--gutter);
   border-block: 1px solid var(--line);
-  min-height: 52px;
+  min-height: 44px;
 }
 .categoryNav > a {
   display: flex;
   align-items: center;
-  min-height: 50px;
+  min-height: 44px;
   font-size: 12px;
   position: relative;
 }
@@ -125,9 +125,9 @@
 }
 @media (max-width: 767px) {
   .announcement {
-    min-height: 30px;
+    min-height: 28px;
     justify-content: center;
-    padding: 5px 16px;
+    padding: 4px 16px;
   }
   .announcement > span:nth-child(2) {
     font-family: var(--font-sans), sans-serif;
@@ -138,7 +138,7 @@
     display: none;
   }
   .header :global(.nav-shell) {
-    height: 94px;
+    height: 76px;
     display: flex;
     padding-inline: 20px;
   }
@@ -147,11 +147,11 @@
     left: 50%;
     transform: translateX(-50%);
     width: 124px;
-    height: 92px;
+    height: 74px;
   }
   .header :global(.brand-link) img {
-    width: 70px;
-    height: 70px;
+    width: 56px;
+    height: 56px;
   }
   .brandDescriptor {
     font-size: 6px;
