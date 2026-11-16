@@ -1,5 +1,9 @@
 # Asset provenance
 
+## Collection hero preview
+
+The Gelato collection hero reuses the authentic Pistachio original listed below, with its original background. It is visibly labelled as a hero-photography placeholder. `pistachio-hero-400.png` and `pistachio-hero-640.png` are PNG fallback encodings/resizes of that original, without enlargement; the existing AVIF/WebP derivatives remain the primary sources. No cutout, invented product or AI photo was introduced. See `data/collection-sources.json` for the six selected hero source dimensions and the outstanding transparent 1600px asset requirements, and `COLLECTION_HERO_REVIEW.md` for the current implementation.
+
 ## Product-led opening revision
 
 The revised hero uses the existing authentic `shared-gelato` photograph with real Zobo, carrot-cake and brownie photographs. Product prices appear only in the showcase and explorer. Eight alternate views were retrieved from each official WooCommerce product gallery on 16 November 2026, preserving the actual product identity. All originals are 800×800; 400/640/800px AVIF/WebP derivatives were made without enlargement. Alternate showcase images load on pointer, keyboard-focus or tap intent.

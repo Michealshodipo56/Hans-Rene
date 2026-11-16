@@ -1,6 +1,6 @@
 # Hans & René — A Little Sunshine, Served
 
-Landing-page implementation through Stage 5. Next.js App Router, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion and Radix Dialog. Dependencies are pinned in package.json and package-lock.json.
+Landing-page implementation through Stage 5, plus the first collection hero review. Next.js App Router, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion and Radix Dialog. Dependencies are pinned in package.json and package-lock.json.
 
 ## Run locally
 
@@ -13,6 +13,8 @@ Development preview: http://localhost:3000. For a production preview, run `npm r
 
 ## Current scope
 
+Collection pages are now in staged development. `/gelato-sorbet` contains the shared hero engine and the Gelato hero only, with an explicitly labelled real-photo placeholder pending a suitable cutout. See `COLLECTION_HERO_REVIEW.md` for the current preview, screenshots, measured results and review gate. `data/products.json` records 118 real products across six collections; it is not a live inventory integration. The collection catalogue and other five routes are not yet built.
+
 Latest design revision: the opening now leads with a four-photo dessert spread on desktop and mobile, followed by an eight-product shop showcase with real alternate-image reveals, prices and seven category links. The tasting counter follows the showcase. Hero pricing and the former sparse featured-product composition have been removed. See `FOOD_DESIGN_REVIEW.md` for the current evidence; older stage screenshots and measurements document earlier versions.
 
 - Responsive header and keyboard-accessible mobile navigation.
@@ -22,7 +24,7 @@ Latest design revision: the opening now leads with a four-photo dessert spread o
 - Footer, back-to-top control, skip link and styled loading, error and not-found states.
 - Reduced-motion CSS and JavaScript handling.
 
-The landing page also includes featured desserts, the founder story, celebrations and an interactive Lagos/Abuja outlet finder. Content, interactions and hardening changes are implemented. See `FINAL_REVIEW.md` for passed checks and remaining performance/accessibility limitations. Separate pages remain outside this landing-page scope. This is a local review build, not a live storefront. Shopping and enquiry links use the official services. There is no local checkout or purchase simulation. Preview metadata deliberately includes noindex/nofollow.
+The landing page also includes featured desserts, the founder story, celebrations and an interactive Lagos/Abuja outlet finder. Content, interactions and hardening changes are implemented. See `FINAL_REVIEW.md` for its passed checks and remaining performance/accessibility limitations. This is a local review build, not a live storefront. Shopping and enquiry links use the official services. There is no local checkout or purchase simulation. Preview metadata deliberately includes noindex/nofollow.
 
 ## Structure
 

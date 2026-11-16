@@ -1,0 +1,82 @@
+{
+  "note": "Desktop browser retained its existing 67% zoom. CSS viewport rounding is at most 1px from requested targets. No overflow, photo/copy collision or caption/drip collision at these samples.",
+  "checks": [
+    {
+      "captionClearOfDrip": true,
+      "copyClearOfPhoto": true,
+      "documentWidth": 337,
+      "headingCount": 1,
+      "imageLoaded": true,
+      "particles": 24,
+      "scrollWidth": 337,
+      "target": 360,
+      "viewport": 359
+    },
+    {
+      "captionClearOfDrip": true,
+      "copyClearOfPhoto": true,
+      "documentWidth": 367,
+      "headingCount": 1,
+      "imageLoaded": true,
+      "particles": 24,
+      "scrollWidth": 367,
+      "target": 390,
+      "viewport": 389
+    },
+    {
+      "captionClearOfDrip": true,
+      "copyClearOfPhoto": true,
+      "documentWidth": 746,
+      "headingCount": 1,
+      "imageLoaded": true,
+      "particles": 48,
+      "scrollWidth": 746,
+      "target": 768,
+      "viewport": 768
+    },
+    {
+      "captionClearOfDrip": true,
+      "copyClearOfPhoto": true,
+      "documentWidth": 1001,
+      "headingCount": 1,
+      "imageLoaded": true,
+      "particles": 48,
+      "scrollWidth": 1001,
+      "target": 1024,
+      "viewport": 1023
+    },
+    {
+      "captionClearOfDrip": true,
+      "copyClearOfPhoto": true,
+      "documentWidth": 1258,
+      "headingCount": 1,
+      "imageLoaded": true,
+      "particles": 48,
+      "scrollWidth": 1258,
+      "target": 1280,
+      "viewport": 1280
+    },
+    {
+      "captionClearOfDrip": true,
+      "copyClearOfPhoto": true,
+      "documentWidth": 1417,
+      "headingCount": 1,
+      "imageLoaded": true,
+      "particles": 48,
+      "scrollWidth": 1417,
+      "target": 1440,
+      "viewport": 1440
+    },
+    {
+      "captionClearOfDrip": true,
+      "copyClearOfPhoto": true,
+      "documentWidth": 1897,
+      "headingCount": 1,
+      "imageLoaded": true,
+      "particles": 48,
+      "scrollWidth": 1897,
+      "target": 1920,
+      "viewport": 1919
+    }
+  ]
+}
