@@ -1,6 +1,6 @@
 # Hans & René — A Little Sunshine, Served
 
-Stage 3 of the approved landing-page rebuild. Next.js App Router, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion and Radix Dialog. Dependencies are pinned in package.json and package-lock.json.
+Stage 4 of the approved landing-page rebuild. Next.js App Router, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion and Radix Dialog. Dependencies are pinned in package.json and package-lock.json.
 
 ## Run locally
 
@@ -9,18 +9,18 @@ npm ci
 npm run dev
 ```
 
-Development preview: http://localhost:3000. For a production preview, run `npm run build` followed by `npm run start`. `npm run typecheck` runs the TypeScript check separately.
+Development preview: http://localhost:3000. For a production preview, run `npm run build` followed by `npm run start`. `npm run typecheck` runs the TypeScript check separately; `npm test` runs the explorer regression tests.
 
 ## Current scope
 
 - Responsive header and keyboard-accessible mobile navigation.
 - Complete hero with verified brand logo, three authentic product photographs, current price snapshot and real product links.
 - One shared yellow disc moving from the hero to the collection introduction with native scrolling.
-- Collection introduction with five working links; full interactive product explorer comes in Stage 4.
+- Interactive five-collection tasting counter: 12 real products, Sorbet/Cupcake filters, remembered selections, keyboard tabs, previous/next, image failure/retry and accessible preview dialogs. Product and collection links lead to the official store.
 - Footer, back-to-top control, skip link and styled loading, error and not-found states.
 - Reduced-motion CSS and JavaScript handling.
 
-The landing page now also includes featured desserts, the founder story, celebrations and an interactive Lagos/Abuja outlet finder. The full product-preview explorer is still pending Stage 4. Separate pages remain outside this landing-page scope. This is a local review build, not a live storefront. Shopping and enquiry links use the official services. There is no local checkout or purchase simulation. Preview metadata deliberately includes noindex/nofollow.
+The landing page also includes featured desserts, the founder story, celebrations and an interactive Lagos/Abuja outlet finder. Its content and explorer are built; final accessibility and performance hardening is Stage 5. Separate pages remain outside this landing-page scope. This is a local review build, not a live storefront. Shopping and enquiry links use the official services. There is no local checkout or purchase simulation. Preview metadata deliberately includes noindex/nofollow.
 
 ## Structure
 
@@ -28,6 +28,10 @@ The landing page now also includes featured desserts, the founder story, celebra
 - `src/lib/design.ts`: collection metadata, store URL and JavaScript motion tokens.
 - `src/components/sun-journey.tsx`: GSAP shared-disc animation; loaded on first scroll.
 - `src/components/mobile-menu.tsx`: Radix focus management and Motion transitions; loaded on first open.
+- `src/components/collection-explorer.tsx`: collection controls and coordinated Motion transitions.
+- `src/components/explorer-preview.tsx`: Radix product dialog, loaded on first request.
+- `src/data/explorer-catalogue.ts`: typed, dated catalogue snapshot and product destinations.
+- `src/lib/explorer-state.ts`: deterministic selection/filter state; tested by `tests/explorer.test.ts`.
 - `src/fonts/`: self-hosted Latin font subsets and retained OFL licences. Fraunces is instanced to optical size 72 and weights 500–600.
 - `public/images/`: responsive AVIF/WebP derivatives and the original brand logo.
 - `DIRECTION_NOTE.md`: approved design direction and user amendments.
@@ -40,4 +44,4 @@ Prices currently come from the public WooCommerce Store API snapshot taken 16 No
 
 ## Review stages
 
-Stage 3 stops for visual review. Next: the interactive collection explorer, then full accessibility, responsive and performance hardening. Preserve the five collection colours and shared-disc motif throughout.
+Stage 4 stops for visual review. Next: full accessibility, reduced-motion and performance hardening. See `STAGE_4_REVIEW.md` for actual measurements and remaining targets. Preserve the five collection colours and shared-disc motif throughout.
