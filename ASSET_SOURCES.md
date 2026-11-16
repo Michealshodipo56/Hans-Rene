@@ -60,6 +60,8 @@ New originals below were verified at 800×800. AVIF/WebP derivatives at 160, 400
 
 ## Font licences
 
+Stage 5 adds 640px explorer derivatives, allowing the initial Pistachio explorer to reuse the hero's already-downloaded 640px image on mobile. No original was enlarged; every asset remains authentic brand photography.
+
 - Fraunces: `@fontsource-variable/fraunces@5.3.0`, Latin normal; optical size instanced to 72, weight range 500–600 with FontTools. OFL retained in `src/fonts/Fraunces-LICENSE.txt`.
 - DM Sans: `@fontsource-variable/dm-sans@5.3.0`, Latin variable normal. OFL retained in `src/fonts/DM-Sans-LICENSE.txt`.
 

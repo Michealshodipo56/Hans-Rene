@@ -1,6 +1,6 @@
 # Hans & René — A Little Sunshine, Served
 
-Stage 4 of the approved landing-page rebuild. Next.js App Router, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion and Radix Dialog. Dependencies are pinned in package.json and package-lock.json.
+Landing-page implementation through Stage 5. Next.js App Router, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion and Radix Dialog. Dependencies are pinned in package.json and package-lock.json.
 
 ## Run locally
 
@@ -20,7 +20,7 @@ Development preview: http://localhost:3000. For a production preview, run `npm r
 - Footer, back-to-top control, skip link and styled loading, error and not-found states.
 - Reduced-motion CSS and JavaScript handling.
 
-The landing page also includes featured desserts, the founder story, celebrations and an interactive Lagos/Abuja outlet finder. Its content and explorer are built; final accessibility and performance hardening is Stage 5. Separate pages remain outside this landing-page scope. This is a local review build, not a live storefront. Shopping and enquiry links use the official services. There is no local checkout or purchase simulation. Preview metadata deliberately includes noindex/nofollow.
+The landing page also includes featured desserts, the founder story, celebrations and an interactive Lagos/Abuja outlet finder. Content, interactions and hardening changes are implemented. See `FINAL_REVIEW.md` for passed checks and remaining performance/accessibility limitations. Separate pages remain outside this landing-page scope. This is a local review build, not a live storefront. Shopping and enquiry links use the official services. There is no local checkout or purchase simulation. Preview metadata deliberately includes noindex/nofollow.
 
 ## Structure
 
@@ -28,7 +28,7 @@ The landing page also includes featured desserts, the founder story, celebration
 - `src/lib/design.ts`: collection metadata, store URL and JavaScript motion tokens.
 - `src/components/sun-journey.tsx`: GSAP shared-disc animation; loaded on first scroll.
 - `src/components/mobile-menu.tsx`: Radix focus management and Motion transitions; loaded on first open.
-- `src/components/collection-explorer.tsx`: collection controls and coordinated Motion transitions.
+- `src/components/collection-explorer.tsx`: collection controls; CSS transitions reuse the shared motion tokens without loading Motion during the hero paint.
 - `src/components/explorer-preview.tsx`: Radix product dialog, loaded on first request.
 - `src/data/explorer-catalogue.ts`: typed, dated catalogue snapshot and product destinations.
 - `src/lib/explorer-state.ts`: deterministic selection/filter state; tested by `tests/explorer.test.ts`.
@@ -44,4 +44,4 @@ Prices currently come from the public WooCommerce Store API snapshot taken 16 No
 
 ## Review stages
 
-Stage 4 stops for visual review. Next: full accessibility, reduced-motion and performance hardening. See `STAGE_4_REVIEW.md` for actual measurements and remaining targets. Preserve the five collection colours and shared-disc motif throughout.
+The landing page is ready for final visual review. Mobile LCP remains above target and INP has not been measured. A manual screen-reader session and physical-device checks remain advisable before release. See `FINAL_REVIEW.md` for actual results. Publication has not been performed.
