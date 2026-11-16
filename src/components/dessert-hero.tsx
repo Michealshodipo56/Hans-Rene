@@ -1,4 +1,4 @@
-import { Arrow } from "./icons";
+import { Arrow, DessertIcon } from "./icons";
 import { SunJourney } from "./sun-journey";
 import { store } from "@/lib/design";
 import styles from "./dessert-hero.module.css";
@@ -72,7 +72,8 @@ export function DessertHero() {
             </a>
           </div>
           <p className={styles.note}>
-            <span aria-hidden="true">✳</span> Small batches. Big happy feelings.
+            <DessertIcon kind="cookie" size={28} /> Small batches. Big happy
+            feelings.
           </p>
         </div>
         <div
@@ -118,13 +119,21 @@ export function DessertHero() {
       </div>
       <div className={styles.ribbon}>
         <span>GELATO & SORBET</span>
-        <i>✳</i>
+        <i>
+          <DessertIcon kind="gelato" size={24} />
+        </i>
         <span>CAKES & CUPCAKES</span>
-        <i>✳</i>
+        <i>
+          <DessertIcon kind="cupcake" size={24} />
+        </i>
         <span>PASTRIES & LOAVES</span>
-        <i>✳</i>
+        <i>
+          <DessertIcon kind="cake" size={24} />
+        </i>
         <span>THE LITTLE TREATS</span>
-        <i>✳</i>
+        <i>
+          <DessertIcon kind="cookie" size={24} />
+        </i>
         <span>MADE WITH JOY, SINCE 2010</span>
       </div>
     </section>

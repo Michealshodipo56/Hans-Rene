@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef } from "react";
+import { DessertIcon } from "./icons";
 
 /** GSAP is the sole owner of the shared disc's transform. */
 export function SunJourney() {
@@ -86,13 +87,7 @@ export function SunJourney() {
           <br />
           <i>sweet moments.</i>
         </span>
-        <svg viewBox="0 0 24 24" width="22" height="22">
-          <path
-            d="M12 3v18M3 12h18M6 6l12 12M6 18 18 6"
-            stroke="currentColor"
-            strokeWidth="1.2"
-          />
-        </svg>
+        <DessertIcon kind="gelato" size={24} />
       </div>
     </div>
   );

@@ -194,6 +194,8 @@
   overflow: hidden;
 }
 .ribbon i {
+  display: flex;
+  align-items: center;
   font-style: normal;
   font-size: 20px;
   line-height: 1;
@@ -420,6 +422,44 @@
     order: 5;
     margin: 16px 0 8px;
     max-width: 42ch;
+  }
+}
+@media (min-width: 768px) {
+  .tableau {
+    width: 92%;
+    max-width: 660px;
+    min-height: clamp(560px, 39vw, 590px);
+  }
+  .mainDish {
+    max-width: 442px;
+  }
+  .tableau > a {
+    width: clamp(138px, 13.8vw, 193px);
+  }
+  .tableau :global(.sun-origin) {
+    width: 101px;
+    height: 101px;
+  }
+  .note > svg {
+    color: #6c3a2d;
+  }
+}
+@media (min-width: 768px) and (max-width: 1100px) {
+  .tableau {
+    min-height: 480px;
+  }
+  .tableau > a {
+    width: 138px;
+  }
+  .tableau :global(.sun-origin) {
+    width: 68px;
+    height: 68px;
+  }
+}
+@media (max-width: 767px) {
+  .ribbon svg {
+    width: 18px;
+    height: 18px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

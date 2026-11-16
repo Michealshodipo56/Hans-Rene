@@ -177,7 +177,7 @@
   border-color: var(--ink);
   background: #f7f2e84d;
 }
-.smallStar {
+.dessertMark {
   display: inline-block;
   font-size: 56px;
   margin-top: 32px;
@@ -544,7 +544,7 @@
     margin: 0 0 0 auto;
     align-self: end;
   }
-  .smallStar {
+  .dessertMark {
     display: none;
   }
   .productStage {
@@ -622,7 +622,7 @@
     max-width: 12ch;
   }
   .collectionCaption,
-  .smallStar {
+  .dessertMark {
     display: none;
   }
   .filterRow {

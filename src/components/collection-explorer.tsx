@@ -16,7 +16,7 @@ import {
   selectedProduct,
 } from "@/lib/explorer-state";
 import { ExplorerPhoto } from "./explorer-photo";
-import { Arrow } from "./icons";
+import { Arrow, DessertIcon } from "./icons";
 import styles from "./explorer.module.css";
 
 const Preview = dynamic(() => import("./explorer-preview"), {
@@ -141,8 +141,19 @@ export function CollectionExplorer() {
                 </button>
               ))}
             </div>
-            <span className={styles.smallStar} aria-hidden="true">
-              ✳
+            <span className={styles.dessertMark} aria-hidden="true">
+              <DessertIcon
+                kind={
+                  state.collection === "Cakes"
+                    ? "cake"
+                    : state.collection === "Gelato"
+                      ? "gelato"
+                      : state.collection === "Pastries"
+                        ? "cupcake"
+                        : "cookie"
+                }
+                size={52}
+              />
             </span>
           </div>
           <div className={styles.productStage}>
