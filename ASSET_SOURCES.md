@@ -46,6 +46,22 @@ Story: https://hansandrene.com/our-story/. Events: https://hansandrene.com/event
 
 ## Font provenance
 
+## Stage 4 explorer snapshot
+
+The curated explorer uses 12 products refreshed from the public WooCommerce Store API on 16 November 2026 (`/wp-json/wc/store/v1/products?per_page=100`, pages 1 and 2). `src/data/explorer-catalogue.ts` preserves the official product descriptions as plain text, currency-normalized prices, cake price ranges and stock state. Category headlines are proposed campaign copy. The listed counts describe this curated selection, not the entire official catalogue. Sorbets and cupcakes are filters within Gelato and Cakes respectively.
+
+New originals below were verified at 800×800. AVIF/WebP derivatives at 160, 400 and 800px were created without enlargement. Explorer photography is capped at 400 CSS px; thumbnails use 160px derivatives. Existing product photographs are reused with additional 160px derivatives.
+
+| Local name | Official original |
+|---|---|
+| zobo | https://hansandrene.com/wp-content/uploads/2025/06/Zobo-sorbet.jpg |
+| agbalumo | https://hansandrene.com/wp-content/uploads/2025/06/agbalumo.jpg |
+| lemon-loaf | https://hansandrene.com/wp-content/uploads/2025/06/lemon.jpg |
+| chocolate-chip-cookie | https://hansandrene.com/wp-content/uploads/2025/06/chocolate_chip_cookie.jpg |
+| sticky-toffee-pudding | https://hansandrene.com/wp-content/uploads/2025/06/sticky-toffee.jpg |
+
+## Font licences
+
 - Fraunces: `@fontsource-variable/fraunces@5.3.0`, Latin normal; optical size instanced to 72, weight range 500–600 with FontTools. OFL retained in `src/fonts/Fraunces-LICENSE.txt`.
 - DM Sans: `@fontsource-variable/dm-sans@5.3.0`, Latin variable normal. OFL retained in `src/fonts/DM-Sans-LICENSE.txt`.
 
