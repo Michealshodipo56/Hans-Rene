@@ -2,7 +2,8 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { Arrow } from "@/components/icons";
 import { SunJourney } from "@/components/sun-journey";
-import { collections, store } from "@/lib/design";
+import { store } from "@/lib/design";
+import { CollectionExplorer } from "@/components/collection-explorer";
 import { FeaturedDesserts } from "@/components/featured-desserts";
 import { BrandStory } from "@/components/brand-story";
 import { Celebrations } from "@/components/celebrations";
@@ -191,28 +192,7 @@ export default function Home() {
                 </p>
               </div>
             </div>
-            <nav
-              className="collection-links"
-              aria-label="Browse collections on the official store"
-            >
-              {collections.map((c, i) => (
-                <a
-                  key={c.name}
-                  href={store + c.href}
-                  style={
-                    { "--collection-surface": c.color } as React.CSSProperties
-                  }
-                >
-                  <span className="collection-number">0{i + 1}</span>
-                  <span className="collection-name">{c.name}</span>
-                  <Arrow diagonal />
-                  <span className="collection-note">{c.note}</span>
-                </a>
-              ))}
-            </nav>
-            <p className="collection-store-note">
-              Explore the collections in our official shop <Arrow diagonal />
-            </p>
+            <CollectionExplorer />
           </section>
         </div>
         <div id="narrative">
