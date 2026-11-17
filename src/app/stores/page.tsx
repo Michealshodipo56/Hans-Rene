@@ -1,3 +1,7 @@
-import { Header } from "@/components/header";import { Footer } from "@/components/footer";import { outlets } from "@/data/landing-content";import styles from "../content-pages.module.css";
-export const metadata={title:"Find a Gelateria — Hans & René"};
-export default function Stores(){return <><Header/><main id="main" tabIndex={-1} className={styles.page}><p className="eyebrow">LAGOS & ABUJA</p><h1>Come say hello.</h1><p>Find your nearest Hans & René gelateria. Please confirm opening hours with the outlet before travelling.</p>{outlets.map(o=><article className={styles.outlet} key={o.id}><p className="eyebrow">{o.city} · {o.type}</p><h2>{o.name}</h2><address>{o.address}</address><p>{o.hours.join(" · ")}</p><a href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent("Hans & René "+o.name+", "+o.address)}`} target="_blank" rel="noopener noreferrer">Get directions ↗</a><a href={`tel:${o.phone}`}>Call {o.phoneDisplay} ↗</a></article>)}</main><Footer/></>}
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { StoreExplorer } from "@/components/store-explorer";
+import styles from "../service-pages.module.css";
+
+export const metadata = { title: "Find a Gelateria — Hans & René", description: "Find Hans & René gelaterias and the bakery in Lagos and Abuja." };
+export default function Stores() { return <><Header/><main id="main" tabIndex={-1} className={styles.storesPage}><div className={styles.storesIntro}><p className="eyebrow">LAGOS & ABUJA</p><h1>Come say<br/><em>hello.</em></h1><p>There’s a little sweet spot waiting for you. Browse the gelaterias, find the bakery for cake pickup, and get directions to the door.</p><img src="/images/location-official.webp" width="768" height="461" alt="Hans & René gelato counter in Lagos"/></div><StoreExplorer/></main><Footer/></>; }
