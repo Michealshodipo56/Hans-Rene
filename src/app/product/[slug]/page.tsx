@@ -2,12 +2,31 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { AddToRequest } from "@/components/add-to-request";
 import catalogue from "../../../../data/products.json";
 import styles from "../../content-pages.module.css";
 
-type Props={params:Promise<{slug:string}>};
-export function generateStaticParams(){return catalogue.products.map(p=>({slug:p.slug}));}
-export const dynamicParams=false;
-export async function generateMetadata({params}:Props):Promise<Metadata>{const {slug}=await params;const p=catalogue.products.find(x=>x.slug===slug);return {title:p?`${p.name} — Hans & René`:"Product not found",description:p?.description||"Explore Hans & René treats."};}
-const money=(n:number)=>`₦${n.toLocaleString("en-NG")}`;
-export default async function ProductPage({params}:Props){const {slug}=await params;const p=catalogue.products.find(x=>x.slug===slug);if(!p)notFound();const category=p.collection;const price=p.price!==undefined?money(p.price):p.priceMin!==undefined&&p.priceMax!==undefined?`${money(p.priceMin)} to ${money(p.priceMax)}`:"Price [PLACEHOLDER]";return <><Header/><main id="main" tabIndex={-1} className={styles.productPage}><div className={styles.productGallery}><div className={styles.productMain}><img src={p.image} alt={p.name} width="800" height="800"/></div>{p.images[1]&&<img className={styles.productAlt} src={p.images[1]} alt={`${p.name}, another view`} width="800" height="800" loading="lazy"/>}</div><div className={styles.productInfo}><p className="eyebrow"><a href={`/${category}`}>{category.replace("-sorbet"," & sorbet").toUpperCase()}</a> / HANDCRAFTED IN NIGERIA</p><h1>{p.name}</h1><p className={styles.productPrice}>{price}</p>{p.containsAlcohol&&<strong className={styles.notice}>CONTAINS ALCOHOL</strong>}<p className={styles.productDescription}>{p.description||"Description [PLACEHOLDER]"}</p><p className={styles.availability}>{p.status}{p.stockStatus==="out of stock"?" · Currently listed as out of stock on the live store":""}</p>{p.status==="In stores"?<a className={styles.primaryLink} href="/stores">Find a gelateria ↗</a>:p.status==="Order on WhatsApp"?<a className={styles.primaryLink} href={p.actionUrl} target="_blank" rel="noopener noreferrer">Order on WhatsApp ↗</a>:<a className={styles.primaryLink} href={p.url} target="_blank" rel="noopener noreferrer">Purchase on official store ↗</a>}<p className={styles.sourceNote}>Prices as of 16 November 2026. Confirm final price and availability before ordering. The purchase link opens the official service.</p><a className={styles.backLink} href={`/${category}`}>← Back to {category.replace("-sorbet"," & sorbet")}</a></div></main><Footer/></>}
+type Props = { params: Promise<{ slug: string }> };
+export function generateStaticParams() { return catalogue.products.map(product => ({ slug: product.slug })); }
+export const dynamicParams = false;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const product = catalogue.products.find(item => item.slug === slug);
+  return { title: product ? `${product.name} — Hans & René` : "Product not found", description: product?.description || "Explore Hans & René treats." };
+}
+const money = (value: number) => `₦${value.toLocaleString("en-NG")}`;
+export default async function ProductPage({ params }: Props) {
+  const { slug } = await params;
+  const product = catalogue.products.find(item => item.slug === slug);
+  if (!product) notFound();
+  const category = product.collection;
+  const price = product.price !== undefined ? money(product.price) : product.priceMin !== undefined && product.priceMax !== undefined ? `${money(product.priceMin)} to ${money(product.priceMax)}` : "Price [PLACEHOLDER]";
+  const available = product.stockStatus !== "out of stock";
+  return <><Header/><main id="main" tabIndex={-1} className={styles.productPage}>
+    <div className={styles.productGallery}><div className={styles.productMain}><img src={product.image} alt={product.name} width="800" height="800"/></div>{product.images[1] && <img className={styles.productAlt} src={product.images[1]} alt={`${product.name}, another view`} width="800" height="800" loading="lazy"/>}</div>
+    <div className={styles.productInfo}><p className="eyebrow"><a href={`/${category}`}>{category.replace("-sorbet", " & sorbet").toUpperCase()}</a> / HANDCRAFTED IN NIGERIA</p><h1>{product.name}</h1><p className={styles.productPrice}>{price}</p>{product.containsAlcohol && <strong className={styles.notice}>CONTAINS ALCOHOL</strong>}<p className={styles.productDescription}>{product.description || "Description [PLACEHOLDER]"}</p><p className={styles.availability}>{product.status === "In stores" ? "Available in stores" : available ? "Ask the team to confirm availability" : "Listed as out of stock on the catalogue snapshot"}</p>
+      {product.status === "In stores" ? <a className={styles.primaryLink} href="/stores">Find a gelateria ↗</a> : available ? <AddToRequest slug={product.slug}/> : <a className={styles.primaryLink} href="/contact">Ask about availability ↗</a>}
+      <p className={styles.sourceNote}>Prices as of 16 November 2026. Final price and availability are confirmed by the team. Adding this item prepares an enquiry; it does not place or pay for an order.</p><a className={styles.backLink} href={`/${category}`}>← Back to {category.replace("-sorbet", " & sorbet")}</a>
+    </div>
+  </main><Footer/></>;
+}

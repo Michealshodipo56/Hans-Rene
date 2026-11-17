@@ -2,6 +2,7 @@
 import { useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { Arrow, Pin } from "./icons";
+import { CartLink } from "./cart-link";
 import { shopCategories, collectionHref } from "@/lib/design";
 import styles from "./header.module.css";
 const MobileMenu = dynamic(() => import("./mobile-menu"), {
@@ -45,6 +46,7 @@ export function Header() {
           ))}
         </div>
         <div className="nav-right">
+          <CartLink />
           <a className="nav-link" href="/our-story">
             Our story
           </a>

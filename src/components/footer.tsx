@@ -23,6 +23,7 @@ export function Footer() {
             <a href="/our-story">Our story</a>
             <a href="/events">Events & celebrations</a>
             <a href="/gift-card">Gift a little joy</a>
+            <a href="/cart">Your request bag</a>
           </div>
           <div>
             <h3>Come say hello</h3>

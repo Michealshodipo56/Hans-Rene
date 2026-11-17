@@ -175,3 +175,5 @@
     height: 18px;
   }
 }
+
+.cartLink{display:flex;align-items:center;gap:6px;min-width:44px;min-height:44px;font-size:12px;white-space:nowrap}.cartLink span{font-size:11px}@media(max-width:767px){.cartLink{justify-content:center}.cartLink span{font-size:0}.cartLink span:not(:empty)::after{content:""}}

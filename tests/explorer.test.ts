@@ -77,7 +77,7 @@ test("price ranges and availability preserve the catalogue meaning", () => {
   assert.equal(productPrice(doughnut), "₦3,200");
   assert.equal(
     productUrl(doughnut),
-    "https://hansandrene.com/product/glazed-doughnuts/",
+    "/product/glazed-doughnuts",
   );
 });
 test("every collection has real products, valid prices and all responsive image files", () => {

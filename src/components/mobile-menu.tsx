@@ -11,7 +11,7 @@ import { Arrow } from "./icons";
 import { motionTokens, shopCategories, collectionHref } from "@/lib/design";
 const navigation = [
   { label: "The sweet shop", href: "/shop" },
-  { label: "The collection", href: "/shop" },
+  { label: "Your request bag", href: "/cart" },
   { label: "Our story", href: "/our-story" },
   { label: "Find a gelateria", href: "/stores" },
 ];
