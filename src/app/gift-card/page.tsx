@@ -1,0 +1,3 @@
+import { Header } from "@/components/header";import { Footer } from "@/components/footer";import styles from "../content-pages.module.css";
+export const metadata={title:"Gift a Little Joy — Hans & René"};
+export default function GiftCard(){return <><Header/><main id="main" tabIndex={-1} className={styles.page}><p className="eyebrow">A LITTLE JOY, WRAPPED UP</p><h1>Give them<br/>something sweet.</h1><p>Hans & René offers a gift card on its official store. Local gift card purchase and redemption are not connected yet. Contact the team to confirm current options and how to buy.</p><a className={styles.primaryLink} href="/contact">Ask about gift cards ↗</a></main><Footer/></>}
