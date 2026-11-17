@@ -42,9 +42,9 @@ export const collections = [
 ] as const;
 
 export const store = "https://hansandrene.com/";
-// Keep unfinished collections on the live shop until their review gates pass.
 export function collectionHref(path: string) {
-  return path === "gelato-sorbet/" ? "/gelato-sorbet" : store + path;
+  const slug = path.replace(/\/$/, "");
+  return ["gelato-sorbet", "cakes", "cupcakes", "pastries", "loaves", "treats"].includes(slug) ? `/${slug}` : store + path;
 }
 export const shopCategories = [
   { name: "Gelato", href: "gelato-sorbet/" },
