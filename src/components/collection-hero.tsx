@@ -1,91 +1,25 @@
 import type { CSSProperties } from "react";
-import type { CollectionHeroConfig, HeroParticleKind } from "@/lib/collection-hero";
-import { makeHeroParticles } from "@/lib/collection-hero";
-import { Arrow, DessertIcon } from "./icons";
-import { CollectionHeroPhoto } from "./collection-hero-photo";
 import { CollectionHeroMotion } from "./collection-hero-motion";
+import { Arrow } from "./icons";
 import styles from "./collection-hero.module.css";
 
-function ParticleShape({ kind }: { kind: HeroParticleKind }) {
-  if (kind === "sprinkle") return <rect x="9" y="2" width="6" height="20" rx="3" />;
-  if (kind === "melt") return <path d="M12 1C10 6 4 11 4 16a8 8 0 0 0 16 0C20 11 14 6 12 1Z" />;
-  if (kind === "flake") return <ellipse cx="12" cy="12" rx="5" ry="10" />;
-  if (kind === "sugar") return <path d="m12 2 9 10-9 10L3 12Z" />;
-  return <path d="m5 4 12-2 5 10-6 10-13-5Z" />;
-}
-
-export function CollectionHero({ config }: { config: CollectionHeroConfig }) {
-  const id = `hero-${config.slug}`;
-  const particles = makeHeroParticles(config.seed, config.particles);
-  return (
-    <section
-      id={id}
-      className={styles.hero}
-      aria-labelledby={`${id}-title`}
-      style={{ "--collection-surface": config.surface, "--collection-drip": config.drip } as CSSProperties}
-    >
-      <CollectionHeroMotion id={id} />
-      <div className={styles.inner}>
-        <div className={styles.breadcrumb}>
-          <a href="/">The sweet shop</a><span aria-hidden="true">/</span>
-          <span>{config.name}</span>
-        </div>
-        <div className={styles.wordMask} aria-hidden="true">
-          <span className={styles.word}>{config.word}</span>
-        </div>
-        {[false, true].map((front) => (
-          <div
-            key={String(front)}
-            className={`${styles.particleDepth} ${front ? styles.frontParticles : styles.backParticles}`}
-            aria-hidden="true"
-          >
-            <div className={styles.particleScroll} data-scroll-drift={front ? -5 : 5}>
-              {particles.filter((p) => p.front === front).map((particle) => (
-                <span
-                  key={particle.id}
-                  className={`${styles.particle} ${particle.id >= 24 ? styles.desktopParticle : ""} ${styles[`colour${particle.colour}`]}`}
-                  style={{ left: `${particle.x}%`, top: `${particle.y}%`, width: particle.size, height: particle.size, "--particle-angle": `${particle.rotation}deg`, "--particle-delay": `${particle.delay}ms` } as CSSProperties}
-                >
-                  <svg viewBox="0 0 24 24"><ParticleShape kind={particle.kind} /></svg>
-                </span>
-              ))}
-            </div>
-          </div>
-        ))}
-        <div className={styles.photoDepth}>
-          <div className={styles.photoScroll} data-scroll-drift={-5}>
-            <figure className={styles.photoArrival}>
-              <div className={styles.photoHalo} aria-hidden="true" />
-              <CollectionHeroPhoto {...config.photo} />
-              <figcaption className={styles.photoCaption}>
-                <span>{config.photo.product} <span className={styles.inStores}>· {config.photo.status}</span></span>
-                <small>Hero photography placeholder —<br />high-resolution cutout required</small>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-        <div className={styles.content}>
-          <p className="eyebrow">{config.tagline}</p>
-          <h1 id={`${id}-title`}>{config.name}</h1>
-          <p className={styles.description}>{config.description}</p>
-          <a className={`button ${styles.cta}`} href={config.cta.href}>
-            {config.cta.label}<Arrow diagonal />
-          </a>
-        </div>
-        <div className={styles.storeNote}>
-          <DessertIcon kind="gelato" size={38} />
-          <span>Handcrafted in Nigeria.<br />Since 2010.</span>
-          <a href="/#locations">Find a gelateria <Arrow diagonal /></a>
-        </div>
+export function CollectionHero() {
+  return <section id="hero-gelato-sorbet" className={styles.hero} aria-labelledby="gelato-title">
+    <CollectionHeroMotion id="hero-gelato-sorbet" />
+    <div className={styles.inner}>
+      <nav className={styles.breadcrumb} aria-label="Breadcrumb"><a href="/">The sweet shop</a><span aria-hidden="true">/</span><span>Gelato & Sorbet</span></nav>
+      <div className={styles.wordMask} aria-hidden="true"><span className={styles.word}>GELATO</span></div>
+      <div className={styles.backParticles} aria-hidden="true" data-scroll-drift={4}>{Array.from({length:18},(_,i)=><i key={i} className={styles.particle} style={{"--i":i,"--x":`${(i*37)%96}%`,"--y":`${15+(i*29)%64}%`} as CSSProperties}/>)}</div>
+      <div className={styles.productDepth} data-scroll-drift={-5}>
+        <picture className={styles.productPicture}>
+          <source media="(max-width: 767px)" srcSet="/images/gelato-campaign-mobile.webp" />
+          <img src="/images/gelato-campaign.webp" width="1024" height="1536" alt="Stylized pistachio gelato cone with floating nuts and chocolate, created as campaign artwork" fetchPriority="high" />
+        </picture>
       </div>
-      <div className={styles.drip} aria-hidden="true">
-        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
-          <path d="M0 0H1440V100H0Z" fill="var(--collection-drip)" />
-          <path className={styles.dripEdge} d="M0 0H1440V22C1404 22 1420 58 1394 58S1386 21 1358 21H1280C1248 21 1269 81 1237 81S1228 20 1199 20H1120C1091 20 1110 43 1085 43S1077 20 1051 20H933C902 20 922 67 892 67S884 20 852 20H742C712 20 729 44 704 44S695 20 669 20H550C515 20 538 91 506 91S498 20 465 20H339C308 20 328 61 300 61S292 20 261 20H145C119 20 131 42 107 42S97 20 72 20H0Z" fill="var(--collection-surface)" />
-          <g className={styles.dropOne}><ellipse cx="506" cy="34" rx="7" ry="10" fill="var(--collection-surface)" /></g>
-          <g className={styles.dropTwo}><ellipse cx="1237" cy="31" rx="6" ry="9" fill="var(--collection-surface)" /></g>
-        </svg>
-      </div>
-    </section>
-  );
+      <div className={styles.frontParticles} aria-hidden="true" data-scroll-drift={-5}>{Array.from({length:10},(_,i)=><i key={i} className={styles.particle} style={{"--i":i,"--x":`${8+(i*53)%84}%`,"--y":`${24+(i*37)%59}%`} as CSSProperties}/>)}</div>
+      <div className={styles.copy}><p className="eyebrow">HANDCRAFTED IN NIGERIA · SINCE 2010</p><h1 id="gelato-title">Gelato &<br/>Sorbet</h1><p>Silky, creamy, and swirled with magic. Meet the scoops that make any day sweeter.</p><a className={styles.cta} href="#flavours">Explore the flavours <Arrow diagonal /></a></div>
+      <div className={styles.sideNote}><span>01 / THE SWEET LIFE</span><p>Fresh scoops. Endless little joys.</p><span className={styles.artNote}>Hero image: generated campaign artwork</span></div>
+    </div>
+    <div className={styles.drip} aria-hidden="true"><svg viewBox="0 0 1440 118" preserveAspectRatio="none"><path fill="#e4e8d6" d="M0 0H1440V43c-23-1-18 63-46 63s-19-66-47-66h-99c-26 0-16 39-42 39s-15-39-41-39h-111c-31 0-16 76-49 76s-18-75-50-75H839c-32 0-14 37-44 37s-15-37-45-37H631c-27 0-15 58-43 58s-16-58-43-58H427c-32 0-14 75-48 75s-17-75-50-75H196c-26 0-13 36-42 36s-14-36-43-36H0Z"/></svg></div>
+  </section>;
 }
