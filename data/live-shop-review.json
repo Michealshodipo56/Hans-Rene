@@ -1,0 +1,388 @@
+{
+  "reviewDate": "2026-11-16",
+  "pages": [
+    {
+      "sourceUrl": "https://hansandrene.com/shop/",
+      "resolvedUrl": "https://hansandrene.com/shop/",
+      "httpStatus": 200,
+      "sourceSha256": "f88d79625241fa101d875f273571cc3b9245a48330c0d900616297b8bb5c360a",
+      "renderedProducts": 20,
+      "alternatePhotoCards": 16,
+      "outBadges": 18,
+      "purchaseStates": {
+        "Plain product link": 20
+      },
+      "productNames": [
+        "Apple Crumble",
+        "Banana Loaf",
+        "Beef Pie",
+        "Bologna Pie",
+        "Brownie",
+        "Carrot Loaf",
+        "Cassava Crisps",
+        "Chicken Pie",
+        "Chocolate Chip Cookie",
+        "Chocolate Filled Doughnut",
+        "Coconut Lemon Poppyseed Cookie",
+        "Fruit and Nuts Granola",
+        "Glazed Doughnuts",
+        "Hazelnut Chip Cookie",
+        "Joy (Cake) Jars",
+        "Knotty by nature",
+        "Lagos to Dubai",
+        "Lemon Curd Jam Filled Doughnut",
+        "Lemon Loaf",
+        "Malva Pudding"
+      ]
+    },
+    {
+      "sourceUrl": "https://hansandrene.com/cakes/",
+      "resolvedUrl": "https://hansandrene.com/cakes/",
+      "httpStatus": 200,
+      "sourceSha256": "23d8cfa6ce1b38b19077f335ca7f644d8835a4d9bca74aafe6bd021ad871e811",
+      "renderedProducts": 25,
+      "alternatePhotoCards": 24,
+      "outBadges": 2,
+      "purchaseStates": {
+        "Order on WhatsApp": 23,
+        "Plain product link": 2
+      },
+      "productNames": [
+        "Alice in Chocolate Land",
+        "Banana Pecan",
+        "Banana Speculoos",
+        "Berry Chantilly",
+        "Berry Medley Cheesecake",
+        "Black Forest",
+        "Burnt Basque Cheesecake",
+        "Cake Slices",
+        "Carrot Cake",
+        "Chocolate Decadence",
+        "Chocolate Mocha",
+        "Coconut Raspberry",
+        "Golden Oreo",
+        "Joy (Cake) Jars",
+        "Lemon Raspberry",
+        "Malty Magic",
+        "Nutty Chocolate Cake",
+        "Peanut Butter & Jelly Cake",
+        "Pistachio Raspberry Cake",
+        "Red Velvet Cheesecake",
+        "Red Velvet Oreo",
+        "Strawberry Champagne",
+        "Swalty Cake",
+        "Tiramisu Cake",
+        "Victoria Sponge Cake"
+      ]
+    },
+    {
+      "sourceUrl": "https://hansandrene.com/gelato-sorbet/",
+      "resolvedUrl": "https://hansandrene.com/gelato-sorbet/",
+      "httpStatus": 200,
+      "sourceSha256": "e54fc6844ef0d8a5267c9d9de718e4d6cc3f995eb5b8e0010a7a49984531c1dd",
+      "renderedProducts": 48,
+      "alternatePhotoCards": 46,
+      "outBadges": 0,
+      "purchaseStates": {
+        "In stores": 48
+      },
+      "productNames": [
+        "5 mini scoops",
+        "Agbalumo",
+        "Banofee",
+        "Biscuit",
+        "Black Forest",
+        "Cherry Amarena",
+        "Chocolate Brownie",
+        "Coffee",
+        "Cookie Monster",
+        "Cookies & Cream",
+        "Creme Brulee",
+        "Ferrero Rocher",
+        "Fruit of the Forest",
+        "Gelato Tubs (1 pint)",
+        "Green Apple",
+        "Green Apple Kiwi Sorbet",
+        "Hazelnut",
+        "Honeycomb",
+        "Kids Special Gelato",
+        "Lemon",
+        "Malted Milk",
+        "Mango",
+        "Mascarpone & Figs",
+        "Milky Bar",
+        "Nocciolatte",
+        "Nutella",
+        "Passion Fruit Sorbet",
+        "Pineapple",
+        "Pink Grapefruit",
+        "Pistachio",
+        "Raspberry Sorbet",
+        "Red Velvet Cheesecake",
+        "Risky Whisky",
+        "Salted Caramel",
+        "Salted Caramel Popcorn",
+        "Snickerdoodle",
+        "Stracciatella",
+        "Strawberry",
+        "Strawberry Cheesecake",
+        "Tiramisu",
+        "Unicorn Gelato",
+        "Vanilla",
+        "Vegan Vanilla",
+        "Watermelon",
+        "White Chocolate Caramel Cookies",
+        "White Chocolate Stracciatella",
+        "Yoghurt Forest",
+        "Zobo"
+      ]
+    },
+    {
+      "sourceUrl": "https://hansandrene.com/treats/",
+      "resolvedUrl": "https://hansandrene.com/treats/",
+      "httpStatus": 200,
+      "sourceSha256": "2564498650b2dafb5c2a074561367791614f0c3252392c63eaf954509b213df4",
+      "renderedProducts": 18,
+      "alternatePhotoCards": 14,
+      "outBadges": 17,
+      "purchaseStates": {
+        "Plain product link": 18
+      },
+      "productNames": [
+        "Apple Crumble",
+        "Cassava Crisps",
+        "Chocolate Chip Cookie",
+        "Coconut Lemon Poppyseed Cookie",
+        "Fruit and Nuts Granola",
+        "Hazelnut Chip Cookie",
+        "Joy (Cake) Jars",
+        "Knotty by nature",
+        "Lagos to Dubai",
+        "Malva Pudding",
+        "Overnight Oats",
+        "Plantain Chips",
+        "Sticky Toffee Pudding",
+        "Sweet Potato Chips",
+        "Too floss to handle",
+        "Triple Chocolate Chip Cookie",
+        "Ultimate Cookie",
+        "White Cranberry Cookie"
+      ]
+    },
+    {
+      "sourceUrl": "https://hansandrene.com/loaves/",
+      "resolvedUrl": "https://hansandrene.com/loaves/",
+      "httpStatus": 200,
+      "sourceSha256": "4dd4ecf091c20e0ed75085cb150d166c868466747b95f51ac1d86f75c937901d",
+      "renderedProducts": 5,
+      "alternatePhotoCards": 5,
+      "outBadges": 5,
+      "purchaseStates": {
+        "Plain product link": 5
+      },
+      "productNames": [
+        "Banana Loaf",
+        "Carrot Loaf",
+        "Lemon Loaf",
+        "Marble Loaf",
+        "Vanilla Loaf"
+      ]
+    },
+    {
+      "sourceUrl": "https://hansandrene.com/pastries/",
+      "resolvedUrl": "https://hansandrene.com/pastries/",
+      "httpStatus": 200,
+      "sourceSha256": "d69a846252af3b9d8858636d4adb241f8d2eb6776ceb2d836c002a640c3526dc",
+      "renderedProducts": 10,
+      "alternatePhotoCards": 8,
+      "outBadges": 8,
+      "purchaseStates": {
+        "Plain product link": 10
+      },
+      "productNames": [
+        "Beef Pie",
+        "Bologna Pie",
+        "Brownie",
+        "Chicken Pie",
+        "Chocolate Filled Doughnut",
+        "Glazed Doughnuts",
+        "Lemon Curd Jam Filled Doughnut",
+        "Raspberry Jam-Filled Doughnut",
+        "Special Glazed Doughnuts",
+        "Strawberry Jam-Filled Doughnut"
+      ]
+    },
+    {
+      "sourceUrl": "https://hansandrene.com/cupcakes/",
+      "resolvedUrl": "https://hansandrene.com/cupcakes/",
+      "httpStatus": 200,
+      "sourceSha256": "59b6d4c0bf514488d67f598b02efbe0de25b39b316e1fc0d498fc4b0c8df5516",
+      "renderedProducts": 14,
+      "alternatePhotoCards": 11,
+      "outBadges": 0,
+      "purchaseStates": {
+        "In stores": 14
+      },
+      "productNames": [
+        "Black Forest",
+        "Blueberry",
+        "Champagne Strawberry",
+        "Chocolate",
+        "Lemon Meringue",
+        "Marble",
+        "Mocha",
+        "Raspberry Coconut",
+        "Red Velvet",
+        "Salted Caramel",
+        "Strawberry Cheesecake",
+        "Vanilla",
+        "Vanilla Lemon",
+        "Vanilla Strawberry"
+      ]
+    }
+  ],
+  "freshApiTotal": 180,
+  "inScopeProductsCompared": 118,
+  "freshOutOfStockCount": 30,
+  "priorOutOfStockCount": 13,
+  "stockChanges": [
+    {
+      "slug": "joy-cake-jars",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "apple-crumble",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "chocolate-chip-cookie",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "granola",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "malva-pudding",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "sticky-toffee-pudding",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "sweet-potato-chips",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "triple-chocolate-chip-cookie",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "banana-loaf",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "carrot-loaf",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "lemon-loaf",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "marble-loaf",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "vanilla-loaf",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "beef-pie",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "bologna-pie",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "brownie",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    },
+    {
+      "slug": "chicken-pie",
+      "before": "in stock",
+      "now": "out of stock",
+      "stockLabel": "Out of stock"
+    }
+  ],
+  "priceChanges": [],
+  "notes": [
+    "Source HTML, browser UI and fresh API were checked. Cached search extracts still showed older stock/purchase information.",
+    "The original data/products.json snapshot has been preserved; refresh it before implementing catalogue availability.",
+    "Quick view links were display:none in the inspected live desktop session; no functioning Quick View modal is claimed.",
+    "No cart modifications, WhatsApp messages, purchases or form submissions were performed."
+  ],
+  "browserObservations": {
+    "desktopViewport": 1280,
+    "mobileViewport": 390,
+    "desktopColumns": 4,
+    "mobileColumns": 2,
+    "alternatePhotoSwap": "Observed on Apple Crumble",
+    "quickView": "Source links present; computed display none in inspected desktop Shop session",
+    "mobileCategoryNavigation": {
+      "from": "https://hansandrene.com/pastries/",
+      "to": "https://hansandrene.com/loaves/",
+      "result": "Loaves heading and five products verified; selector reset to placeholder"
+    },
+    "search": {
+      "query": "Pistachio",
+      "resultUrl": "https://hansandrene.com/?s=Pistachio&post_type=product&dgwt_wcas=1",
+      "firstObservedNames": [
+        "5 mini scoops",
+        "Agbalumo",
+        "Alice in Chocolate Land",
+        "Apple Crumble"
+      ],
+      "accuracyVerified": false
+    },
+    "detailPagesViewed": [
+      "https://hansandrene.com/product/carrot-cake/",
+      "https://hansandrene.com/product/pistachio/"
+    ],
+    "galleryThumbnail": "Exercised; completed active-slide transition not independently confirmed"
+  }
+}

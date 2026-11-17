@@ -1,0 +1,17 @@
+[
+  {
+    "entry": "hero",
+    "url": "http://localhost:3002/gelato-sorbet",
+    "heading": "Gelato & Sorbet"
+  },
+  {
+    "entry": "category",
+    "url": "http://localhost:3002/gelato-sorbet",
+    "heading": "Gelato & Sorbet"
+  },
+  {
+    "entry": "explorer",
+    "url": "http://localhost:3002/gelato-sorbet",
+    "heading": "Gelato & Sorbet"
+  }
+]

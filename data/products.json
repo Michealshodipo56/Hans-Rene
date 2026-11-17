@@ -1,0 +1,3491 @@
+{
+  "snapshotDate": "2026-11-16",
+  "currency": "NGN",
+  "priceUnit": "major currency units (naira)",
+  "priceNotice": "Prices as of 16 November 2026. Final prices and availability are confirmed on the live store.",
+  "source": "https://hansandrene.com/",
+  "sourceApi": "https://hansandrene.com/wp-json/wc/store/v1/products?per_page=100",
+  "purchaseStates": [
+    "In stores",
+    "Order on WhatsApp",
+    "Plain product link"
+  ],
+  "notes": [
+    "A dated local snapshot, not live inventory.",
+    "collection is the primary display collection; collections retains real cross-listing. Joy (Cake) Jars appears under Cakes and Treats.",
+    "Stock status is separate from the three purchase states. No local cart, checkout or account.",
+    "Descriptions come from the official Store API short_description field; every corresponding product page was fetched successfully.",
+    "Cake Slices, Merchandise, Events, Gift Card and other non-brief products are excluded.",
+    "Alcohol tagging follows the live alcohol category and badge, without inferring ingredients."
+  ],
+  "products": [
+    {
+      "name": "5 mini scoops",
+      "slug": "get-5-scoops",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/get-5-scoops/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/5-minis.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/5-minis.jpg"
+      ],
+      "description": "This is your chance to mix, match, and create your dream combo. Choose any 5 mini scoops of gelato or sorbet.",
+      "tags": [
+        "gelato",
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19560,
+      "sourcePageStatus": 200,
+      "price": 6800.0
+    },
+    {
+      "name": "Agbalumo",
+      "slug": "agbalumo",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/agbalumo/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/agbalumo.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/agbalumo.jpg"
+      ],
+      "description": "A tropical treat made with local star apple, blending sweet and tangy flavors into a refreshing sorbet.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16027,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Banofee",
+      "slug": "banofee",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/banofee/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Banofee.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Banofee.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/banofee-pan.jpg"
+      ],
+      "description": "Smooth banana gelato swirled with sticky toffee sauce.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15999,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Biscuit",
+      "slug": "biscuit",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/biscuit/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/biscuit-gelato-cone.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/biscuit-gelato-cone.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/biscuit-pan.jpg"
+      ],
+      "description": "Vanilla gelato packed with a generous helping of crunchy Oreo cookie pieces.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15915,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Black Forest",
+      "slug": "black-forest-gelato",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/black-forest-gelato/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/black-forest-cone.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/black-forest-cone.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/09/black-forest-pan.jpg"
+      ],
+      "description": "Our classic black forest cake reimagined as gelato with a boozy cherry twist.",
+      "tags": [
+        "alcohol",
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": true,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19376,
+      "sourcePageStatus": 200,
+      "alcoholLabel": "CONTAINS ALCOHOL",
+      "price": 4000.0
+    },
+    {
+      "name": "Cherry Amarena",
+      "slug": "cherry-amarena",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/cherry-amarena/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Cherry-Amarena.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Cherry-Amarena.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/cherry-amarena-pan.jpg"
+      ],
+      "description": "Creamy white gelato with swirls of tart cherry.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15951,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Chocolate Brownie",
+      "slug": "chocolate-brownie",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/chocolate-brownie/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/chocolate-brownie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/chocolate-brownie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/chocolate-brownie-pan.jpg"
+      ],
+      "description": "Fudgy brownie chunks blended into rich chocolate gelato.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15889,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Coffee",
+      "slug": "coffee",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/coffee/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/coffee.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/coffee.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/coffee-pan.jpg"
+      ],
+      "description": "Coffee gelato that’s creamy and full of espresso flavor.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15931,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Cookie Monster",
+      "slug": "cookie-monster",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/cookie-monster/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/cookie-monster.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/cookie-monster.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/cookie-monster-pan.jpg"
+      ],
+      "description": "Smooth gelato with generous chunks of chocolate cookies.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15967,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Cookies & Cream",
+      "slug": "cookies-cream",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/cookies-cream/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/cookies-cream-cone.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/cookies-cream-cone.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/oreos-pan.jpg"
+      ],
+      "description": "A creamy delight swirled with crunchy cookie bites – the classic crowd-pleaser in every scoop!",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19351,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Creme Brulee",
+      "slug": "creme-brulee",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/creme-brulee/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/creme-bru.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/creme-bru.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/09/Creme-Brulee-pan.jpg"
+      ],
+      "description": "V anilla custard gelato topped with a delicate layer of crunchy caramel, capturing the classic crème brûlée experience in every scoop.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19363,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Ferrero Rocher",
+      "slug": "ferrero-rocher",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/ferrero-rocher/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/ferrero-rocher-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/ferrero-rocher-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/ferrero-rocher-pan.jpg"
+      ],
+      "description": "Light chocolate hazelnut cream base with chunks of Ferrero Rocher.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15919,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Fruit of the Forest",
+      "slug": "fruit-of-the-forest",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/fruit-of-the-forest/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/fruit-of-forest.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/fruit-of-forest.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/fruit-pan.jpg"
+      ],
+      "description": "A fruity sorbet featuring the bold and bursting fresh taste of blueberries.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16052,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Gelato Tubs (1 pint)",
+      "slug": "gelato-tub-pint",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/gelato-tub-pint/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2026/06/Gelato-Tubs.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2026/06/Gelato-Tubs.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Fior-di-Latte-Gelato-Scoop-2.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Dubai-Chocolate-Gelato-Scoop-2.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Crunchy-Salted-Caramel.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Berry-Cheesecake-Gelato-Scoop-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Chocolate-Brownie-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Peanut-Butter-Gelato-Tub-Scoop.jpg"
+      ],
+      "description": "Your favourite Hans & René gelato tubs, ready to order and enjoy from the comfort of home. Choose from Fior di Latte, Dubai Chocolate, Crunchy Salted Caramel, Berry Cheesecake, Chocolate Brownie, and Peanut Butter.",
+      "tags": [
+        "gelato",
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 20987,
+      "sourcePageStatus": 200,
+      "price": 19500.0
+    },
+    {
+      "name": "Green Apple",
+      "slug": "green-apple",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/green-apple/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/green-apple-cone.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/green-apple-cone.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/green-apple-pan.jpg"
+      ],
+      "description": "A combination of sliced green apples and a secret blend for a zingy sorbet.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16056,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Green Apple Kiwi Sorbet",
+      "slug": "green-apple-kiwi-sorbet",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/green-apple-kiwi-sorbet/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/green-apple-kiwi-sorbet.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/green-apple-kiwi-sorbet.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/green-apple-kiwi-pan.jpg"
+      ],
+      "description": "A sweet and tart blend of green apples and kiwi for a fruity, refreshing sorbet.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16076,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Hazelnut",
+      "slug": "hazelnut",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/hazelnut/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/hazelnut.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/hazelnut.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/hazelnut-pan.jpg"
+      ],
+      "description": "Rich and nutty, hazelnut gelato combined with sweet and crunchy roasted hazelnuts.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15911,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Honeycomb",
+      "slug": "honeycomb",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/honeycomb/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/honeycomb-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/honeycomb-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/honeycomb-pan.jpg"
+      ],
+      "description": "A perfect blend of creamy gelato and crunchy golden honeycomb.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16007,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Kids Special Gelato",
+      "slug": "kids-special-gelato",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/kids-special-gelato/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Kids-Special-Gelato.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Kids-Special-Gelato.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Kids-Special-Gelato-pan.jpg"
+      ],
+      "description": "Creamy gelato with a sweet bubble gum taste.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15983,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Lemon",
+      "slug": "lemon",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/lemon/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/lemon-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/lemon-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/lemon-pan.jpg"
+      ],
+      "description": "A tasty and zesty citrus sorbet that blends key limes and lemons for a burst of flavor.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16044,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Malted Milk",
+      "slug": "malted-milk",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/malted-milk/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Malted-.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Malted-.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/malted-milk-pan.jpg"
+      ],
+      "description": "Smooth malt-flavored gelato topped with milk and malt biscuits.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15955,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Mango",
+      "slug": "mango",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/mango/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/mango.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/mango.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/mango-pan.jpg"
+      ],
+      "description": "A juicy, fruity mango sorbet bursting with intense tropical flavor.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16060,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Mascarpone & Figs",
+      "slug": "mascarpone-figs",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/mascarpone-figs/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/mascarpone-fig.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/mascarpone-fig.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Masc-figs.jpg"
+      ],
+      "description": "Mascarpone gelato with a rich swirl of fig preserves.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15935,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Milky Bar",
+      "slug": "milky-bar",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/milky-bar/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/milky-bar-cone.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/milky-bar-cone.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/09/milky-bar-pan.jpg"
+      ],
+      "description": "Creamy milk-based gelato layered with melted milk chocolate and finished with a cocoa crumble.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19368,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Nocciolatte",
+      "slug": "nocciolatte",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/nocciolatte/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Nocciolate.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Nocciolate.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Nocciolate-pan.jpg"
+      ],
+      "description": "Creamy hazelnut gelato topped with a smooth thick Nutella layer.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15939,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Nutella",
+      "slug": "nutella",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/nutella/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/nutella.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/nutella.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/nutella-pan.jpg"
+      ],
+      "description": "Nutella-flavored gelato for a rich, chocolatey treat.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15959,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Passion Fruit Sorbet",
+      "slug": "passion-fruit-sorbet",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/passion-fruit-sorbet/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Passion-Fruit.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Passion-Fruit.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Passion-Fruit-Pan.jpg"
+      ],
+      "description": "An exotic treat packed with intense flavor, and bursting with a tangy tropical twist.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16085,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Pineapple",
+      "slug": "pineapple",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/pineapple/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/pineapple.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/pineapple.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/pineapple-pan.jpg"
+      ],
+      "description": "A tropical sorbet with the vibrant taste of tart and sweet local pineapples.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16040,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Pink Grapefruit",
+      "slug": "pink-grapefruit",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/pink-grapefruit/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Pink-Grapefruit.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Pink-Grapefruit.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/pink-grapefruit-pan.jpg"
+      ],
+      "description": "A pretty pink grapefruit sorbet that’s fresh, hydrating, and offers a light and tangy citrus burst.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16068,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Pistachio",
+      "slug": "pistachio",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/pistachio/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/pistachio.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/pistachio.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/pistachio-pan.jpg"
+      ],
+      "description": "Cream-based gelato with the nutty and earthy taste of Pistachio.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15906,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Raspberry Sorbet",
+      "slug": "raspberry-sorbet",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/raspberry-sorbet/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Raspberry.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Raspberry.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Raspberry-Pan.jpg"
+      ],
+      "description": "A refreshing raspberry sorbet made with real fruit for a bold burst of berry flavor.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16072,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Red Velvet Cheesecake",
+      "slug": "red-velvet-cheesecake",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/red-velvet-cheesecake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/red-velvet-cheesecake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/red-velvet-cheesecake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/red-velvet-pan.jpg"
+      ],
+      "description": "Smooth cheesecake gelato with hints of red velvet cake.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15943,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Risky Whisky",
+      "slug": "risky-whisky",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/risky-whisky/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/risky-wisky.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/risky-wisky.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/09/risky-whisky-pan.jpg"
+      ],
+      "description": "Smooth and creamy whiskey-infused gelato topped with whisky drizzle.",
+      "tags": [
+        "alcohol",
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": true,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19389,
+      "sourcePageStatus": 200,
+      "alcoholLabel": "CONTAINS ALCOHOL",
+      "price": 4000.0
+    },
+    {
+      "name": "Salted Caramel",
+      "slug": "salted-caramel",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/salted-caramel/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Salted-Caramel.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Salted-Caramel.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/salted-caramel-1.jpg"
+      ],
+      "description": "Sweet caramel gelato with a touch of sea salt.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15898,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Salted Caramel Popcorn",
+      "slug": "salted-caramel-popcorn",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/salted-caramel-popcorn/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/salted-caramel-popcorn.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/salted-caramel-popcorn.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/salted-caramel-pan.jpg"
+      ],
+      "description": "Salted caramel gelato topped with sweet popcorn.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19359,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Snickerdoodle",
+      "slug": "snickerdoodle",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/snickerdoodle/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Snickerdoodle.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Snickerdoodle.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/snicker-tray.jpg"
+      ],
+      "description": "Sweet and nutty gelato with bits of Snickers chocolate.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15995,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Stracciatella",
+      "slug": "stracciatella",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/stracciatella/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Stracciatella.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Stracciatella.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/stracciatella-pan.jpg"
+      ],
+      "description": "Creamy vanilla gelato swirled with specks of dark chocolate.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15902,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Strawberry",
+      "slug": "strawberry",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/strawberry/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/strawberry-sorbet.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/strawberry-sorbet.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/strawberry-pan.jpg"
+      ],
+      "description": "A tart and fruity strawberry sorbet made with real strawberries for a zingy, refreshing treat.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16048,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Strawberry Cheesecake",
+      "slug": "strawberry-cheesecake",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/strawberry-cheesecake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/strawberry-cheesecake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/strawberry-cheesecake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/strawberry-cheesecake-pan.jpg"
+      ],
+      "description": "Cheesecake gelato mixed with real strawberries and jam preserves.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15923,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Tiramisu",
+      "slug": "tiramisu-gelato",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/tiramisu-gelato/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/tiramisu-gelato-cone.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/tiramisu-gelato-cone.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/09/tiramisu-pan.jpg"
+      ],
+      "description": "Tiramisu-flavored gelato with a hint of espresso and cocoa.",
+      "tags": [
+        "alcohol",
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": true,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19383,
+      "sourcePageStatus": 200,
+      "alcoholLabel": "CONTAINS ALCOHOL",
+      "price": 4000.0
+    },
+    {
+      "name": "Unicorn Gelato",
+      "slug": "unicorn-gelato",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/unicorn-gelato/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Unicorn.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Unicorn.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Unicorn-pan.jpg"
+      ],
+      "description": "Our little sweeties’ favorite! Fun, playful and colorful gelato with a candy floss flavor.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15979,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Vanilla",
+      "slug": "vanilla",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/vanilla/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Vanilla.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Vanilla.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Vanilla-pan.jpg"
+      ],
+      "description": "Smooth and creamy vanilla gelato made with natural vanilla essence.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15885,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Vegan Vanilla",
+      "slug": "vegan-vanilla",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/vegan-vanilla/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/vegan-vanilla.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/vegan-vanilla.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Vanilla-pan.jpg"
+      ],
+      "description": "A rich and creamy dairy-free vanilla gelato, crafted with natural vanilla essence.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19373,
+      "sourcePageStatus": 200,
+      "price": 5000.0
+    },
+    {
+      "name": "Watermelon",
+      "slug": "watermelon",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/watermelon/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Melon-sorbet.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Melon-sorbet.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/watermelon-pan.jpg"
+      ],
+      "description": "A refreshing sorbet made from sweet, fibrous local watermelon for a burst of hydration.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16036,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "White Chocolate Caramel Cookies",
+      "slug": "white-chocolate-caramel-cookies",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/white-chocolate-caramel-cookies/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/White-chocolate-caramel-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/White-chocolate-caramel-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/white-chocolate-caramel-pan.jpg"
+      ],
+      "description": "A blend of caramelized biscuit, white chocolate, and caramel cream.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16019,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "White Chocolate Stracciatella",
+      "slug": "white-chocolate-stracciatella",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/white-chocolate-stracciatella/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/white-chocolate.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/white-chocolate.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/white-chocolate-strac.jpg"
+      ],
+      "description": "Creamy gelato with specks and chunks of white chocolate running through.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 19355,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Yoghurt Forest",
+      "slug": "yoghurt-forest",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/yoghurt-forest/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/forest.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/forest.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/yoghurt-forest-pan.jpg"
+      ],
+      "description": "Yoghurt-flavored gelato with real blueberry preserves for a fruity twist.",
+      "tags": [
+        "gelato"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 15927,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Zobo",
+      "slug": "zobo",
+      "collection": "gelato-sorbet",
+      "collections": [
+        "gelato-sorbet"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/zobo/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Zobo-sorbet.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Zobo-sorbet.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/zobo-pan.jpg"
+      ],
+      "description": "A rich, vibrant sorbet made from local hibiscus flowers with a tart and floral flavor.",
+      "tags": [
+        "sorbet"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/gelato-sorbet/"
+      ],
+      "sourceId": 16031,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Alice in Chocolate Land",
+      "slug": "alice-in-chocolate-land-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/alice-in-chocolate-land-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Alice%20in%20Chocolate%20Land.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Falice-in-chocolate-land-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/alice-in-chocolate-land_cake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/alice-in-chocolate-land_cake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Alice-in-Chocolate-Land-slice.jpg"
+      ],
+      "description": "A journey of chocolate indulgence—two layers of rich chocolate cake with a crunchy cookie filling, black cookies filling and a smooth chocolate cheesecake at its heart.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17738,
+      "sourcePageStatus": 200,
+      "priceMin": 67500.0,
+      "priceMax": 120000.0
+    },
+    {
+      "name": "Banana Pecan",
+      "slug": "banana-pecan",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/banana-pecan/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Banana%20Pecan.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fbanana-pecan%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/banana-pecan_cake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/banana-pecan_cake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Banana-Pecan-slice.jpg"
+      ],
+      "description": "A tender, fluffy banana cake meets the satisfying crunch of pecans, delivering a moist, nutty delight that’s both comforting and irresistibly flavorful.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17831,
+      "sourcePageStatus": 200,
+      "priceMin": 65000.0,
+      "priceMax": 120000.0
+    },
+    {
+      "name": "Banana Speculoos",
+      "slug": "banana-speculoos",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/banana-speculoos/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Banana%20Speculoos.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fbanana-speculoos%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/banana-spec.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/banana-spec.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/banana-spec-slice.jpg"
+      ],
+      "description": "A delightful combination of banana cake and cookie butter buttercream, featuring a touch of Biscoff spread for an extra layer of flavour.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17825,
+      "sourcePageStatus": 200,
+      "priceMin": 62500.0,
+      "priceMax": 120000.0
+    },
+    {
+      "name": "Berry Chantilly",
+      "slug": "berry-chantilly",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/berry-chantilly/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Berry%20Chantilly.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fberry-chantilly%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Berry-Chantilly.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Berry-Chantilly.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Berry-Chantilly-slice.jpg"
+      ],
+      "description": "An airy vanilla cake layered with fluffy Chantilly buttercream, paired with a delightful mixed berry jam featuring blueberry, strawberry, blackberry and raspberry.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17792,
+      "sourcePageStatus": 200,
+      "priceMin": 62500.0,
+      "priceMax": 113500.0
+    },
+    {
+      "name": "Berry Medley Cheesecake",
+      "slug": "berry-medley-cheesecake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/berry-medley-cheesecake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Berry%20Medley%20Cheesecake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fberry-medley-cheesecake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Berry-Medley-Cheesecake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Berry-Medley-Cheesecake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Berry-Medley-Cheesecake-slice.jpg"
+      ],
+      "description": "A perfect fusion of fluffy vanilla sponge, creamy cheesecake, and mixed berry jam for a silky-smooth, indulgent treat.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17855,
+      "sourcePageStatus": 200,
+      "priceMin": 67500.0,
+      "priceMax": 120000.0
+    },
+    {
+      "name": "Black Forest",
+      "slug": "black-forest",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/black-forest/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Black%20Forest.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fblack-forest%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/black-forest_cake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/black-forest_cake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/black-forest-slice.jpg"
+      ],
+      "description": "A luxurious blend of chocolate, cherries, and cream, topped with a delicate layer of white icing.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17774,
+      "sourcePageStatus": 200,
+      "priceMin": 75000.0,
+      "priceMax": 113500.0
+    },
+    {
+      "name": "Burnt Basque Cheesecake",
+      "slug": "burnt-basque-cheesecake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/burnt-basque-cheesecake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Burnt%20Basque%20Cheesecake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fburnt-basque-cheesecake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/basque-cheesecake-.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/basque-cheesecake-.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/basque-cheesecake-slice.jpg"
+      ],
+      "description": "A golden caramelized top, creamy vanilla core— this scrumptuous delight combines a rich, smoky finish with an irresistibly creamy heart.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17861,
+      "sourcePageStatus": 200,
+      "price": 7500.0
+    },
+    {
+      "name": "Carrot Cake",
+      "slug": "carrot-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/carrot-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Carrot%20Cake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fcarrot-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/carrot-cake-2.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/carrot-cake-2.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/carrot-slice.jpg"
+      ],
+      "description": "A perfect balance of cream cheese frosting with moist, tender carrot cake spiced with cinnamon and nutmeg.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17756,
+      "sourcePageStatus": 200,
+      "priceMin": 75000.0,
+      "priceMax": 145000.0
+    },
+    {
+      "name": "Chocolate Decadence",
+      "slug": "chocolate-decadence",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/chocolate-decadence/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Chocolate%20Decadence.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fchocolate-decadence%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/choc-decadence.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/choc-decadence.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/choc-decadence-slice.jpg"
+      ],
+      "description": "A chocolate lover’s dream with moist chocolate cake, rich chocolate mousse, and a luxurious chocolate buttercream giving pure chocolate bliss.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17400,
+      "sourcePageStatus": 200,
+      "priceMin": 60000.0,
+      "priceMax": 113500.0
+    },
+    {
+      "name": "Chocolate Mocha",
+      "slug": "chocolate-mocha-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/chocolate-mocha-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Chocolate%20Mocha.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fchocolate-mocha-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/mocha-choc.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/mocha-choc.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/choc-mocha-slice.jpg"
+      ],
+      "description": "Layers of coffee-soaked chocolate and vanilla cake, filled with chocolate crunch, rich chocolate frosting, and mocha buttercream, all coated in a smooth mocha frosting for the ultimate coffee-chocolate fusion.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17768,
+      "sourcePageStatus": 200,
+      "priceMin": 75000.0,
+      "priceMax": 120000.0
+    },
+    {
+      "name": "Coconut Raspberry",
+      "slug": "coconut-raspberry",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/coconut-raspberry/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Coconut%20Raspberry.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fcoconut-raspberry%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/coconut-raspberry.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/coconut-raspberry.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/coconut-raspberry-slice.jpg"
+      ],
+      "description": "A tropical delight with fluffy coconut sponge, vibrant raspberry compote, and creamy coconut buttercream for a refreshing treat.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17786,
+      "sourcePageStatus": 200,
+      "priceMin": 65000.0,
+      "priceMax": 113500.0
+    },
+    {
+      "name": "Golden Oreo",
+      "slug": "golden-oreo-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/golden-oreo-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Golden%20Oreo.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fgolden-oreo-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/golden-oreo.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/golden-oreo.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/golden_oreo_slice.jpg"
+      ],
+      "description": "A rich cake and luscious cream come together, featuring a generous mix of cookies and cream for a satisfying crunch.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17732,
+      "sourcePageStatus": 200,
+      "priceMin": 62500.0,
+      "priceMax": 105000.0
+    },
+    {
+      "name": "Joy (Cake) Jars",
+      "slug": "joy-cake-jars",
+      "collection": "cakes",
+      "collections": [
+        "cakes",
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/joy-cake-jars/",
+      "actionUrl": "https://hansandrene.com/product/joy-cake-jars/",
+      "image": "https://hansandrene.com/wp-content/uploads/2026/06/2026-Joy-Jar-Jars-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2026/06/2026-Joy-Jar-Jars-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/joys.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Chocolate-Salted-Caramel-Joy-Jars.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Strawberry-Cheesecake-Joy-Jar-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Dubai-Chocolate-Joy-Jar.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/Tiramisu-Joy-Jar-1.jpg"
+      ],
+      "description": "Delicious cake jars that come in four flavours: Dubai Chocolate, Chocolate Salted Caramel, Tiramisu, Strawberry Cheesecake, Opera, and Chocolate Hazelnut",
+      "tags": [
+        "cakes",
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/",
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 20956,
+      "sourcePageStatus": 200,
+      "price": 8500.0
+    },
+    {
+      "name": "Lemon Raspberry",
+      "slug": "lemon-raspberry",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/lemon-raspberry/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Lemon%20Raspberry.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Flemon-raspberry%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/lemon-raspberry-cake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/lemon-raspberry-cake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/lemon-raspberry-slice.jpg"
+      ],
+      "description": "A zesty lemon sponge with a fresh burst of lemon curd and raspberry jam, finished with smooth lemon buttercream.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17806,
+      "sourcePageStatus": 200,
+      "priceMin": 65000.0,
+      "priceMax": 110000.0
+    },
+    {
+      "name": "Malty Magic",
+      "slug": "malty-magic",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/malty-magic/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Malty%20Magic.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fmalty-magic%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/malty-magic.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/malty-magic.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/malty-magic-slice.jpg"
+      ],
+      "description": "A chocolate-malt sponge cake filled with creamy malt buttercream and topped with crunchy Maltesers spread.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17406,
+      "sourcePageStatus": 200,
+      "priceMin": 65000.0,
+      "priceMax": 120000.0
+    },
+    {
+      "name": "Nutty Chocolate Cake",
+      "slug": "nutty-chocolate-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/nutty-chocolate-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Nutty%20Chocolate%20Cake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fnutty-chocolate-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/nutty-chocolate.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/nutty-chocolate.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Nutty-Chocolate-slice.jpg"
+      ],
+      "description": "A decadent chocolate cake filled with creamy hazelnut buttercream, walnut spread, and rich chocolate cream, featuring notes of hazelnut, almond, macadamia, and peanuts in a chocolate syrup swirl for the ultimate nutty indulgence.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17744,
+      "sourcePageStatus": 200,
+      "priceMin": 95000.0,
+      "priceMax": 113500.0
+    },
+    {
+      "name": "Peanut Butter & Jelly Cake",
+      "slug": "peanut-butter-jelly-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/peanut-butter-jelly-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Peanut%20Butter%20%26%20Jelly%20Cake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fpeanut-butter-jelly-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Peanut-Butter-Jelly-Cake-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Peanut-Butter-Jelly-Cake-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Peanut-Butter-Jelly-Cake-slice.jpg"
+      ],
+      "description": "A classic combination with our vanilla sponge cake, featuring rich peanut buttercream and luscious strawberry jam.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17813,
+      "sourcePageStatus": 200,
+      "priceMin": 65000.0,
+      "priceMax": 110000.0
+    },
+    {
+      "name": "Pistachio Raspberry Cake",
+      "slug": "pistachio-raspberry-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/pistachio-raspberry-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Pistachio%20Raspberry%20Cake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fpistachio-raspberry-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/pistachio-.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/pistachio-.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/pistachio-berry-slice.jpg"
+      ],
+      "description": "Delicate vanilla sponge with a pistachio crunch base, layered with creamy pistachio buttercream and sweet raspberry jam, all wrapped in a luscious pistachio frosting.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17780,
+      "sourcePageStatus": 200,
+      "priceMin": 67500.0,
+      "priceMax": 145000.0
+    },
+    {
+      "name": "Red Velvet Cheesecake",
+      "slug": "red-velvet-cheesecake-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/red-velvet-cheesecake-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Red%20Velvet%20Cheesecake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fred-velvet-cheesecake-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/cheesecake_redvelvet.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/cheesecake_redvelvet.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/red-velvet-cheesecake-cut.jpg"
+      ],
+      "description": "A velvety red cake covered with silky cream cheese frosting, creating a rich and decadent texture experience.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17849,
+      "sourcePageStatus": 200,
+      "priceMin": 75000.0,
+      "priceMax": 120000.0
+    },
+    {
+      "name": "Red Velvet Oreo",
+      "slug": "red-velvet-oreo",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/red-velvet-oreo/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Red%20Velvet%20Oreo.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fred-velvet-oreo%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/red-velvet-oreo.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/red-velvet-oreo.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/red-velvet-medley-slice.jpg"
+      ],
+      "description": "A classic red velvet cake with a creamy Oreo filling in the middle, blending the timeless richness of red velvet with a delightful cookie crunch.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17819,
+      "sourcePageStatus": 200,
+      "priceMin": 65000.0,
+      "priceMax": 110000.0
+    },
+    {
+      "name": "Strawberry Champagne",
+      "slug": "strawberry-champagne",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/strawberry-champagne/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Strawberry%20Champagne.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fstrawberry-champagne%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Strawberry_Champagne.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Strawberry_Champagne.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/strawberry-champagne-pan.jpg"
+      ],
+      "description": "A light and airy cake featuring rich strawberry compote and buttercream, subtly infused with champagne for a delightful twist.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17412,
+      "sourcePageStatus": 200,
+      "priceMin": 67500.0,
+      "priceMax": 135000.0
+    },
+    {
+      "name": "Swalty Cake",
+      "slug": "swalty-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/swalty-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Swalty%20Cake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fswalty-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/swalty_cake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/swalty_cake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/swalty-cut.jpg"
+      ],
+      "description": "An alternating vanilla and chocolate – salted caramel filling with chocolate buttercream frosting and swiss meringue buttercream.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17750,
+      "sourcePageStatus": 200,
+      "priceMin": 60000.0,
+      "priceMax": 95000.0
+    },
+    {
+      "name": "Tiramisu Cake",
+      "slug": "tiramisu-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/tiramisu-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Tiramisu%20Cake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Ftiramisu-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/tiramisu-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/tiramisu-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/tiramisu-slice.jpg"
+      ],
+      "description": "Savour the taste of tiramisu with our layered chocolate and vanilla cake, crowned with a velvety coffee buttercream and a hint of whipped cream.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17762,
+      "sourcePageStatus": 200,
+      "priceMin": 70000.0,
+      "priceMax": 113500.0
+    },
+    {
+      "name": "Victoria Sponge Cake",
+      "slug": "victoria-sponge-cake",
+      "collection": "cakes",
+      "collections": [
+        "cakes"
+      ],
+      "status": "Order on WhatsApp",
+      "url": "https://hansandrene.com/product/victoria-sponge-cake/",
+      "actionUrl": "https://wa.me/2348087773333?text=Hi%20Hans%20%26%20Ren%C3%A9%20Bakery%2C%20I%27d%20like%20to%20order%20the%20Victoria%20Sponge%20Cake.%0Ahttps%3A%2F%2Fhansandrene.com%2Fproduct%2Fvictoria-sponge-cake%2F",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Victoria-Sponge-Cake-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Victoria-Sponge-Cake-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Victoria-Sponge-Cake-slice-1.jpg"
+      ],
+      "description": "A timeless classic and quintessential British treat, featuring delicate sponge layers united with sweet jam and a creamy filling.",
+      "tags": [
+        "cakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cakes/"
+      ],
+      "sourceId": 17385,
+      "sourcePageStatus": 200,
+      "priceMin": 65000.0,
+      "priceMax": 95000.0
+    },
+    {
+      "name": "Apple Crumble",
+      "slug": "apple-crumble",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/apple-crumble/",
+      "actionUrl": "https://hansandrene.com/product/apple-crumble/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/apple-crumble.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/apple-crumble.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/apple-crumble-pan.jpg"
+      ],
+      "description": "Juicy baked apples covered in a nutty, cinnamon crumble topping that delivers the perfect crunch with every warm, tart bite.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "20 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16097,
+      "sourcePageStatus": 200,
+      "price": 6000.0
+    },
+    {
+      "name": "Cassava Crisps",
+      "slug": "cassava-crisps",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/cassava-crisps/",
+      "actionUrl": "https://hansandrene.com/product/cassava-crisps/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/Cassava-.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/Cassava-.jpg"
+      ],
+      "description": "Gluten-Free Cassava Crisps",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 19617,
+      "sourcePageStatus": 200,
+      "price": 8000.0
+    },
+    {
+      "name": "Chocolate Chip Cookie",
+      "slug": "chocolate-chip-cookie",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/chocolate-chip-cookie/",
+      "actionUrl": "https://hansandrene.com/product/chocolate-chip-cookie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/chocolate_chip_cookie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/chocolate_chip_cookie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/chocolate-chip-2.jpg"
+      ],
+      "description": "Crisp edges, a chewy center, and the perfect sprinkle of chocolate chips. Classic, but always a favorite!",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "25 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16107,
+      "sourcePageStatus": 200,
+      "price": 3500.0
+    },
+    {
+      "name": "Coconut Lemon Poppyseed Cookie",
+      "slug": "coconut-lemon-poppyseed-cookie",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/coconut-lemon-poppyseed-cookie/",
+      "actionUrl": "https://hansandrene.com/product/coconut-lemon-poppyseed-cookie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/poppyseed.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/poppyseed.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/poppyseed-pan.jpg"
+      ],
+      "description": "A refreshing burst of lemon zest with crunchy poppyseeds and a touch of coconut, making this chewy cookie a light and tangy treat.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16109,
+      "sourcePageStatus": 200,
+      "price": 3500.0
+    },
+    {
+      "name": "Fruit and Nuts Granola",
+      "slug": "granola",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/granola/",
+      "actionUrl": "https://hansandrene.com/product/granola/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/2R5A2378-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/2R5A2378-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/2R5A2402-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/granola-right.jpg"
+      ],
+      "description": "A delightful blend of baked oats, raisins, cranberry, almond, nuts, seeds and honey.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16089,
+      "sourcePageStatus": 200,
+      "priceMin": 10000.0,
+      "priceMax": 19500.0
+    },
+    {
+      "name": "Hazelnut Chip Cookie",
+      "slug": "hazelnut-chip-cookie",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/hazelnut-chip-cookie/",
+      "actionUrl": "https://hansandrene.com/product/hazelnut-chip-cookie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Hazelnut-Cookie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Hazelnut-Cookie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/Hazelnut-cookie-spread.jpg"
+      ],
+      "description": "A classic combo made even better—Rich hazelnuts and smooth chocolate collide for a cookie that’s nutty, chocolatey, and perfectly textured in every bite.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16103,
+      "sourcePageStatus": 200,
+      "price": 3500.0
+    },
+    {
+      "name": "Knotty by nature",
+      "slug": "knotty-by-nature",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/knotty-by-nature/",
+      "actionUrl": "https://hansandrene.com/product/knotty-by-nature/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/Knotty-by-nature.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/Knotty-by-nature.jpg"
+      ],
+      "description": "Crunchy, nutty paste mixed with golden, crunchy kataifi filling and crunchy pretzel knots, wrapped in milk chocolate.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 19608,
+      "sourcePageStatus": 200,
+      "price": 15000.0
+    },
+    {
+      "name": "Lagos to Dubai",
+      "slug": "lagos-to-dubai",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/lagos-to-dubai/",
+      "actionUrl": "https://hansandrene.com/product/lagos-to-dubai/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/Dubai-to-Lagos.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/Dubai-to-Lagos.jpg"
+      ],
+      "description": "Pistachio paste mixed with golden crunchy kataifi filling wrapped in milk chocolate.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 19605,
+      "sourcePageStatus": 200,
+      "price": 15000.0
+    },
+    {
+      "name": "Malva Pudding",
+      "slug": "malva-pudding",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/malva-pudding/",
+      "actionUrl": "https://hansandrene.com/product/malva-pudding/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/malva.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/malva.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/malva-pan.jpg"
+      ],
+      "description": "A soft, spongy pudding with a hint of homemade apricot jam and a caramelized top that melts in your mouth. A warm, South African delight!",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "24 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16093,
+      "sourcePageStatus": 200,
+      "price": 5500.0
+    },
+    {
+      "name": "Overnight Oats",
+      "slug": "overnight-oats",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/overnight-oats/",
+      "actionUrl": "https://hansandrene.com/product/overnight-oats/",
+      "image": "https://hansandrene.com/wp-content/uploads/2026/06/over-night-oats.png",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2026/06/over-night-oats.png",
+        "https://hansandrene.com/wp-content/uploads/2026/06/hans-rene-tropical-overnight-oats.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/hans-rene-tropical-open-overnight-oats.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/hans-rene-apple-crumble-overnight-oats.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/hans-rene-apple-open-overnight-oats.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/hans-rene-strawberry-overnight-oats.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/hans-rene-strawberry-open-overnight-oats.jpg"
+      ],
+      "description": "Delicious overnight oats, comes in three flavours: Tropical (mango & passionfruit), Apple Crumble, and Strawberry Cheesecake. Offered at our Radisson and Glover outlets. Tropical – Topped with fruits & nuts granola Apple Crumble – Topped with caramel crumble Strawberry Cheesecake – Topped with caramel crumble",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 20953,
+      "sourcePageStatus": 200,
+      "price": 7500.0
+    },
+    {
+      "name": "Plantain Chips",
+      "slug": "plantain-chips",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/plantain-chips/",
+      "actionUrl": "https://hansandrene.com/product/plantain-chips/",
+      "image": "https://hansandrene.com/wp-content/uploads/2026/06/2R5A2228.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2026/06/2R5A2228.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/2R5A2270.jpg",
+        "https://hansandrene.com/wp-content/uploads/2026/06/2R5A2250.jpg"
+      ],
+      "description": "Handmade crunchy Sweet Plantain chips",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 20981,
+      "sourcePageStatus": 200,
+      "price": 6000.0
+    },
+    {
+      "name": "Sticky Toffee Pudding",
+      "slug": "sticky-toffee-pudding",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/sticky-toffee-pudding/",
+      "actionUrl": "https://hansandrene.com/product/sticky-toffee-pudding/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/sticky-toffee.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/sticky-toffee.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/sticky-toffee-pan.jpg"
+      ],
+      "description": "A rich, date-filled sponge cake drizzled in gooey toffee sauce for that warm, sweet indulgence you crave.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "17 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16095,
+      "sourcePageStatus": 200,
+      "price": 5500.0
+    },
+    {
+      "name": "Sweet Potato Chips",
+      "slug": "sweet-potato-chips",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/sweet-potato-chips/",
+      "actionUrl": "https://hansandrene.com/product/sweet-potato-chips/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/2R5A2285.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/2R5A2285.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/09/2R5A2329.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/09/2R5A2344-1.jpg"
+      ],
+      "description": "Handmade crunchy Sweet Potato Chips",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "36 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 19614,
+      "sourcePageStatus": 200,
+      "price": 6000.0
+    },
+    {
+      "name": "Too floss to handle",
+      "slug": "too-floss-to-handle",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/too-floss-to-handle/",
+      "actionUrl": "https://hansandrene.com/product/too-floss-to-handle/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/09/Dubai-Chocolate-Bar.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/09/Dubai-Chocolate-Bar.jpg"
+      ],
+      "description": "Pistachio paste mixed with fluffy Persian floss and golden crunchy kataifi filling wrapped in milk chocolate.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 19611,
+      "sourcePageStatus": 200,
+      "price": 15000.0
+    },
+    {
+      "name": "Triple Chocolate Chip Cookie",
+      "slug": "triple-chocolate-chip-cookie",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/triple-chocolate-chip-cookie/",
+      "actionUrl": "https://hansandrene.com/product/triple-chocolate-chip-cookie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/triple-choco.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/triple-choco.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/tripple-choc-pan.jpg"
+      ],
+      "description": "A decadent delight with white, dark, and milk chocolate chips all in one, giving you triple the chocolatey goodness in every chewy bite.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "9 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16105,
+      "sourcePageStatus": 200,
+      "price": 3500.0
+    },
+    {
+      "name": "Ultimate Cookie",
+      "slug": "ultimate-cookie",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/ultimate-cookie/",
+      "actionUrl": "https://hansandrene.com/product/ultimate-cookie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/ultimate-cookie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/ultimate-cookie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/ultimate-full.jpg"
+      ],
+      "description": "Packed with almond nuts, oatmeal, dark and milk chocolate, cranberries, and raisins, this cookie brings the crunch and chew in every single bite.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16101,
+      "sourcePageStatus": 200,
+      "price": 3500.0
+    },
+    {
+      "name": "White Cranberry Cookie",
+      "slug": "white-cranberry-cookie",
+      "collection": "treats",
+      "collections": [
+        "treats"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/white-cranberry-cookie/",
+      "actionUrl": "https://hansandrene.com/product/white-cranberry-cookie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/white-cranberry.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/white-cranberry.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/white-choc-cranberry.jpg"
+      ],
+      "description": "A perfectly balanced cookie where sweet white chocolate and tart cranberries waltz together for a chewy bite of delicious harmony.",
+      "tags": [
+        "treats"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/treats/"
+      ],
+      "sourceId": 16099,
+      "sourcePageStatus": 200,
+      "price": 3500.0
+    },
+    {
+      "name": "Banana Loaf",
+      "slug": "banana-loaf",
+      "collection": "loaves",
+      "collections": [
+        "loaves"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/banana-loaf/",
+      "actionUrl": "https://hansandrene.com/product/banana-loaf/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Banana-loaf-2.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Banana-loaf-2.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/banana-loaf-view.jpg"
+      ],
+      "description": "Delicious loaf cake made using ripe bananas.",
+      "tags": [
+        "loaves"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "9 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/loaves/"
+      ],
+      "sourceId": 15821,
+      "sourcePageStatus": 200,
+      "price": 15500.0
+    },
+    {
+      "name": "Carrot Loaf",
+      "slug": "carrot-loaf",
+      "collection": "loaves",
+      "collections": [
+        "loaves"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/carrot-loaf/",
+      "actionUrl": "https://hansandrene.com/product/carrot-loaf/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/carrot_loaf-.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/carrot_loaf-.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/carrot-loaf-view.jpg"
+      ],
+      "description": "Dense, soft carrot cake filled with walnut and carrot shavings.",
+      "tags": [
+        "loaves"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "5 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/loaves/"
+      ],
+      "sourceId": 15823,
+      "sourcePageStatus": 200,
+      "price": 15500.0
+    },
+    {
+      "name": "Lemon Loaf",
+      "slug": "lemon-loaf",
+      "collection": "loaves",
+      "collections": [
+        "loaves"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/lemon-loaf/",
+      "actionUrl": "https://hansandrene.com/product/lemon-loaf/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/lemon.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/lemon.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/lemon-view.jpg"
+      ],
+      "description": "Incredibly moist cake made with fresh lemon juice topped with lemon icing and zest.",
+      "tags": [
+        "loaves"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "8 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/loaves/"
+      ],
+      "sourceId": 15817,
+      "sourcePageStatus": 200,
+      "price": 15500.0
+    },
+    {
+      "name": "Marble Loaf",
+      "slug": "marble-loaf",
+      "collection": "loaves",
+      "collections": [
+        "loaves"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/marble-loaf/",
+      "actionUrl": "https://hansandrene.com/product/marble-loaf/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Marble-loaf-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Marble-loaf-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/marble-loaf-view.jpg"
+      ],
+      "description": "Loaf cake with swirls of vanilla and chocolate cake batter.",
+      "tags": [
+        "loaves"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "7 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/loaves/"
+      ],
+      "sourceId": 15819,
+      "sourcePageStatus": 200,
+      "price": 15500.0
+    },
+    {
+      "name": "Vanilla Loaf",
+      "slug": "vanilla-loaf",
+      "collection": "loaves",
+      "collections": [
+        "loaves"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/vanilla-loaf/",
+      "actionUrl": "https://hansandrene.com/product/vanilla-loaf/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/loaf-vanila.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/loaf-vanila.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/vanilla-view.jpg"
+      ],
+      "description": "Soft and moist vanilla-flavored cake.",
+      "tags": [
+        "loaves"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "9 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/loaves/"
+      ],
+      "sourceId": 15815,
+      "sourcePageStatus": 200,
+      "price": 13500.0
+    },
+    {
+      "name": "Beef Pie",
+      "slug": "beef-pie",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/beef-pie/",
+      "actionUrl": "https://hansandrene.com/product/beef-pie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/beef-pie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/beef-pie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/beef-pie-pan.jpg"
+      ],
+      "description": "A golden puff pastry filled with hearty beef in a rich, mouth-watering sauce.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "50 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17055,
+      "sourcePageStatus": 200,
+      "price": 4000.0
+    },
+    {
+      "name": "Bologna Pie",
+      "slug": "bologna-pie",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/bologna-pie/",
+      "actionUrl": "https://hansandrene.com/product/bologna-pie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/bologna-pie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/bologna-pie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/bologna-pie-pan.jpg"
+      ],
+      "description": "A delicious puff pastry hugging a bold, flavourful bologna sauce filling.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "5 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17053,
+      "sourcePageStatus": 200,
+      "price": 3000.0
+    },
+    {
+      "name": "Brownie",
+      "slug": "brownie",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/brownie/",
+      "actionUrl": "https://hansandrene.com/product/brownie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/brownie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/brownie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/brownie-pan.jpg"
+      ],
+      "description": "Decadent chocolate brownies that are rich, fudgy, and irresistibly melt-in-your-mouth delicious.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "52 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17045,
+      "sourcePageStatus": 200,
+      "price": 3500.0
+    },
+    {
+      "name": "Chicken Pie",
+      "slug": "chicken-pie",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/chicken-pie/",
+      "actionUrl": "https://hansandrene.com/product/chicken-pie/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Chicken-Pie.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Chicken-Pie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/chicken-pie-pan.jpg"
+      ],
+      "description": "A delightful puff pastry stuffed with succulent chicken and flavourful sauce.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "43 in stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17057,
+      "sourcePageStatus": 200,
+      "price": 4500.0
+    },
+    {
+      "name": "Chocolate Filled Doughnut",
+      "slug": "chocolate-filled-doughnut",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/chocolate-filled-doughnut/",
+      "actionUrl": "https://hansandrene.com/product/chocolate-filled-doughnut/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/choc-doughnut.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/choc-doughnut.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/choc-filled-dough.jpg"
+      ],
+      "description": "Soft, sugar-covered fluffy doughnut filled to the brim with indulgent chocolate goodness.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17067,
+      "sourcePageStatus": 200,
+      "price": 3300.0
+    },
+    {
+      "name": "Glazed Doughnuts",
+      "slug": "glazed-doughnuts",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/glazed-doughnuts/",
+      "actionUrl": "https://hansandrene.com/product/glazed-doughnuts/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/glzed-d.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/glzed-d.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/glazed-doughn.jpg"
+      ],
+      "description": "Incredibly fluffy doughnut treat glazed with a special mix of icing sugar.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17059,
+      "sourcePageStatus": 200,
+      "price": 3200.0
+    },
+    {
+      "name": "Lemon Curd Jam Filled Doughnut",
+      "slug": "lemon-curd-jam-filled-doughnut",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/lemon-curd-jam-filled-doughnut/",
+      "actionUrl": "https://hansandrene.com/product/lemon-curd-jam-filled-doughnut/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/lemon-curd-.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/lemon-curd-.jpg"
+      ],
+      "description": "A fluffy doughnut coated in sugar, bursting with tangy lemon curd jam for a refreshing citrus.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17069,
+      "sourcePageStatus": 200,
+      "price": 3300.0
+    },
+    {
+      "name": "Raspberry Jam-Filled Doughnut",
+      "slug": "raspberry-jam-filled-doughnut",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/raspberry-jam-filled-doughnut/",
+      "actionUrl": "https://hansandrene.com/product/raspberry-jam-filled-doughnut/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/raspberry-doughnut.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/raspberry-doughnut.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/raspberry-filled.jpg"
+      ],
+      "description": "Soft doughnut filled with deliciously fresh raspberry jam and topped with a light sugar coating.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17063,
+      "sourcePageStatus": 200,
+      "price": 3300.0
+    },
+    {
+      "name": "Special Glazed Doughnuts",
+      "slug": "special-glazed-doughnuts",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/special-glazed-doughnuts/",
+      "actionUrl": "https://hansandrene.com/product/special-glazed-doughnuts/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/special-glazed.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/special-glazed.jpg"
+      ],
+      "description": "Sugar-glazed fluffy doughnut, topped with decadent chocolate, fresh berries, or a sprinkle of coconut shavings.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17061,
+      "sourcePageStatus": 200,
+      "price": 3300.0
+    },
+    {
+      "name": "Strawberry Jam-Filled Doughnut",
+      "slug": "strawberry-jam-filled-doughnut",
+      "collection": "pastries",
+      "collections": [
+        "pastries"
+      ],
+      "status": "Plain product link",
+      "url": "https://hansandrene.com/product/strawberry-jam-filled-doughnut/",
+      "actionUrl": "https://hansandrene.com/product/strawberry-jam-filled-doughnut/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Strawberry-doghnut.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Strawberry-doghnut.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/strawberry-doghn-1.jpg"
+      ],
+      "description": "Sugar-dusted doughnut hiding a delicious filling of fresh strawberry jam.",
+      "tags": [
+        "pastries"
+      ],
+      "stockStatus": "out of stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/pastries/"
+      ],
+      "sourceId": 17065,
+      "sourcePageStatus": 200,
+      "price": 3300.0
+    },
+    {
+      "name": "Black Forest",
+      "slug": "black-forest-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/black-forest-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/black-forest-cupcake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/black-forest-cupcake.jpg"
+      ],
+      "description": "A chocolate cupcake bursting with black cherry jam, finished with vanilla icing, a chocolate drizzle, and a cherry on top .",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17308,
+      "sourcePageStatus": 200,
+      "price": 3200.0
+    },
+    {
+      "name": "Blueberry",
+      "slug": "blueberry-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/blueberry-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/blueberry_cupcake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/blueberry_cupcake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Blueberry_cupcakes.jpg"
+      ],
+      "description": "Delightful cupcake with rich frosting and topped with a generous helping of fresh blueberries.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17357,
+      "sourcePageStatus": 200,
+      "price": 3200.0
+    },
+    {
+      "name": "Champagne Strawberry",
+      "slug": "strawberry-with-champagne-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/strawberry-with-champagne-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/champagne_strawberry.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/champagne_strawberry.jpg"
+      ],
+      "description": "Delicious cupcake infused with strawberry jam and champagne, finished with a juicy strawberry on top.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17350,
+      "sourcePageStatus": 200,
+      "price": 3200.0
+    },
+    {
+      "name": "Chocolate",
+      "slug": "chocolate-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/chocolate-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Chocolate_.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Chocolate_.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/chocolate-cupcakes.jpg"
+      ],
+      "description": "A taste of Belgium with this delightful cupcake crowned with velvety chocolate icing and elegant white chocolate shavings – it’s a luxurious bite of bliss.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17071,
+      "sourcePageStatus": 200,
+      "priceMin": 2200.0,
+      "priceMax": 60000.0
+    },
+    {
+      "name": "Lemon Meringue",
+      "slug": "lemon-meringue-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/lemon-meringue-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Lemon_Meringue.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Lemon_Meringue.jpg"
+      ],
+      "description": "A delightful citrus and cream experience with a moist lemon cake crowned with a beautifully scorched meringue.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17237,
+      "sourcePageStatus": 200,
+      "price": 3200.0
+    },
+    {
+      "name": "Marble",
+      "slug": "marble-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/marble-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Marble_cupcake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Marble_cupcake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Marble-cups.jpg"
+      ],
+      "description": "A masterpiece with our signature marble icing, topped with milk chocolate sprinkles for a touch of elegance and flavour perfection.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17105,
+      "sourcePageStatus": 200,
+      "priceMin": 2200.0,
+      "priceMax": 60000.0
+    },
+    {
+      "name": "Mocha",
+      "slug": "mocha-regular-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/mocha-regular-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Chocolate_Mocha.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Chocolate_Mocha.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/chocolate-mocha-cupcakes.jpg"
+      ],
+      "description": "A blend of coffee-flavored cupcake and icing, for a simple yet sophisticated mocha treat that’s pure delight.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17173,
+      "sourcePageStatus": 200,
+      "price": 2200.0
+    },
+    {
+      "name": "Raspberry Coconut",
+      "slug": "raspberry-coconut-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/raspberry-coconut-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Raspberry_Coconut.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Raspberry_Coconut.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/raspberry-coconut-cupcakes.jpg"
+      ],
+      "description": "Vanilla cupcake with a raspberry jam center, covered in smooth icing and finished with a sprinkle of toasted coconut.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17294,
+      "sourcePageStatus": 200,
+      "price": 3000.0
+    },
+    {
+      "name": "Red Velvet",
+      "slug": "red-velvet-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/red-velvet-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Red_Velvet_cup.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Red_Velvet_cup.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/red-velvet-cupcakes.jpg"
+      ],
+      "description": "A decadent red velvet cupcake, crowned with classic icing and a sprinkle of velvety crumbs—pure red velvet bliss.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17088,
+      "sourcePageStatus": 200,
+      "priceMin": 2200.0,
+      "priceMax": 60000.0
+    },
+    {
+      "name": "Salted Caramel",
+      "slug": "salted-caramel-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/salted-caramel-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Salted_Caramel.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Salted_Caramel.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/salted-caramel-cupcakes.jpg"
+      ],
+      "description": "A chocolate cupcake infused with homemade sea salt caramel, topped with rich chocolate icing and an extra drizzle of salted caramel.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17191,
+      "sourcePageStatus": 200,
+      "price": 2500.0
+    },
+    {
+      "name": "Strawberry Cheesecake",
+      "slug": "strawberry-cheesecake-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/strawberry-cheesecake-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Strawberry-Cheesecake-cupcake.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Strawberry-Cheesecake-cupcake.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/strawberry-cheesecake-cupcakes.jpg"
+      ],
+      "description": "Vanilla cupcake infused with strawberry jam, topped with creamy icing, and finished with a blend of crushed biscuits for a cheesecake twist.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17230,
+      "sourcePageStatus": 200,
+      "price": 2500.0
+    },
+    {
+      "name": "Vanilla",
+      "slug": "vanilla-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/vanilla-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Vanilla_.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Vanilla_.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/Vanilla-cup-cake.jpg"
+      ],
+      "description": "Classic vanilla cupcake topped with dreamy vanilla icing and a sprinkle of joy—because sometimes, simplicity is the sweetest delight.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17122,
+      "sourcePageStatus": 200,
+      "priceMin": 2200.0,
+      "priceMax": 60000.0
+    },
+    {
+      "name": "Vanilla Lemon",
+      "slug": "vanilla-lemon-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/vanilla-lemon-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Vanilla-Lemon-1.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Vanilla-Lemon-1.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/vanilla-lemon.jpg"
+      ],
+      "description": "Our vanilla cupcake, topped with zesty lemon icing and a slice of lemon—a sunny burst of flavour.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17139,
+      "sourcePageStatus": 200,
+      "priceMin": 2200.0,
+      "priceMax": 60000.0
+    },
+    {
+      "name": "Vanilla Strawberry",
+      "slug": "vanilla-strawberry-cupcake",
+      "collection": "cupcakes",
+      "collections": [
+        "cupcakes"
+      ],
+      "status": "In stores",
+      "url": "https://hansandrene.com/product/vanilla-strawberry-cupcake/",
+      "actionUrl": "https://hansandrene.com/store-map-locator/",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Vanilla_Strawberry.jpg",
+      "images": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Vanilla_Strawberry.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/strawberry-champagne-.jpg"
+      ],
+      "description": "The perfect pairing of vanilla cupcake and luscious strawberry icing—a match made in cupcake heaven.",
+      "tags": [
+        "cupcakes"
+      ],
+      "stockStatus": "in stock",
+      "stockLabel": "Out of stock",
+      "containsAlcohol": false,
+      "sourceCollections": [
+        "https://hansandrene.com/cupcakes/"
+      ],
+      "sourceId": 17156,
+      "sourcePageStatus": 200,
+      "priceMin": 2200.0,
+      "priceMax": 60000.0
+    }
+  ]
+}

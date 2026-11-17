@@ -1,0 +1,954 @@
+{
+  "snapshotDate": "2026-11-16",
+  "sourceMethod": "Direct HTTPS GET on all six collection sources, homepage, both public Store API product pages and all 118 in-scope product pages. Redirected category paths were followed.",
+  "apiTotalProducts": 180,
+  "apiPagesFetched": 2,
+  "inScopeUniqueProducts": 118,
+  "collectionMemberships": 119,
+  "productPageFetches": 118,
+  "successfulProductPageFetches": 118,
+  "collections": [
+    {
+      "slug": "gelato-sorbet",
+      "name": "Gelato & Sorbet",
+      "requestedSourceUrl": "https://hansandrene.com/gelato-sorbet/",
+      "resolvedSourceUrl": "https://hansandrene.com/gelato-sorbet/",
+      "sourcePageStatus": 200,
+      "liveHeading": "Gelato & Sorbet",
+      "liveTagline": "Indulge in the Sweet Life",
+      "categoryDescription": "[PLACEHOLDER]",
+      "categoryDescriptionNote": "No collection-specific description is present in the public category API or page. Homepage copy is used where available; other copy is explicitly proposed.",
+      "introHeading": "Cone-fessions of a sweet tooth",
+      "introDescription": "Silky, creamy, and swirled with magic, our gelato and sorbet don’t just cool cravings, they melt worries.",
+      "introCopyStatus": "live",
+      "introSource": "https://hansandrene.com/",
+      "productCount": 48,
+      "purchaseStates": {
+        "In stores": 48
+      },
+      "excludedSlugs": [],
+      "sourceHtmlSha256": "1af2b37ea2a40e60d610e903a1e4db6029889be78c57ccd0d41fc898de412c7a"
+    },
+    {
+      "slug": "cakes",
+      "name": "Cakes",
+      "requestedSourceUrl": "https://hansandrene.com/product-category/cakes/",
+      "resolvedSourceUrl": "https://hansandrene.com/cakes/",
+      "sourcePageStatus": 200,
+      "liveHeading": "Cakes",
+      "liveTagline": "Indulge in the Sweet Life",
+      "categoryDescription": "[PLACEHOLDER]",
+      "categoryDescriptionNote": "No collection-specific description is present in the public category API or page. Homepage copy is used where available; other copy is explicitly proposed.",
+      "introHeading": "Make room for a little celebration.",
+      "introDescription": "Explore the Hans & René cake collection, with sizes and prices confirmed on the live store.",
+      "introCopyStatus": "[PROPOSED COPY]",
+      "introSource": "[PLACEHOLDER]",
+      "productCount": 24,
+      "purchaseStates": {
+        "Order on WhatsApp": 23,
+        "Plain product link": 1
+      },
+      "excludedSlugs": [
+        "cake-slices"
+      ],
+      "sourceHtmlSha256": "bc45d5f6f1bdd582249f4f10a43756fabe8d2b7d6d66059fb7cd60acfc67240f"
+    },
+    {
+      "slug": "treats",
+      "name": "Treats",
+      "requestedSourceUrl": "https://hansandrene.com/product-category/treats/",
+      "resolvedSourceUrl": "https://hansandrene.com/treats/",
+      "sourcePageStatus": 200,
+      "liveHeading": "Treats",
+      "liveTagline": "Indulge in the Sweet Life",
+      "categoryDescription": "[PLACEHOLDER]",
+      "categoryDescriptionNote": "No collection-specific description is present in the public category API or page. Homepage copy is used where available; other copy is explicitly proposed.",
+      "introHeading": "Happiness comes in bite sizes",
+      "introDescription": "From cookies that crumble just right to brownies that melt your heart, we’ve packed big smiles into little treats.",
+      "introCopyStatus": "live",
+      "introSource": "https://hansandrene.com/",
+      "productCount": 18,
+      "purchaseStates": {
+        "Plain product link": 18
+      },
+      "excludedSlugs": [],
+      "sourceHtmlSha256": "c0c0cc06d3a1b9e162fd76269e58aaa3a2e4166931b940269222cb0c954a701e"
+    },
+    {
+      "slug": "loaves",
+      "name": "Loaves",
+      "requestedSourceUrl": "https://hansandrene.com/product-category/loaves/",
+      "resolvedSourceUrl": "https://hansandrene.com/loaves/",
+      "sourcePageStatus": 200,
+      "liveHeading": "Loaves",
+      "liveTagline": "Indulge in the Sweet Life",
+      "categoryDescription": "[PLACEHOLDER]",
+      "categoryDescriptionNote": "No collection-specific description is present in the public category API or page. Homepage copy is used where available; other copy is explicitly proposed.",
+      "introHeading": "Life’s too short for boring loaves",
+      "introDescription": "Soft, golden, and oh-so-comforting, our loaves are the kind of company you never want to leave.",
+      "introCopyStatus": "live",
+      "introSource": "https://hansandrene.com/",
+      "productCount": 5,
+      "purchaseStates": {
+        "Plain product link": 5
+      },
+      "excludedSlugs": [],
+      "sourceHtmlSha256": "a3df77d0ded1d8b4de3a82f97dcd3a660316a888508d01e7286f8b1c4ce6e406"
+    },
+    {
+      "slug": "pastries",
+      "name": "Pastries",
+      "requestedSourceUrl": "https://hansandrene.com/product-category/pastries/",
+      "resolvedSourceUrl": "https://hansandrene.com/pastries/",
+      "sourcePageStatus": 200,
+      "liveHeading": "Pastries",
+      "liveTagline": "Indulge in the Sweet Life",
+      "categoryDescription": "[PLACEHOLDER]",
+      "categoryDescriptionNote": "No collection-specific description is present in the public category API or page. Homepage copy is used where available; other copy is explicitly proposed.",
+      "introHeading": "The golden side of the sweet life.",
+      "introDescription": "Explore pies, brownies and filled doughnuts from the Hans & René bakery.",
+      "introCopyStatus": "[PROPOSED COPY]",
+      "introSource": "[PLACEHOLDER]",
+      "productCount": 10,
+      "purchaseStates": {
+        "Plain product link": 10
+      },
+      "excludedSlugs": [],
+      "sourceHtmlSha256": "42bf735b2c2c0616fa42e500b6ab8515409cde104a640189bf4716cfcf8b1d03"
+    },
+    {
+      "slug": "cupcakes",
+      "name": "Cupcakes",
+      "requestedSourceUrl": "https://hansandrene.com/product-category/cupcakes/",
+      "resolvedSourceUrl": "https://hansandrene.com/cupcakes/",
+      "sourcePageStatus": 200,
+      "liveHeading": "Cupcakes",
+      "liveTagline": "Indulge in the Sweet Life",
+      "categoryDescription": "[PLACEHOLDER]",
+      "categoryDescriptionNote": "No collection-specific description is present in the public category API or page. Homepage copy is used where available; other copy is explicitly proposed.",
+      "introHeading": "A little cake. A lovely occasion.",
+      "introDescription": "Explore the Hans & René cupcake collection and find your favourite in stores.",
+      "introCopyStatus": "[PROPOSED COPY]",
+      "introSource": "[PLACEHOLDER]",
+      "productCount": 14,
+      "purchaseStates": {
+        "In stores": 14
+      },
+      "excludedSlugs": [],
+      "sourceHtmlSha256": "de1f6f7a10390e3a168f9a0825da0418743ad73564128e38b6a31d92aac0e587"
+    }
+  ],
+  "heroAssets": [
+    {
+      "collection": "gelato-sorbet",
+      "slug": "pistachio",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/pistachio.jpg",
+      "sourceBytes": 182239,
+      "gallery": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/pistachio.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/pistachio-pan.jpg"
+      ],
+      "width": 800,
+      "height": 800,
+      "format": "jpeg",
+      "hasAlpha": false,
+      "requiredAsset": "[PLACEHOLDER]",
+      "requiredAssetDescription": "Real Hans & René product cutout, transparent, at least 1600px on the long side, consistent light direction, AVIF/WebP with PNG fallback."
+    },
+    {
+      "collection": "cakes",
+      "slug": "carrot-cake",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/carrot-cake-2.jpg",
+      "sourceBytes": 70443,
+      "gallery": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/carrot-cake-2.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/carrot-slice.jpg"
+      ],
+      "width": 800,
+      "height": 800,
+      "format": "jpeg",
+      "hasAlpha": false,
+      "requiredAsset": "[PLACEHOLDER]",
+      "requiredAssetDescription": "Real Hans & René product cutout, transparent, at least 1600px on the long side, consistent light direction, AVIF/WebP with PNG fallback."
+    },
+    {
+      "collection": "treats",
+      "slug": "chocolate-chip-cookie",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/chocolate_chip_cookie.jpg",
+      "sourceBytes": 64622,
+      "gallery": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/chocolate_chip_cookie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/chocolate-chip-2.jpg"
+      ],
+      "width": 800,
+      "height": 800,
+      "format": "jpeg",
+      "hasAlpha": false,
+      "requiredAsset": "[PLACEHOLDER]",
+      "requiredAssetDescription": "Real Hans & René product cutout, transparent, at least 1600px on the long side, consistent light direction, AVIF/WebP with PNG fallback."
+    },
+    {
+      "collection": "loaves",
+      "slug": "banana-loaf",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/06/Banana-loaf-2.jpg",
+      "sourceBytes": 169430,
+      "gallery": [
+        "https://hansandrene.com/wp-content/uploads/2025/06/Banana-loaf-2.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/06/banana-loaf-view.jpg"
+      ],
+      "width": 800,
+      "height": 800,
+      "format": "jpeg",
+      "hasAlpha": false,
+      "requiredAsset": "[PLACEHOLDER]",
+      "requiredAssetDescription": "Real Hans & René product cutout, transparent, at least 1600px on the long side, consistent light direction, AVIF/WebP with PNG fallback."
+    },
+    {
+      "collection": "pastries",
+      "slug": "beef-pie",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/beef-pie.jpg",
+      "sourceBytes": 61593,
+      "gallery": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/beef-pie.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/beef-pie-pan.jpg"
+      ],
+      "width": 800,
+      "height": 800,
+      "format": "jpeg",
+      "hasAlpha": false,
+      "requiredAsset": "[PLACEHOLDER]",
+      "requiredAssetDescription": "Real Hans & René product cutout, transparent, at least 1600px on the long side, consistent light direction, AVIF/WebP with PNG fallback."
+    },
+    {
+      "collection": "cupcakes",
+      "slug": "salted-caramel-cupcake",
+      "image": "https://hansandrene.com/wp-content/uploads/2025/08/Salted_Caramel.jpg",
+      "sourceBytes": 68212,
+      "gallery": [
+        "https://hansandrene.com/wp-content/uploads/2025/08/Salted_Caramel.jpg",
+        "https://hansandrene.com/wp-content/uploads/2025/08/salted-caramel-cupcakes.jpg"
+      ],
+      "width": 800,
+      "height": 800,
+      "format": "jpeg",
+      "hasAlpha": false,
+      "requiredAsset": "[PLACEHOLDER]",
+      "requiredAssetDescription": "Real Hans & René product cutout, transparent, at least 1600px on the long side, consistent light direction, AVIF/WebP with PNG fallback."
+    }
+  ],
+  "highResolutionException": {
+    "url": "https://hansandrene.com/wp-content/uploads/2026/06/Fior-di-Latte-Gelato-Scoop-2.jpg",
+    "productUrl": "https://hansandrene.com/product/gelato-tub-pint/",
+    "note": "A newer high-resolution photograph was downloaded and visually inspected. It includes a ramekin, wafer, table and orange background; it is not a transparent cutout or a Pistachio photograph. Other new gelato/treat photography also reports larger source sizes; no site-wide 800px ceiling is claimed."
+  },
+  "productPageEvidence": [
+    {
+      "slug": "agbalumo",
+      "url": "https://hansandrene.com/product/agbalumo/",
+      "httpStatus": 200,
+      "htmlSha256": "d7fb499e0ae8bf07efb3405aac8b9d9b2ca2822c99844a2b4cb2b31868fffcd6"
+    },
+    {
+      "slug": "alice-in-chocolate-land-cake",
+      "url": "https://hansandrene.com/product/alice-in-chocolate-land-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "adc3cc11f1caf486aa232560cedb8daaf5063d118bd50a487b2fe0be6145ebc8"
+    },
+    {
+      "slug": "apple-crumble",
+      "url": "https://hansandrene.com/product/apple-crumble/",
+      "httpStatus": 200,
+      "htmlSha256": "fa14c81dcea9b3999ffefc246ae62d520fe78129ea854198d5e2ea7d6c0cf3b9"
+    },
+    {
+      "slug": "banana-loaf",
+      "url": "https://hansandrene.com/product/banana-loaf/",
+      "httpStatus": 200,
+      "htmlSha256": "eb2f35fe4105255a1c6a3f78926e6c43cc5612d54a1f8e426d1fae7565d494f8"
+    },
+    {
+      "slug": "banana-pecan",
+      "url": "https://hansandrene.com/product/banana-pecan/",
+      "httpStatus": 200,
+      "htmlSha256": "07c2a4b80c9415b19d9730506335dbe32732e10676e6842b673c11901e0d8aef"
+    },
+    {
+      "slug": "banana-speculoos",
+      "url": "https://hansandrene.com/product/banana-speculoos/",
+      "httpStatus": 200,
+      "htmlSha256": "8b8c53ea4ac4ea966a2c25286d4b74b7a721592f1477b090dcf6b934bd439f6d"
+    },
+    {
+      "slug": "banofee",
+      "url": "https://hansandrene.com/product/banofee/",
+      "httpStatus": 200,
+      "htmlSha256": "ac4ed924758ad647c0601c886d118b0454052549b78962b54d0d011eedea3726"
+    },
+    {
+      "slug": "beef-pie",
+      "url": "https://hansandrene.com/product/beef-pie/",
+      "httpStatus": 200,
+      "htmlSha256": "49be91a85a1fdb58031252efa3cfa9a8ff1125b84a8efe5753ca9074f460ac55"
+    },
+    {
+      "slug": "berry-chantilly",
+      "url": "https://hansandrene.com/product/berry-chantilly/",
+      "httpStatus": 200,
+      "htmlSha256": "a4c6ea6db44bc5b94df3e2d087febfa39ceb09d9288c943f26eef5f000da8a39"
+    },
+    {
+      "slug": "berry-medley-cheesecake",
+      "url": "https://hansandrene.com/product/berry-medley-cheesecake/",
+      "httpStatus": 200,
+      "htmlSha256": "e8190d6af99dfac25631da4efed0c94274a0b28b60b6918cbb62d174f9880db9"
+    },
+    {
+      "slug": "biscuit",
+      "url": "https://hansandrene.com/product/biscuit/",
+      "httpStatus": 200,
+      "htmlSha256": "0aa8fe9fa1db6265359f65c97ae8417cf193a5f04e10ddedc4dea61e79ee9ed4"
+    },
+    {
+      "slug": "black-forest",
+      "url": "https://hansandrene.com/product/black-forest/",
+      "httpStatus": 200,
+      "htmlSha256": "21e9330595792937440f0a1d4821f1bf29dd17ddb2fe7a625b9f7213fbfdef9b"
+    },
+    {
+      "slug": "black-forest-cupcake",
+      "url": "https://hansandrene.com/product/black-forest-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "4ed3eefa67a09b5d66b22e6925bfecacc539fee793c70ab84e90888334c4a8a6"
+    },
+    {
+      "slug": "black-forest-gelato",
+      "url": "https://hansandrene.com/product/black-forest-gelato/",
+      "httpStatus": 200,
+      "htmlSha256": "4f0648d76517c42142e4fc0b55703cb5c0245d6b6caf16a757931b44edb714f4"
+    },
+    {
+      "slug": "blueberry-cupcake",
+      "url": "https://hansandrene.com/product/blueberry-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "4f32c7fdfb83ad7f77b2e54ca4900bd4b69709af4f0fb861f57a38ce737f5be5"
+    },
+    {
+      "slug": "bologna-pie",
+      "url": "https://hansandrene.com/product/bologna-pie/",
+      "httpStatus": 200,
+      "htmlSha256": "28bf8525c9ed95aa582611cd230f44abbb4885973a6ca71783cdf38b8f8f1967"
+    },
+    {
+      "slug": "brownie",
+      "url": "https://hansandrene.com/product/brownie/",
+      "httpStatus": 200,
+      "htmlSha256": "834205caee48783a94d09f44519bb6bbb985ed164732d945439cf8612384ab43"
+    },
+    {
+      "slug": "burnt-basque-cheesecake",
+      "url": "https://hansandrene.com/product/burnt-basque-cheesecake/",
+      "httpStatus": 200,
+      "htmlSha256": "6830a3244a9aa7b32fbee5663bf6bfbcb87a8309931cb0db5841a2c03fdb674f"
+    },
+    {
+      "slug": "carrot-cake",
+      "url": "https://hansandrene.com/product/carrot-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "370227f81172cd3c4424b4b8ac8ade83084152071abf7be40e9f44d4073ec0bc"
+    },
+    {
+      "slug": "carrot-loaf",
+      "url": "https://hansandrene.com/product/carrot-loaf/",
+      "httpStatus": 200,
+      "htmlSha256": "fe1be8e065ca85982d6563f52a967a7dd36b58fe51c8f98640f846c5d592a156"
+    },
+    {
+      "slug": "cassava-crisps",
+      "url": "https://hansandrene.com/product/cassava-crisps/",
+      "httpStatus": 200,
+      "htmlSha256": "3c27e0dd646e4ec87bbb00fae9fb8a79ba6134454a25d437d7bce5e0c17463eb"
+    },
+    {
+      "slug": "cherry-amarena",
+      "url": "https://hansandrene.com/product/cherry-amarena/",
+      "httpStatus": 200,
+      "htmlSha256": "65b3c08a8bcf4c2990c2739f33372d32ae8f1ba10701af11c78702a03d24e369"
+    },
+    {
+      "slug": "chicken-pie",
+      "url": "https://hansandrene.com/product/chicken-pie/",
+      "httpStatus": 200,
+      "htmlSha256": "2cf6850ab5811b80ceb7b27989b693cc80db9db80b6e701d12b7051536750541"
+    },
+    {
+      "slug": "chocolate-brownie",
+      "url": "https://hansandrene.com/product/chocolate-brownie/",
+      "httpStatus": 200,
+      "htmlSha256": "d0e22d5980fec1784d1880a72fd66ed9ccf9d1d2064c9d76ddf9fc8d0cda7a83"
+    },
+    {
+      "slug": "chocolate-chip-cookie",
+      "url": "https://hansandrene.com/product/chocolate-chip-cookie/",
+      "httpStatus": 200,
+      "htmlSha256": "ff67f58436ba73f84882866c4a809fdf5115a0dfad2d1ae747a8da833fbb241d"
+    },
+    {
+      "slug": "chocolate-cupcake",
+      "url": "https://hansandrene.com/product/chocolate-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "ec4985e381a4e7bbc1c5464c60050bf4cd794e0131502d8a755385cc81d9775e"
+    },
+    {
+      "slug": "chocolate-decadence",
+      "url": "https://hansandrene.com/product/chocolate-decadence/",
+      "httpStatus": 200,
+      "htmlSha256": "a4a01da41c05f47d9f51ed22ceec99bf9beafa81583774c12a61e25b9be71e99"
+    },
+    {
+      "slug": "chocolate-filled-doughnut",
+      "url": "https://hansandrene.com/product/chocolate-filled-doughnut/",
+      "httpStatus": 200,
+      "htmlSha256": "895135866ceb2f7538a68087ea1a6ccb6e091c03bcb78fc1056d9e415b74f499"
+    },
+    {
+      "slug": "chocolate-mocha-cake",
+      "url": "https://hansandrene.com/product/chocolate-mocha-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "b079dca501898387ad7d411db8af692e82b671738854fd79fa87d3e8486c60fd"
+    },
+    {
+      "slug": "coconut-lemon-poppyseed-cookie",
+      "url": "https://hansandrene.com/product/coconut-lemon-poppyseed-cookie/",
+      "httpStatus": 200,
+      "htmlSha256": "35a35126a177dee5fe581e33a3f5a0618d41cf36c66f40d078f994afae4e6f1c"
+    },
+    {
+      "slug": "coconut-raspberry",
+      "url": "https://hansandrene.com/product/coconut-raspberry/",
+      "httpStatus": 200,
+      "htmlSha256": "42858e25d149b9f5d3444decd97c95952896a67579491d562f7b36159e7bee38"
+    },
+    {
+      "slug": "coffee",
+      "url": "https://hansandrene.com/product/coffee/",
+      "httpStatus": 200,
+      "htmlSha256": "8b703dce66a6eb254f69e7a659f1ffeb8913ed3c63e6545bc165acc6f3b3bb30"
+    },
+    {
+      "slug": "cookie-monster",
+      "url": "https://hansandrene.com/product/cookie-monster/",
+      "httpStatus": 200,
+      "htmlSha256": "f1d9b045084e5b5d1392514035c58b556e795c57dcc505dc5115215df7331577"
+    },
+    {
+      "slug": "cookies-cream",
+      "url": "https://hansandrene.com/product/cookies-cream/",
+      "httpStatus": 200,
+      "htmlSha256": "6130c580775b6e9d7b829144aa3318ce8f199223280283637540c4a0be81480b"
+    },
+    {
+      "slug": "creme-brulee",
+      "url": "https://hansandrene.com/product/creme-brulee/",
+      "httpStatus": 200,
+      "htmlSha256": "f7ca62a1a90a8acdde64fc5e6968c7422a01aea1f3c26bc1b218424f289aa83c"
+    },
+    {
+      "slug": "ferrero-rocher",
+      "url": "https://hansandrene.com/product/ferrero-rocher/",
+      "httpStatus": 200,
+      "htmlSha256": "01c5e3a585e3b84865ad73666bdcf375346861e03e428087fe68f97441f95476"
+    },
+    {
+      "slug": "fruit-of-the-forest",
+      "url": "https://hansandrene.com/product/fruit-of-the-forest/",
+      "httpStatus": 200,
+      "htmlSha256": "890820458633d51365d407037ae16ee278105dad0c07d5961e2b09c8c63ae227"
+    },
+    {
+      "slug": "gelato-tub-pint",
+      "url": "https://hansandrene.com/product/gelato-tub-pint/",
+      "httpStatus": 200,
+      "htmlSha256": "d60aacea28d81cfdafca17061f67d61e2946d7eca84683b2dc68296e89997f94"
+    },
+    {
+      "slug": "get-5-scoops",
+      "url": "https://hansandrene.com/product/get-5-scoops/",
+      "httpStatus": 200,
+      "htmlSha256": "e6e5a70c0e017cdee0aa0da94bdc37f46ca9d6e17fc7b2e5876ce6678b636d70"
+    },
+    {
+      "slug": "glazed-doughnuts",
+      "url": "https://hansandrene.com/product/glazed-doughnuts/",
+      "httpStatus": 200,
+      "htmlSha256": "6185cbc31a957f2ea5b7262d102d5a6e6a92dc7a54b786df3efac9657f35b056"
+    },
+    {
+      "slug": "golden-oreo-cake",
+      "url": "https://hansandrene.com/product/golden-oreo-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "d841c58816171c459b076ed20876699e80cf254c48b871536a8d765739625daa"
+    },
+    {
+      "slug": "granola",
+      "url": "https://hansandrene.com/product/granola/",
+      "httpStatus": 200,
+      "htmlSha256": "5b781bb111407e87822aa11cd0f4decac93a577329e60355560a8ae995766705"
+    },
+    {
+      "slug": "green-apple",
+      "url": "https://hansandrene.com/product/green-apple/",
+      "httpStatus": 200,
+      "htmlSha256": "ffa533af00fbe39303efd64faf1a7fa99f03f7e9afcc74c7a1164ecccf2edeb9"
+    },
+    {
+      "slug": "green-apple-kiwi-sorbet",
+      "url": "https://hansandrene.com/product/green-apple-kiwi-sorbet/",
+      "httpStatus": 200,
+      "htmlSha256": "a2bcc7db0e8eea91f13fcd48cc5d6eca96876e16eb75c9828ad00c25fd132483"
+    },
+    {
+      "slug": "hazelnut",
+      "url": "https://hansandrene.com/product/hazelnut/",
+      "httpStatus": 200,
+      "htmlSha256": "03082900548fe850d990c6255b7c1d1bc9cecfc62cd931b05c808e56056d58fd"
+    },
+    {
+      "slug": "hazelnut-chip-cookie",
+      "url": "https://hansandrene.com/product/hazelnut-chip-cookie/",
+      "httpStatus": 200,
+      "htmlSha256": "94f8bde0accde4ecbb3736ccf98ebb480ae5a69b1c172fa249386d47f87cd846"
+    },
+    {
+      "slug": "honeycomb",
+      "url": "https://hansandrene.com/product/honeycomb/",
+      "httpStatus": 200,
+      "htmlSha256": "0dce2230f1c3c527aeccfe6142af05f44c1026c46c5d4b25fc62087f2a24633b"
+    },
+    {
+      "slug": "joy-cake-jars",
+      "url": "https://hansandrene.com/product/joy-cake-jars/",
+      "httpStatus": 200,
+      "htmlSha256": "5d0d4c1ceddd8b56c9109945d09872d34f637510a068c98cbd1bb2ddc92f72c1"
+    },
+    {
+      "slug": "kids-special-gelato",
+      "url": "https://hansandrene.com/product/kids-special-gelato/",
+      "httpStatus": 200,
+      "htmlSha256": "297b0d7d81907d832f1bf081ede44f4a20d2b3a9ad5975e9f3cbd234ed996a1d"
+    },
+    {
+      "slug": "knotty-by-nature",
+      "url": "https://hansandrene.com/product/knotty-by-nature/",
+      "httpStatus": 200,
+      "htmlSha256": "ca6314217139e17e04cac0b6b2003f23f3366953c14df54de9642f9cb9236b85"
+    },
+    {
+      "slug": "lagos-to-dubai",
+      "url": "https://hansandrene.com/product/lagos-to-dubai/",
+      "httpStatus": 200,
+      "htmlSha256": "0db7a11aaf60df80eea8474253238835f2e7c6a5001178fe5b894f4e3fdde324"
+    },
+    {
+      "slug": "lemon",
+      "url": "https://hansandrene.com/product/lemon/",
+      "httpStatus": 200,
+      "htmlSha256": "6ba2ff9182d361032ccf378d8019213c51c72e49538f52e84cf4eba3e5eaa66d"
+    },
+    {
+      "slug": "lemon-curd-jam-filled-doughnut",
+      "url": "https://hansandrene.com/product/lemon-curd-jam-filled-doughnut/",
+      "httpStatus": 200,
+      "htmlSha256": "117445160cac402addf1765f44203312c7f82f687762320f795d8b9c2d924274"
+    },
+    {
+      "slug": "lemon-loaf",
+      "url": "https://hansandrene.com/product/lemon-loaf/",
+      "httpStatus": 200,
+      "htmlSha256": "f6984edefd02a11910ab32ed56f08d70c9fe67b062901e2ca1d349b6bdbc0e2d"
+    },
+    {
+      "slug": "lemon-meringue-cupcake",
+      "url": "https://hansandrene.com/product/lemon-meringue-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "8e1d7c5606ad5a08885d156d1f1681296d71b7d63826d35a5b006d3f0f2e6c9c"
+    },
+    {
+      "slug": "lemon-raspberry",
+      "url": "https://hansandrene.com/product/lemon-raspberry/",
+      "httpStatus": 200,
+      "htmlSha256": "6b965e8032df9074a59d86a43fc79effcd3ed6a01dd119bd9e2f86165f0197f0"
+    },
+    {
+      "slug": "malted-milk",
+      "url": "https://hansandrene.com/product/malted-milk/",
+      "httpStatus": 200,
+      "htmlSha256": "74127f3d017cf4aebc5638213393ef4075c129515661a7d8e0c3fafbaf4c96a9"
+    },
+    {
+      "slug": "malty-magic",
+      "url": "https://hansandrene.com/product/malty-magic/",
+      "httpStatus": 200,
+      "htmlSha256": "e3c6dc0119cd713b047e3471a7979034a700ecfbf92630d53d06032d880e0f78"
+    },
+    {
+      "slug": "malva-pudding",
+      "url": "https://hansandrene.com/product/malva-pudding/",
+      "httpStatus": 200,
+      "htmlSha256": "d0e4da2f495021c15a08dbb3312e65a79ef76199aaff629b05adb2554f7fec3b"
+    },
+    {
+      "slug": "mango",
+      "url": "https://hansandrene.com/product/mango/",
+      "httpStatus": 200,
+      "htmlSha256": "fbc876a4c10672c6d7895040f67ff68a35c9b55a75e66264e0eb30c836a599d0"
+    },
+    {
+      "slug": "marble-cupcake",
+      "url": "https://hansandrene.com/product/marble-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "4dbbabd10647c7a4c63db3e05829f91b3cd5296c7c1f12d69ca0a39e5b6eec42"
+    },
+    {
+      "slug": "marble-loaf",
+      "url": "https://hansandrene.com/product/marble-loaf/",
+      "httpStatus": 200,
+      "htmlSha256": "f66553c56ca79df045dff20e6232e252c959c436c7eee27984b3c174d92b18cd"
+    },
+    {
+      "slug": "mascarpone-figs",
+      "url": "https://hansandrene.com/product/mascarpone-figs/",
+      "httpStatus": 200,
+      "htmlSha256": "d5ce476062d31ba4f8cb9d10643b6eee5c0343544d337c21e87951a3192e7a58"
+    },
+    {
+      "slug": "milky-bar",
+      "url": "https://hansandrene.com/product/milky-bar/",
+      "httpStatus": 200,
+      "htmlSha256": "33be8405a45e3e62e9f6ed2a0da51dae70b9f473f650ca4ccc56596fcaf5209b"
+    },
+    {
+      "slug": "mocha-regular-cupcake",
+      "url": "https://hansandrene.com/product/mocha-regular-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "0da833ede93d7d131ba2b4ba6a0bbf01c8a6046e194a31f8be7e3c31825f98ca"
+    },
+    {
+      "slug": "nocciolatte",
+      "url": "https://hansandrene.com/product/nocciolatte/",
+      "httpStatus": 200,
+      "htmlSha256": "1a7ec610ed57fe6a60bc309577dcc9004facff388b148a76637a47322b675786"
+    },
+    {
+      "slug": "nutella",
+      "url": "https://hansandrene.com/product/nutella/",
+      "httpStatus": 200,
+      "htmlSha256": "6df8ca3600da9a9dfffdc4641fe0f33eaeba85aef78b805eb517a83e61d73983"
+    },
+    {
+      "slug": "nutty-chocolate-cake",
+      "url": "https://hansandrene.com/product/nutty-chocolate-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "0832f40b88afd398462c501c81aa2652752f640d52dd5ade6bc9e917e3d942f1"
+    },
+    {
+      "slug": "overnight-oats",
+      "url": "https://hansandrene.com/product/overnight-oats/",
+      "httpStatus": 200,
+      "htmlSha256": "8c1ec1de88569e668e29f5712a06fd7ea847564680656855f197b671f9818e18"
+    },
+    {
+      "slug": "passion-fruit-sorbet",
+      "url": "https://hansandrene.com/product/passion-fruit-sorbet/",
+      "httpStatus": 200,
+      "htmlSha256": "61485f4b0c0ce53834d9f32d5b3edb8a9e79e24ae14fe2377f607cf8fc4f920c"
+    },
+    {
+      "slug": "peanut-butter-jelly-cake",
+      "url": "https://hansandrene.com/product/peanut-butter-jelly-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "35ea2b8003591f98f3b755ab04d3434d1966d65f5f9ce60ac0ba364dc7963d29"
+    },
+    {
+      "slug": "pineapple",
+      "url": "https://hansandrene.com/product/pineapple/",
+      "httpStatus": 200,
+      "htmlSha256": "1a76727ff23e7007d57a185988d5731a0cb0ba2c9bdeb37b04545e73c5702d2f"
+    },
+    {
+      "slug": "pink-grapefruit",
+      "url": "https://hansandrene.com/product/pink-grapefruit/",
+      "httpStatus": 200,
+      "htmlSha256": "b3232376719dbeb75dc52943a4147550240ee09ea554c616bfac8fd6b088d6aa"
+    },
+    {
+      "slug": "pistachio",
+      "url": "https://hansandrene.com/product/pistachio/",
+      "httpStatus": 200,
+      "htmlSha256": "cee6d5254b1f0d204e2832a6af30beb1504846a09e72d07bab2d10372924abd0"
+    },
+    {
+      "slug": "pistachio-raspberry-cake",
+      "url": "https://hansandrene.com/product/pistachio-raspberry-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "f6d59046e85be6670fd939dd793d11a820bad4be8e0808594ea35312c4f3ad2f"
+    },
+    {
+      "slug": "plantain-chips",
+      "url": "https://hansandrene.com/product/plantain-chips/",
+      "httpStatus": 200,
+      "htmlSha256": "d68444696053c844ac453f0e9514b362b3d90662609aeda3a008e41db9710fd8"
+    },
+    {
+      "slug": "raspberry-coconut-cupcake",
+      "url": "https://hansandrene.com/product/raspberry-coconut-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "559d6f93d2aed7ac3c8b895f15d3a6fdb6b18b13d0db7870ada2012802a5ec26"
+    },
+    {
+      "slug": "raspberry-jam-filled-doughnut",
+      "url": "https://hansandrene.com/product/raspberry-jam-filled-doughnut/",
+      "httpStatus": 200,
+      "htmlSha256": "98681cc422f6c5c7cea26c8eec00ec0b97653ec997ad977c67d68a9a3ca8c166"
+    },
+    {
+      "slug": "raspberry-sorbet",
+      "url": "https://hansandrene.com/product/raspberry-sorbet/",
+      "httpStatus": 200,
+      "htmlSha256": "bbfd3f36ae6ec8459ecdeefa0bdbf7b12175cefd5af4a6e143f219c40e812b97"
+    },
+    {
+      "slug": "red-velvet-cheesecake",
+      "url": "https://hansandrene.com/product/red-velvet-cheesecake/",
+      "httpStatus": 200,
+      "htmlSha256": "6d804d4dfd17ae5d5f0c0d045c6eda79c1060aa2587c36409fd42ee6d971e3cf"
+    },
+    {
+      "slug": "red-velvet-cheesecake-cake",
+      "url": "https://hansandrene.com/product/red-velvet-cheesecake-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "d1b970da83b3218fa0b79a39ec34e81657bb254595a88aa4502b5423ee9d43a7"
+    },
+    {
+      "slug": "red-velvet-cupcake",
+      "url": "https://hansandrene.com/product/red-velvet-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "eb8bd2b3dc8d828ad6b7e808adfe8254f898f00b82a278190c169e4481515eec"
+    },
+    {
+      "slug": "red-velvet-oreo",
+      "url": "https://hansandrene.com/product/red-velvet-oreo/",
+      "httpStatus": 200,
+      "htmlSha256": "263c2d3d2553b47cd394da5c2e13d721d82ecc9ac513e0ef1749a54bbe0ed32a"
+    },
+    {
+      "slug": "risky-whisky",
+      "url": "https://hansandrene.com/product/risky-whisky/",
+      "httpStatus": 200,
+      "htmlSha256": "6dda8e2a363a4319a69a2ef15739b19a1d70e69b173f566cd392dc8d92df9cf3"
+    },
+    {
+      "slug": "salted-caramel",
+      "url": "https://hansandrene.com/product/salted-caramel/",
+      "httpStatus": 200,
+      "htmlSha256": "5dc888520c78b7ac68a61fa66f585107b9e844dbdda2a6c21fb4a18ac02d3ef1"
+    },
+    {
+      "slug": "salted-caramel-cupcake",
+      "url": "https://hansandrene.com/product/salted-caramel-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "b3fbdd3ddbe2a1a61c6fc1e34fd56cafddde2bbbe855a67cfb6afa60563c8335"
+    },
+    {
+      "slug": "salted-caramel-popcorn",
+      "url": "https://hansandrene.com/product/salted-caramel-popcorn/",
+      "httpStatus": 200,
+      "htmlSha256": "0b19cb6562be50f8b24f9d6412ed8299f48116ed3e99287be111642b292044ec"
+    },
+    {
+      "slug": "snickerdoodle",
+      "url": "https://hansandrene.com/product/snickerdoodle/",
+      "httpStatus": 200,
+      "htmlSha256": "8512416c77676ec315d7e4a2faad59cf2908c69c08a99f5f6a5d331da650ce52"
+    },
+    {
+      "slug": "special-glazed-doughnuts",
+      "url": "https://hansandrene.com/product/special-glazed-doughnuts/",
+      "httpStatus": 200,
+      "htmlSha256": "8f42637cd4b98208ecfdc0b932816f2a1e94af470364847510407b8ddbaf1477"
+    },
+    {
+      "slug": "sticky-toffee-pudding",
+      "url": "https://hansandrene.com/product/sticky-toffee-pudding/",
+      "httpStatus": 200,
+      "htmlSha256": "beff677eb1d3f18ff50e2690c9a875f9531b793d642320d9ecad37e3ec264e31"
+    },
+    {
+      "slug": "stracciatella",
+      "url": "https://hansandrene.com/product/stracciatella/",
+      "httpStatus": 200,
+      "htmlSha256": "7a9336ab995bb06071a4276d25fa4d9aca17c31396a338ef2c790b9c8d73552d"
+    },
+    {
+      "slug": "strawberry",
+      "url": "https://hansandrene.com/product/strawberry/",
+      "httpStatus": 200,
+      "htmlSha256": "38ee136de484291d1b228bbd0a29b5a9029a619f91b2ecac7e47a650caec097e"
+    },
+    {
+      "slug": "strawberry-champagne",
+      "url": "https://hansandrene.com/product/strawberry-champagne/",
+      "httpStatus": 200,
+      "htmlSha256": "61de683a310b198fc72401038340c27f1876d5e6c11652d6d1be7ade7453b09b"
+    },
+    {
+      "slug": "strawberry-cheesecake",
+      "url": "https://hansandrene.com/product/strawberry-cheesecake/",
+      "httpStatus": 200,
+      "htmlSha256": "12e4fdfdc6a8ee9040c3bac83274bc01d9f80e5bf416bbb6d5a5b0f19be4f452"
+    },
+    {
+      "slug": "strawberry-cheesecake-cupcake",
+      "url": "https://hansandrene.com/product/strawberry-cheesecake-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "31b883d76d335ddce0ab18246a50669b574e17a8a2856c9519a3db4315266d9f"
+    },
+    {
+      "slug": "strawberry-jam-filled-doughnut",
+      "url": "https://hansandrene.com/product/strawberry-jam-filled-doughnut/",
+      "httpStatus": 200,
+      "htmlSha256": "f1216e43bd41231270e8399541448b640040878035492da6cfdc1106e8678591"
+    },
+    {
+      "slug": "strawberry-with-champagne-cupcake",
+      "url": "https://hansandrene.com/product/strawberry-with-champagne-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "b965f729c4da89bb037f8595f78da727f3f2501174f7a0a22e7e37f00a5aa8ec"
+    },
+    {
+      "slug": "swalty-cake",
+      "url": "https://hansandrene.com/product/swalty-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "e34ac26881044bb1b9cc9954b6edd2088ae41d52e2b3e44393aea1561ded4314"
+    },
+    {
+      "slug": "sweet-potato-chips",
+      "url": "https://hansandrene.com/product/sweet-potato-chips/",
+      "httpStatus": 200,
+      "htmlSha256": "bde69856c3e5c299ff0c4b256a37c9729fa2be49a41e4a30db68f21502890845"
+    },
+    {
+      "slug": "tiramisu-cake",
+      "url": "https://hansandrene.com/product/tiramisu-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "61d626344a3d41a8fc15e9d7ed5d50a96e6a54d322a83227b17e487c49818187"
+    },
+    {
+      "slug": "tiramisu-gelato",
+      "url": "https://hansandrene.com/product/tiramisu-gelato/",
+      "httpStatus": 200,
+      "htmlSha256": "c3646ed10910496ffff0c2df70ab1063a5ba3a5fafedba3dd696c76b7fd9972e"
+    },
+    {
+      "slug": "too-floss-to-handle",
+      "url": "https://hansandrene.com/product/too-floss-to-handle/",
+      "httpStatus": 200,
+      "htmlSha256": "a8279bef0011d315283bf98dadaeee5d747f8c03e752cff242ff654c4b798a90"
+    },
+    {
+      "slug": "triple-chocolate-chip-cookie",
+      "url": "https://hansandrene.com/product/triple-chocolate-chip-cookie/",
+      "httpStatus": 200,
+      "htmlSha256": "e8b44ed7f1a3c94efdd6e1dddaa6efbee5c85c6b82d19d2a134db865ecac9fd4"
+    },
+    {
+      "slug": "ultimate-cookie",
+      "url": "https://hansandrene.com/product/ultimate-cookie/",
+      "httpStatus": 200,
+      "htmlSha256": "b667beb923c2681e8655cc3fc80fe1e742242f1ccdf7d2fd51a9f4dee69c671a"
+    },
+    {
+      "slug": "unicorn-gelato",
+      "url": "https://hansandrene.com/product/unicorn-gelato/",
+      "httpStatus": 200,
+      "htmlSha256": "15a6a1a017bc9e9b52984f2c93e453b072c3168cfbfefb7e9c3300605ac88590"
+    },
+    {
+      "slug": "vanilla",
+      "url": "https://hansandrene.com/product/vanilla/",
+      "httpStatus": 200,
+      "htmlSha256": "d04a4a6802dc0fb118a5f0ad1cac5ad6363c89314a17898c7cb7660661951c42"
+    },
+    {
+      "slug": "vanilla-cupcake",
+      "url": "https://hansandrene.com/product/vanilla-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "5badf76cd26a78b25fa9d70ee71c153918891199a0f7e6dea050a12bf3325df0"
+    },
+    {
+      "slug": "vanilla-lemon-cupcake",
+      "url": "https://hansandrene.com/product/vanilla-lemon-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "9a51591c56e8eb46cbee5650f37eeb029ad964e68287e8aee99469431bb23987"
+    },
+    {
+      "slug": "vanilla-loaf",
+      "url": "https://hansandrene.com/product/vanilla-loaf/",
+      "httpStatus": 200,
+      "htmlSha256": "4ad8ebe7283df449b695813c760c8eb8a23f89761e8abf769d18e1359d4525fe"
+    },
+    {
+      "slug": "vanilla-strawberry-cupcake",
+      "url": "https://hansandrene.com/product/vanilla-strawberry-cupcake/",
+      "httpStatus": 200,
+      "htmlSha256": "664ebb95820d36cfd65cd9730a887c539459294e87564b297bb8311155b5e149"
+    },
+    {
+      "slug": "vegan-vanilla",
+      "url": "https://hansandrene.com/product/vegan-vanilla/",
+      "httpStatus": 200,
+      "htmlSha256": "92125af0bc9c18053a31c590c5cfa92908f289993933d8282808ba0cf085788a"
+    },
+    {
+      "slug": "victoria-sponge-cake",
+      "url": "https://hansandrene.com/product/victoria-sponge-cake/",
+      "httpStatus": 200,
+      "htmlSha256": "97ba9e9686dd3cf7147f48b7740b54fdf7d4a6a667af5f5e774363d72c5ac6e6"
+    },
+    {
+      "slug": "watermelon",
+      "url": "https://hansandrene.com/product/watermelon/",
+      "httpStatus": 200,
+      "htmlSha256": "dd5472cbbff896c5e3e7125f4a03ade60d02f3cc23271d792164eed382381db9"
+    },
+    {
+      "slug": "white-chocolate-caramel-cookies",
+      "url": "https://hansandrene.com/product/white-chocolate-caramel-cookies/",
+      "httpStatus": 200,
+      "htmlSha256": "1068d93e0f6d09001f2e0ae501af420800425aeaf874da9b6f674e90dc057140"
+    },
+    {
+      "slug": "white-chocolate-stracciatella",
+      "url": "https://hansandrene.com/product/white-chocolate-stracciatella/",
+      "httpStatus": 200,
+      "htmlSha256": "c087d85f57464c8ece3914bb4189a9662669b910863e3fc486f593625f5a1ca8"
+    },
+    {
+      "slug": "white-cranberry-cookie",
+      "url": "https://hansandrene.com/product/white-cranberry-cookie/",
+      "httpStatus": 200,
+      "htmlSha256": "9871b8421da4d64e7966b5039784b6c018521ba965afb82fa0d713dad82c14b7"
+    },
+    {
+      "slug": "yoghurt-forest",
+      "url": "https://hansandrene.com/product/yoghurt-forest/",
+      "httpStatus": 200,
+      "htmlSha256": "be947e4a4dc47c694a92afba09aa658fde0602a2547b93d743901d53e52d380f"
+    },
+    {
+      "slug": "zobo",
+      "url": "https://hansandrene.com/product/zobo/",
+      "httpStatus": 200,
+      "htmlSha256": "e83786df3d36ba0cedcb28d6bf4b57953fb2e2aa276cdb079a5e28aa0cb44585"
+    }
+  ]
+}

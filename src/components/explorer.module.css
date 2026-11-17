@@ -1,0 +1,744 @@
+.explorer {
+  max-width: 1440px;
+  margin: 56px auto 0;
+}
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.tabs button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 16px;
+  padding: 24px 20px;
+  min-height: 76px;
+  position: relative;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 32px;
+  letter-spacing: -0.04em;
+  border-right: 1px solid var(--line);
+}
+.tabs button:first-child {
+  border-left: 1px solid var(--line);
+}
+.tabIndex {
+  font-family: var(--font-sans), sans-serif;
+  font-size: 10px;
+  letter-spacing: 0;
+  align-self: flex-start;
+  margin-top: 5px;
+}
+.tabMark {
+  margin-left: auto;
+  font-family: var(--font-sans), sans-serif;
+  font-size: 20px;
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    opacity var(--dur-micro);
+}
+.tabs button[aria-selected="true"] .tabMark {
+  opacity: 1;
+  transform: none;
+}
+.tabs button::after {
+  content: "";
+  height: 3px;
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: -1px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+.tabs button[aria-selected="true"]::after {
+  transform: scaleX(1);
+}
+.tabs button:focus-visible {
+  outline-offset: -5px;
+}
+.panel {
+  position: relative;
+  isolation: isolate;
+  padding: 28px 40px 32px;
+}
+.panel:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -5px;
+}
+.surfaces {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: var(--gelato);
+}
+.surface {
+  position: absolute;
+  inset: 0;
+  transition: opacity var(--dur-base) var(--ease-out);
+}
+.editorialEntrance {
+  animation: editorial-arrive var(--dur-base) var(--ease-out);
+}
+.copyInner {
+  animation: copy-arrive var(--dur-base) var(--ease-out);
+}
+.photoReady {
+  animation: photo-arrive var(--dur-base) var(--ease-out);
+}
+@keyframes editorial-arrive {
+  from {
+    opacity: 0.7;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes copy-arrive {
+  from {
+    opacity: 0.7;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes photo-arrive {
+  from {
+    opacity: 0.7;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.counterTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  font-weight: 500;
+}
+.stage {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.8fr) minmax(260px, 1.4fr) minmax(
+      230px,
+      1fr
+    );
+  gap: 40px;
+  align-items: center;
+  padding: 40px 0 24px;
+  min-height: 530px;
+}
+.editorial {
+  align-self: start;
+  padding-top: 40px;
+}
+.collectionPoem {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(30px, 3.2vw, 47px);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  white-space: pre-line;
+}
+.collectionCaption {
+  font-size: 12px;
+  line-height: 1.7;
+  max-width: 22ch;
+  margin-top: 20px;
+}
+.filterRow {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  min-height: 44px;
+}
+.filterRow button {
+  padding: 10px 13px;
+  min-height: 44px;
+  font-size: 11px;
+  border: 1px solid transparent;
+  border-radius: 24px;
+}
+.filterRow button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: #f7f2e84d;
+}
+.dessertMark {
+  display: inline-block;
+  font-size: 56px;
+  margin-top: 32px;
+  line-height: 1;
+  transform: rotate(15deg);
+}
+.productStage {
+  min-width: 0;
+  max-width: 400px;
+  width: 100%;
+  justify-self: center;
+}
+.pictureStage {
+  position: relative;
+}
+.photoFrame {
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 48% 48% 2px 2px;
+  background: #2822190a;
+}
+.photoFrame picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.photoFrame:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+.photoFrame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photoLoading,
+.photoError {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  text-align: center;
+  padding: 32px;
+}
+.photoError {
+  flex-direction: column;
+  gap: 16px;
+  line-height: 1.5;
+}
+.photoError button,
+.photoError a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.roundLabel {
+  position: absolute;
+  right: -16px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--ink);
+  text-align: center;
+  font-size: 9px;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  transform: rotate(9deg);
+}
+.roundLabel i {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 15px;
+  font-style: normal;
+  letter-spacing: -0.02em;
+}
+.paging {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+.paging button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: transform var(--dur-micro) var(--ease-out);
+}
+.paging button:active {
+  transform: scale(0.94);
+}
+.paging button:disabled {
+  opacity: 0.3;
+}
+.paging button svg {
+  width: 18px;
+  height: 18px;
+}
+.paging > span {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.1em;
+}
+.paging i {
+  font-style: normal;
+  margin-inline: 12px;
+  color: var(--muted);
+}
+.previous {
+  transform: rotate(180deg);
+}
+.productCopy {
+  position: relative;
+  min-width: 0;
+  padding-block: 16px;
+}
+.copyInner {
+  min-height: 290px;
+  width: 100%;
+}
+.copyInner h3,
+.dialogTitle {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(34px, 3.3vw, 51px);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  margin: 18px 0;
+}
+.description {
+  font-size: 14px;
+  line-height: 1.75;
+  max-width: 36ch;
+}
+.price {
+  font-size: 19px;
+  margin-top: 24px;
+  letter-spacing: -0.02em;
+}
+.availability {
+  font-size: 10px;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+.productActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 24px;
+}
+.productActions :global(.button) {
+  font-size: 12px;
+  min-height: 52px;
+  padding: 14px 22px;
+  gap: 24px;
+  white-space: nowrap;
+}
+.productActions :global(.button) > span {
+  font-size: 20px;
+}
+.shopProduct,
+.browseLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 44px;
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.shopProduct svg,
+.browseLink svg {
+  width: 16px;
+  height: 16px;
+}
+.counterBottom {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 32px;
+}
+.pickerLabel {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  margin-bottom: 16px;
+}
+.thumbnails {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.thumbnails button {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  max-width: 165px;
+  text-align: left;
+  font-size: 10px;
+  line-height: 1.4;
+  min-height: 48px;
+  padding: 4px;
+  position: relative;
+  border-bottom: 1px solid transparent;
+}
+.thumbnails button[aria-pressed="true"] {
+  border-color: var(--ink);
+}
+.thumbnails picture {
+  flex-shrink: 0;
+  width: 44px;
+}
+.thumbnails img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.selectedDot {
+  font-size: 9px;
+  align-self: start;
+  margin-top: 4px;
+}
+.browseLink {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.snapshotNote {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 20px;
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #28221999;
+  z-index: 80;
+}
+.dialog {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: min(900px, calc(100vw - 40px));
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  z-index: 81;
+  background: var(--surface);
+  padding: 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  box-shadow: 0 20px 80px #0003;
+}
+.close {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  font-size: 28px;
+  z-index: 2;
+}
+.dialogTitle {
+  font-size: 40px;
+}
+.dialogPhoto {
+  align-self: start;
+  margin-top: 16px;
+}
+.dialogCopy :global(.button) {
+  margin-top: 24px;
+  font-size: 12px;
+  padding: 15px 20px;
+  gap: 14px;
+}
+.dialogNote {
+  font-size: 11px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-top: 16px;
+}
+@media (max-width: 1100px) {
+  .panel {
+    padding-inline: 24px;
+  }
+  .stage {
+    gap: 24px;
+    grid-template-columns: minmax(130px, 0.7fr) minmax(220px, 1.2fr) minmax(
+        210px,
+        1fr
+      );
+  }
+  .tabs button {
+    font-size: 27px;
+    gap: 10px;
+    padding-inline: 14px;
+  }
+  .tabMark {
+    display: none;
+  }
+  .collectionPoem {
+    font-size: 32px;
+  }
+  .counterBottom {
+    align-items: start;
+  }
+  .thumbnails {
+    gap: 8px;
+  }
+  .thumbnails button {
+    max-width: 135px;
+  }
+  .copyInner h3 {
+    font-size: 36px;
+  }
+  .copyInner {
+    min-height: 305px;
+  }
+}
+@media (min-width: 768px) and (max-width: 900px) {
+  .stage {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    min-height: 0;
+  }
+  .editorial {
+    grid-column: 1/-1;
+    padding-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+  .collectionPoem {
+    font-size: 32px;
+  }
+  .collectionCaption {
+    display: none;
+  }
+  .filterRow {
+    margin: 0 0 0 auto;
+    align-self: end;
+  }
+  .dessertMark {
+    display: none;
+  }
+  .productStage {
+    max-width: 320px;
+  }
+  .copyInner {
+    min-height: 285px;
+  }
+  .counterBottom {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+@media (max-width: 767px) {
+  .explorer {
+    margin-top: 32px;
+  }
+  .tabs {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .tabs button {
+    flex: 0 0 auto;
+    min-width: 112px;
+    min-height: 72px;
+    padding: 16px 12px;
+    gap: 10px;
+    font-size: 25px;
+  }
+  .tabs button:first-child {
+    border-left: 0;
+  }
+  .tabIndex {
+    font-size: 9px;
+  }
+  .tabs button::after {
+    left: 12px;
+    right: 12px;
+  }
+  .panel {
+    padding: 24px 20px;
+  }
+  .counterTop {
+    font-size: 8px;
+    letter-spacing: 0.07em;
+    gap: 16px;
+  }
+  .counterTop span:first-child {
+    display: none;
+  }
+  .counterTop span:last-child {
+    margin-left: auto;
+  }
+  .stage {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px 0 32px;
+    min-height: 0;
+  }
+  .editorial {
+    width: 100%;
+    padding: 0;
+    align-self: auto;
+  }
+  .collectionPoem {
+    font-size: 36px;
+    line-height: 1.04;
+    white-space: normal;
+    max-width: 12ch;
+  }
+  .collectionCaption,
+  .dessertMark {
+    display: none;
+  }
+  .filterRow {
+    margin-top: 14px;
+    min-height: 0;
+  }
+  .filterRow:empty {
+    display: none;
+  }
+  .productStage {
+    width: 100%;
+    max-width: 320px;
+  }
+  .roundLabel {
+    width: 80px;
+    height: 80px;
+    font-size: 8px;
+    right: -10px;
+    bottom: 16px;
+  }
+  .roundLabel i {
+    font-size: 13px;
+  }
+  .paging {
+    margin-top: 12px;
+  }
+  .productCopy {
+    width: 100%;
+    padding: 0;
+  }
+  .copyInner {
+    min-height: 230px;
+  }
+  .copyInner h3 {
+    font-size: 40px;
+    margin-top: 14px;
+    max-width: 14ch;
+  }
+  .description {
+    font-size: 14px;
+  }
+  .productActions {
+    margin-top: 16px;
+  }
+  .productActions :global(.button) {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .shopProduct {
+    align-self: center;
+  }
+  .counterBottom {
+    display: block;
+    padding-top: 20px;
+  }
+  .thumbnails {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .thumbnails button {
+    max-width: none;
+    font-size: 10px;
+    padding: 4px 0;
+    gap: 8px;
+  }
+  .thumbnails picture,
+  .thumbnails img {
+    width: 40px;
+    height: 40px;
+  }
+  .selectedDot {
+    margin-left: auto;
+  }
+  .browseLink {
+    margin-top: 20px;
+    font-size: 13px;
+  }
+  .snapshotNote {
+    flex-direction: column;
+    gap: 6px;
+    padding-inline: 4px;
+    font-size: 10px;
+  }
+  .dialog {
+    padding: 44px 24px 24px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+  }
+  .dialogPhoto {
+    max-width: 240px;
+    width: 100%;
+    justify-self: center;
+    margin-top: 0;
+  }
+  .dialogTitle {
+    font-size: 36px;
+  }
+  .dialogCopy :global(.button) {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .dialogCopy .description {
+    max-width: 60ch;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tabMark,
+  .tabs button::after,
+  .paging button {
+    transition: none;
+  }
+  .paging button:active {
+    transform: none;
+  }
+}
