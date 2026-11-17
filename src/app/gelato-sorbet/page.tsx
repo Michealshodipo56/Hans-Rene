@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { CollectionHero } from "@/components/collection-hero";
-import { GelatoCatalogue } from "@/components/gelato-catalogue";
+import { CollectionCatalogue } from "@/components/gelato-catalogue";
+import { shopCollections } from "@/lib/shop-collections";
 import catalogue from "../../../data/products.json";
 
 export const metadata: Metadata = {
@@ -12,5 +13,5 @@ export const metadata: Metadata = {
 
 export default function GelatoPage() {
   const products = catalogue.products.filter(product => product.collection === "gelato-sorbet");
-  return <><Header /><main id="main" tabIndex={-1}><CollectionHero /><GelatoCatalogue products={products} snapshotDate={catalogue.snapshotDate}/></main><Footer /></>;
+  return <><Header /><main id="main" tabIndex={-1}><CollectionHero config={shopCollections["gelato-sorbet"]} /><CollectionCatalogue products={products} snapshotDate={catalogue.snapshotDate} config={shopCollections["gelato-sorbet"]}/></main><Footer /></>;
 }
