@@ -8,6 +8,7 @@ export function CollectionHeroMotion({ id }: { id: string }) {
     if (!hero) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     const fine = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const compact = window.matchMedia("(max-width: 767px)");
     let disposed = false;
     let generation = 0;
     let frame = 0;
@@ -35,7 +36,7 @@ export function CollectionHeroMotion({ id }: { id: string }) {
       });
     };
     const scroll = async () => {
-      if (scrollStarted || reduced.matches || disposed) return;
+      if (scrollStarted || reduced.matches || compact.matches || disposed) return;
       scrollStarted = true;
       const current = generation;
       try {
@@ -43,7 +44,7 @@ export function CollectionHeroMotion({ id }: { id: string }) {
           import("gsap"),
           import("gsap/ScrollTrigger"),
         ]);
-        if (disposed || reduced.matches || generation !== current) return;
+        if (disposed || reduced.matches || compact.matches || generation !== current) return;
         gsap.registerPlugin(ScrollTrigger);
         const context = gsap.context(() => {
           hero.querySelectorAll<HTMLElement>("[data-scroll-drift]").forEach((layer) => {
@@ -85,6 +86,7 @@ export function CollectionHeroMotion({ id }: { id: string }) {
     window.addEventListener("scroll", scroll, { passive: true });
     document.addEventListener("visibilitychange", setRunning);
     reduced.addEventListener("change", preferences);
+    compact.addEventListener("change", preferences);
     fine.addEventListener("change", resetPointer);
     return () => {
       disposed = true;
@@ -98,6 +100,7 @@ export function CollectionHeroMotion({ id }: { id: string }) {
       window.removeEventListener("scroll", scroll);
       document.removeEventListener("visibilitychange", setRunning);
       reduced.removeEventListener("change", preferences);
+      compact.removeEventListener("change", preferences);
       fine.removeEventListener("change", resetPointer);
     };
   }, [id]);
