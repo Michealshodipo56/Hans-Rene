@@ -1,6 +1,6 @@
 import { Arrow, DessertIcon } from "./icons";
 import { SunJourney } from "./sun-journey";
-import { store, collectionHref } from "@/lib/design";
+import { collectionHref } from "@/lib/design";
 import styles from "./dessert-hero.module.css";
 function HeroPhoto({
   name,
@@ -96,7 +96,7 @@ export function DessertHero() {
               Made to melt for. <Arrow diagonal />
             </span>
           </a>
-          <a className={styles.cake} href={store + "cakes/"}>
+          <a className={styles.cake} href="/cakes">
             <HeroPhoto
               name="alternate-carrot-cake"
               alt="A slice of carrot cake showing its frosting and spiced sponge layers"
@@ -105,7 +105,7 @@ export function DessertHero() {
               Save room for cake. <Arrow diagonal />
             </span>
           </a>
-          <a className={styles.bake} href={store + "pastries/"}>
+          <a className={styles.bake} href="/pastries">
             <HeroPhoto
               name="alternate-brownie"
               alt="A tray of freshly cut chocolate brownies"

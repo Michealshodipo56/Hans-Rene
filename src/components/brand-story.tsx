@@ -1,6 +1,5 @@
 import { Arrow } from "./icons";
 import { EditorialImage } from "./editorial-image";
-import { store } from "@/lib/design";
 import styles from "./narrative.module.css";
 
 export function BrandStory() {
@@ -42,7 +41,7 @@ export function BrandStory() {
             curiosity. In May 2015, the first Hans & René gelateria opened. The
             ambition has always been simple: to bring joy to Africa and beyond.
           </p>
-          <a className={styles.textLink} href={store + "our-story/"}>
+          <a className={styles.textLink} href="/our-story">
             The full, sweet story <Arrow diagonal />
           </a>
         </div>

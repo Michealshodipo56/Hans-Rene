@@ -1,7 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
 import { outlets, type City } from "@/data/landing-content";
-import { store } from "@/lib/design";
 import { Arrow, Pin } from "./icons";
 import { EditorialImage } from "./editorial-image";
 import styles from "./narrative.module.css";
@@ -159,7 +158,7 @@ export function StoreDiscovery() {
             Hours and contact details from our published directory. Please
             confirm with the outlet before travelling.
           </p>
-          <a className={styles.textLink} href={store + "store-locator/"}>
+          <a className={styles.textLink} href="/stores">
             View the full store locator <Arrow diagonal />
           </a>
         </div>

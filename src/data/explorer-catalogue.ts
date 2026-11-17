@@ -1,4 +1,4 @@
-import { collections, store } from "@/lib/design";
+import { collections } from "@/lib/design";
 
 /** Curated local snapshot of the public WooCommerce Store API, 16 November 2026.
  * Descriptions are the official plain-text copy. Prices are NGN, not minor units.
@@ -193,7 +193,7 @@ export const collectionEditorial: Record<
   },
 };
 export const productUrl = (product: ExplorerProduct) =>
-  `${store}product/${product.id}/`;
+  `/product/${product.id}`;
 export const productPrice = (product: ExplorerProduct, range = false) => {
   const money = (value: number) => "₦" + value.toLocaleString("en-NG");
   return product.maxPrice

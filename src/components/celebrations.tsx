@@ -1,6 +1,5 @@
 import { EditorialImage } from "./editorial-image";
 import { Arrow } from "./icons";
-import { store } from "@/lib/design";
 import styles from "./narrative.module.css";
 
 export function Celebrations() {
@@ -54,7 +53,7 @@ export function Celebrations() {
             a little more Hans & René.
           </p>
           <div className={styles.celebrationActions}>
-            <a className="button button-yellow" href={store + "events/"}>
+            <a className="button button-yellow" href="/events">
               Explore events & catering <Arrow diagonal />
             </a>
             <a

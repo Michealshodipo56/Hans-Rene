@@ -2,7 +2,7 @@
 import { useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { Arrow, Pin } from "./icons";
-import { store, shopCategories, collectionHref } from "@/lib/design";
+import { shopCategories, collectionHref } from "@/lib/design";
 import styles from "./header.module.css";
 const MobileMenu = dynamic(() => import("./mobile-menu"), {
   ssr: false,
@@ -21,7 +21,7 @@ export function Header() {
       <div className={`announcement ${styles.announcement}`}>
         <span>HANDCRAFTED IN NIGERIA, SINCE 2010</span>
         <span>A little scoop of joy. A whole lot of Hans & René.</span>
-        <a href="/#locations">LAGOS & ABUJA ↗</a>
+        <a href="/stores">LAGOS & ABUJA ↗</a>
       </div>
       <nav className="nav-shell page-gutter" aria-label="Main navigation">
         <a
@@ -45,16 +45,16 @@ export function Header() {
           ))}
         </div>
         <div className="nav-right">
-          <a className="nav-link" href="/#our-story">
+          <a className="nav-link" href="/our-story">
             Our story
           </a>
-          <a className="nav-link location-link" href="/#locations">
+          <a className="nav-link location-link" href="/stores">
             <Pin /> Find us
           </a>
           <a
             className="shop-link"
-            href={store + "shop/"}
-            aria-label="Shop all — official Hans and René store"
+            href="/shop"
+            aria-label="Browse the Hans and René sweet shop"
           >
             Shop all <Arrow diagonal />
           </a>

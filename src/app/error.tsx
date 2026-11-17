@@ -12,7 +12,7 @@ export default function Error({ reset }: { reset: () => void }) {
       <button className="button button-yellow" onClick={reset}>
         Try again
       </button>
-      <a href="https://hansandrene.com/shop/">Visit our official shop ↗</a>
+      <a href="/shop">Explore the sweet shop ↗</a>
     </main>
   );
 }

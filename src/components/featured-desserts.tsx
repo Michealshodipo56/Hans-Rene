@@ -6,7 +6,7 @@ import {
   productUrl,
   catalogueDate,
 } from "@/data/explorer-catalogue";
-import { store, shopCategories, collectionHref } from "@/lib/design";
+import { shopCategories, collectionHref } from "@/lib/design";
 import { Arrow } from "./icons";
 import { EditorialImage } from "./editorial-image";
 import styles from "./product-showcase.module.css";
@@ -136,7 +136,7 @@ export function FeaturedDesserts() {
         </div>
         <div className={styles.shopLine}>
           <p>Made with care. Best enjoyed with company.</p>
-          <a className="button button-yellow" href={store + "shop/"}>
+          <a className="button button-yellow" href="/shop">
             Shop all the good stuff <Arrow diagonal />
           </a>
         </div>

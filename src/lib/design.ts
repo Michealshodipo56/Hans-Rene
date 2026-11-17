@@ -47,8 +47,7 @@ export function collectionHref(path: string) {
   return ["gelato-sorbet", "cakes", "cupcakes", "pastries", "loaves", "treats"].includes(slug) ? `/${slug}` : store + path;
 }
 export const shopCategories = [
-  { name: "Gelato", href: "gelato-sorbet/" },
-  { name: "Sorbet", href: "gelato-sorbet/" },
+  { name: "Gelato & Sorbet", href: "gelato-sorbet/" },
   { name: "Cakes", href: "cakes/" },
   { name: "Cupcakes", href: "cupcakes/" },
   { name: "Pastries", href: "pastries/" },

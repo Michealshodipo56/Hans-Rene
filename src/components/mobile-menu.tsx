@@ -8,12 +8,12 @@ import {
   useReducedMotion,
 } from "motion/react";
 import { Arrow } from "./icons";
-import { motionTokens, store, shopCategories, collectionHref } from "@/lib/design";
+import { motionTokens, shopCategories, collectionHref } from "@/lib/design";
 const navigation = [
-  { label: "The sweet shop", href: "/#products" },
-  { label: "The collection", href: "/#collection" },
-  { label: "Our story", href: "/#our-story" },
-  { label: "Find a gelateria", href: "/#locations" },
+  { label: "The sweet shop", href: "/shop" },
+  { label: "The collection", href: "/shop" },
+  { label: "Our story", href: "/our-story" },
+  { label: "Find a gelateria", href: "/stores" },
 ];
 export default function MobileMenu({
   open,
@@ -70,8 +70,7 @@ export default function MobileMenu({
                     </Dialog.Close>
                   </div>
                   <Dialog.Description className="sr-only">
-                    Explore our collections or visit the official Hans and René
-                    store.
+                    Explore our collections, story and gelaterias.
                   </Dialog.Description>
                   <nav aria-label="Mobile navigation">
                     {navigation.map((item, i) => (
@@ -101,8 +100,8 @@ export default function MobileMenu({
                       ))}
                     </div>
                   </div>
-                  <a className="button button-yellow" href={store + "shop/"}>
-                    Visit the official shop <Arrow diagonal />
+                  <a className="button button-yellow" href="/shop">
+                    Browse the sweet shop <Arrow diagonal />
                   </a>
                   <p className="menu-footnote">
                     Made in Nigeria. Enjoyed one happy bite at a time.
