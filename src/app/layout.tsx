@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: "Hans & René — A little sunshine. A lot of sweetness.",
   description:
     "Handcrafted gelato, cakes and sweet treats. Discover the sweet life with Hans & René, made in Nigeria since 2010.",
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
   icons: { icon: "/images/logo.webp" },
 };
 

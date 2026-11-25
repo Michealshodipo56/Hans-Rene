@@ -33,8 +33,8 @@ function HeroPhoto({
         width={800}
         height={800}
         alt={alt}
-        loading="eager"
-        fetchPriority={priority ? "high" : "auto"}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "low"}
         decoding="async"
       />
     </picture>

@@ -7,23 +7,26 @@ import { BrandStory } from "@/components/brand-story";
 import { Celebrations } from "@/components/celebrations";
 import { StoreDiscovery } from "@/components/store-discovery";
 import { NarrativeMotion } from "@/components/narrative-motion";
+import { HydrateWhenVisible } from "@/components/hydrate-when-visible";
 export default function Home() {
   return (
     <>
       <link
         rel="preload"
         as="image"
-        fetchPriority="high"
-        type="image/avif"
         href="/images/shared-gelato-800.avif"
         imageSrcSet="/images/shared-gelato-400.avif 400w, /images/shared-gelato-800.avif 800w"
         imageSizes="(max-width: 767px) 65vw, 480px"
+        fetchPriority="high"
+        type="image/avif"
       />
       <Header />
       <main id="main" tabIndex={-1}>
         <div className="opening-sequence">
           <DessertHero />
-          <FeaturedDesserts />
+          <HydrateWhenVisible id="featured-desserts">
+            <FeaturedDesserts />
+          </HydrateWhenVisible>
           <section
             id="collection"
             className="collection-intro page-gutter"
@@ -46,14 +49,18 @@ export default function Home() {
                 </p>
               </div>
             </div>
-            <CollectionExplorer />
+            <HydrateWhenVisible id="collection-explorer">
+              <CollectionExplorer />
+            </HydrateWhenVisible>
           </section>
         </div>
         <div id="narrative">
           <NarrativeMotion />
           <BrandStory />
           <Celebrations />
-          <StoreDiscovery />
+          <HydrateWhenVisible id="store-discovery">
+            <StoreDiscovery />
+          </HydrateWhenVisible>
         </div>
       </main>
       <Footer />
