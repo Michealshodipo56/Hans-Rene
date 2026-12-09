@@ -6,3 +6,7 @@
 .cardMeta .orderArrow{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:inherit;transition:background-color .2s,color .2s,border-color .2s}
 .cardMeta .orderArrow:hover{background:#3e5539;color:white;border-color:#3e5539}
 .cardMeta .orderArrow:focus-visible{outline:3px solid #3e5539;outline-offset:3px}
+
+/* Visible order label makes the shortcut unambiguous beside the price. */
+.cardMeta .orderArrow{width:auto;min-width:88px;height:44px;padding:0 13px;flex:0 0 auto;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+@media(max-width:650px){.cardMeta .orderArrow{width:auto;min-width:70px;height:36px;padding:0 9px;flex:0 0 auto;font-size:11px}}
