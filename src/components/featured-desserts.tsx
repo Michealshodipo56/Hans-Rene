@@ -10,6 +10,7 @@ import { shopCategories, collectionHref } from "@/lib/design";
 import { Arrow } from "./icons";
 import { EditorialImage } from "./editorial-image";
 import styles from "./product-showcase.module.css";
+import { whatsappOrderUrl } from "@/lib/whatsapp-order";
 const selection = [
   "pistachio",
   "carrot-cake",
@@ -124,8 +125,11 @@ export function FeaturedDesserts() {
                   <p className={styles.price}>{productPrice(p)}</p>
                   <a
                     className={styles.productArrow}
-                    href={productUrl(p)}
-                    aria-label={`Shop ${p.name}`}
+                    href={whatsappOrderUrl(p.name, p.kind)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`Order ${p.name} on WhatsApp`}
+                    aria-label={`Order ${p.name} on WhatsApp`}
                   >
                     <Arrow diagonal />
                   </a>
@@ -160,8 +164,8 @@ export function FeaturedDesserts() {
           </nav>
         </div>
         <p className={styles.snapshot}>
-          Prices & availability checked {catalogueDate}. Final options and
-          ordering in the official shop.
+          Prices & availability checked {catalogueDate}. Use the arrow to
+          order on WhatsApp; the team confirms final price and availability.
         </p>
       </div>
     </section>
