@@ -15,12 +15,36 @@ const sans = localFont({
   display: "swap",
 });
 
+const socialTitle = "Hans & René | Gelato, Cakes & Sweet Treats";
+const socialDescription = "Discover handcrafted gelato, celebration cakes, pastries and sweet treats from Hans & René.";
+const socialImage = {
+  url: "https://hans-rene.vercel.app/social-preview.jpg",
+  width: 1200,
+  height: 630,
+  type: "image/jpeg",
+  alt: "Hans & René: A little sunshine. A lot of sweetness. A gelato cone and a slice of cake.",
+};
+
 export const metadata: Metadata = {
   title: "Hans & René — A little sunshine. A lot of sweetness.",
   description:
     "Handcrafted gelato, cakes and sweet treats. Discover the sweet life with Hans & René, made in Nigeria since 2010.",
   robots: { index: false, follow: false },
   icons: { icon: "/images/logo.webp" },
+  openGraph: {
+    type: "website",
+    siteName: "Hans & René",
+    url: "https://hans-rene.vercel.app/",
+    title: socialTitle,
+    description: socialDescription,
+    images: [socialImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description: socialDescription,
+    images: [socialImage],
+  },
 };
 
 export default function RootLayout({
