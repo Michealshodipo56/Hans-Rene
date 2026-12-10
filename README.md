@@ -1,4 +1,23 @@
-# Hans & René — A Little Sunshine, Served
+<div align="center">
+  <a href="https://hans-rene.vercel.app/"><img src="public/social-preview.jpg" alt="Hans &amp; René project preview" width="900"></a>
+
+# Hans & René
+
+**A little sunshine. A lot of sweetness.**
+
+[![Open live site](https://img.shields.io/badge/Open%20live%20site-E7AE36?style=for-the-badge&logo=vercel&logoColor=121212)](https://hans-rene.vercel.app/)
+
+</div>
+
+Hans & René dessert catalogue and brand website for exploring gelato, cakes, pastries and sweet treats.
+
+## At a glance
+
+| Explore | What it does |
+| --- | --- |
+| **Discover** | Explore gelato, cakes, pastries and other treats through the collection pages. |
+| **Compare** | Browse individual products and see available ordering options. |
+| **Build** | Next.js App Router with custom GSAP collection visuals. |
 
 Landing-page implementation through Stage 5, plus the first collection hero review. Next.js App Router, TypeScript, Tailwind CSS, GSAP/ScrollTrigger, Motion and Radix Dialog. Dependencies are pinned in package.json and package-lock.json.
 
